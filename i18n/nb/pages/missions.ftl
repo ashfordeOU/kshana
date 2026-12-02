@@ -138,8 +138,6 @@ seg-e1acd19a6ac6 = Sammenlign utgavene
 
 seg-5116f1a604ee = Hvem den er for
 
-seg-6d3d0f8c9b7c = Be om en Pro-evaluering
-
 seg-813d6d41b891 = Kopier kommandoen som gjenskaper det
 
 seg-a0ef302e2458 = Kopier kommando
@@ -185,8 +183,6 @@ seg-f30376900d62 = Velg sektoren din
 seg-b388c2bac488 = Åpne banekonsollen
 
 seg-3d6af799cb19 = <s1>Gratis kjerne</s1> hvert scenario og diagram på denne siden
-
-seg-354162e88f07 = <s1>Pro</s1> Pareto-fronten til et utformingsrom, usikkerhet og sensitivitet, og et oppdragsdossier med én kommando
 
 seg-83e0dd9b2617 = <s1>Skreddersydd studie</s1> modeller kalibrert mot maskinvaren din, gjort for deg
 
@@ -280,10 +276,6 @@ seg-08beda07fa91 = Avgrenset alternativ-PNT-posisjonsfeil gjennom utfallet
 
 seg-2d9d1994071f = Kjør hver scenariofil i denne sektoren i Kshana Studio eller fra en hvilken som helst installasjon, les registeret og eksporter rapporter.
 
-seg-731232b52b8f = Pro legger til
-
-seg-de3cc6d30b9c = Pro: bevispakker på revisjonsnivå som kan reproduseres, for en gjennomgang.
-
 seg-04d539c39f45 = Skreddersydd studie legger til
 
 seg-71d7ccb4c89a = Skreddersydd: eksportkontrollert robusthetsarbeid under riktig klarering og NDA (taushetserklæring).
@@ -368,8 +360,6 @@ seg-2918af222529 = Satellitter i sikte og PDOP (position dilution of precision) 
 
 seg-ef0cc5181857 = En geostasjonær bruker: sett brukerbanen i et scenario av typen orbit, slik orbit-molniya setter en sterkt eksentrisk.
 
-seg-7889feffa939 = Pro: arkitekturavveininger rangert etter et kvalitetsmål. Pro: digitale tvillinger av klokker kalibrert mot enhetens publiserte Allan-budsjett.
-
 seg-bb0ceeb8db2a = Vil en lander, en rover eller en orbiter ved Månen, ved Mars eller lenger ut få en pålitelig posisjon og tid, og hva tilfører den lokale tidsskalaen til feilbudsjettet?
 
 seg-db11b1e64ac5 = Svake signaler på månens avstand, sparsom relégeometri, lystidsforsinkelse, lunar tidsforskyvning, jamming på overflaten
@@ -425,8 +415,6 @@ seg-25e1426d8341 = Mottak av jordens GNSS på månens avstand
 seg-96077751d4ce = Lunar tidsrate mot det publiserte båndet, og tidsfeilbudsjettet fra ende til ende
 
 seg-f1dfccfb9f89 = Relénavigasjonsfeil i Mars-bane, på overflaten og i overføring
-
-seg-4a5542c69690 = Pro: digitale tvillinger av klokker kalibrert mot enhetens publiserte Allan-budsjett. Pro: arkitekturavveininger rangert etter et kvalitetsmål.
 
 seg-4cf1f8144ae2 = Etter at en jammer tar GNSS fra meg, hvor lenge holder UAS-en min (ubemannet luftfartøysystem) seg innenfor posisjonsbudsjettet, og er integritet tilgjengelig på ruten min?
 
@@ -574,8 +562,6 @@ seg-b6c48dca904a = Deteksjon av tidsspoofing med klokkens integritetsmonitor
 
 seg-3db4a218354b = Strømnett og finans: sektorens grense for tidsnøyaktighet legges inn som threshold_ns.
 
-seg-cc45be91cd00 = Pro: digitale tvillinger av klokker kalibrert mot enhetens publiserte Allan-budsjett. Pro: bevispakker på revisjonsnivå som kan reproduseres, for en gjennomgang.
-
 seg-cb5e51c39a7f = Tap av GNSS-tidsreferansen ved en primær referansetidsklokke, tidsspoofing
 
 seg-c89c91bfd2ac = Tidsfeil mot ITU-T-maskene
@@ -663,8 +649,6 @@ seg-8cc7ceade324 = t = { "0" } s
 seg-1bd3b0f6eb7e = Virkelig motorkjøring, avspilt
 
 seg-f1313464b7c9 = Baner: propagert på nytt fra kjøringens egne elementer og kontrollert mot motorens spor på bakken. Planeter: NASA-bilder.
-
-seg-6c981f00d37d = <b>Med Pro:</b> utformingsoptimereren kjører et helt konstellasjonsutformingsrom rundt jorden, Månen eller Mars gjennom denne motoren og returnerer sin <b>Pareto-front</b>, der hver frontutforming skrives ut som en vanlig scenariofil. <a1>Se en virkelig front</a1>
 
 seg-cdd1e1a6793d = Sviktmoduser
 
@@ -770,15 +754,11 @@ seg-77bece17ec06 = Posisjonsfeilkjegle rundt det sanne sporet siden GNSS gikk ta
 
 seg-c4924df82c01 = En vei inn for hver rolle.
 
-seg-6212fdefc777 = Åtte typer brukere, hver med inngangspunktet, kommandoen de først ville gripe til, og hva Pro eller skreddersydd arbeid tilfører dem.
-
 seg-2e9267aca751 = Oppdrags- og systemingeniør
 
 seg-d2c741b188de = Dimensjoner en PNT-arkitektur og se hvor den svikter.
 
 seg-87adf34e62f8 = Start ved <a1>Funksjonsatlas</a1>
-
-seg-9601ecea0610 = <b>Gratis i dag:</b> alt i den åpne motoren. Pro: arkitekturavveininger rangert etter et kvalitetsmål.
 
 seg-5ad7df11c031 = PNT- eller GNSS-spesialist
 
@@ -793,8 +773,6 @@ seg-c0cabe8a1c21 = Test- og evalueringsleder
 seg-a5345bf50e9a = Fest scenarioer som regresjonstester og kjør en hel suite til én stemplet studie.
 
 seg-57027baf4d52 = Start ved <a1>Måter å bruke den på</a1>
-
-seg-081d06995ef0 = <b>Gratis i dag:</b> alt i den åpne motoren. Pro: bevispakker på revisjonsnivå som kan reproduseres, for en gjennomgang.
 
 seg-e453a0b9a72e = Innkjøps- eller programgjennomgåer
 
@@ -818,8 +796,6 @@ seg-4f23a0580efe = Kontroller holdover mot ITU-T-masker før GNSS-antennen svikt
 
 seg-7bc4df13f4cb = Start ved <a1>Tidsveggen</a1>
 
-seg-2abf4f5bd06e = <b>Gratis i dag:</b> alt i den åpne motoren. Pro: digitale tvillinger av klokker kalibrert mot enhetens publiserte Allan-budsjett.
-
 seg-907754b26f64 = Bruker av AI-assistent
 
 seg-3cde4f0b352a = La assistenten din kjøre den validerte motoren i stedet for å gjette matematikken.
@@ -839,3 +815,9 @@ seg-9b505908a6e2 = Kshana <b>styrer ingen radiomaskinvare og sender ingenting</b
 seg-ceb2de75e2f4 = <b>Gratis i dag:</b> alt i den åpne motoren. Gratis: { "53" } MCP-verktøy, fra run_scenario til export_oem.
 
 seg-67a6c0107bcd = Motor v{ $version }, bygg <c1/> · <c2/> · deterministisk, ingen seed
+
+# text
+seg-210aee328f61 = Åtte slags brukere, hver med inngangen, kommandoen de først ville grepet etter, og hva en skreddersydd studie tilfører dem.
+
+# text
+seg-08bd974b6797 = <b>Gratis i dag:</b> alt i den åpne motoren.

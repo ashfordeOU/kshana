@@ -88,8 +88,6 @@ seg-ef90bf1e0b51 = <c1/> to serwer <a1>Model Context Protocol</a1> (MCP) dla <b>
 
 seg-1fddef4e9a49 = Obliczenia, dla których Kshana jest sprawdzona względem niezależnego wzorca, to dokładnie te, w których model językowy zgaduje najgorzej: propagacja orbit SGP4 (Simplified General Perturbations { "4" }), układy odniesienia IAU (Międzynarodowa Unia Astronomiczna), odchylenia Allana, dostępność GNSS (globalny system nawigacji satelitarnej) i współczynnik DOP (rozmycie dokładności), poziomy ochrony ARAIM (zaawansowane autonomiczne monitorowanie integralności w odbiorniku), fuzja GNSS i INS (inercyjny system nawigacji) oraz modele czujników kwantowych. Zadaj pytanie; asystent uruchamia prawdziwy scenariusz i otrzymuje wskaźniki jakości wraz z ich pochodzeniem i etykietą VALIDATED lub MODELLED.
 
-seg-d51681f30e8f = Jeden otwarty silnik pośrodku, a serwer MCP jako jedna z jego powierzchni obok wiersza poleceń, biblioteki Rust, Pythona, WebAssembly i Kshana Studio, obrazu Docker i wtyczki JetBrains; każda powierzchnia uruchamia ten sam silnik, a Kshana Pro opiera się na nim bez rozwidlania
-
 seg-2a56e1f52830 = Narzędzia
 
 seg-b847694d91b5 = Uruchamia scenariusz z definicji TOML (Tom's Obvious, Minimal Language); zwraca podsumowanie + pełny wynik JSON (JavaScript Object Notation: wskaźniki jakości, krzywe). Opcjonalny <c1/> zwraca wykres jako SVG (Scalable Vector Graphics).
@@ -295,3 +293,6 @@ seg-a4a0e399a31e = <c1/> umieszcza <c2/> w Twoim <c3/> (zwykle <c4/>). Serwer ko
 seg-0757e15070d4 = Serwer jest <b>samodzielnym crate'em wyłączonym z workspace</b> z własnym <c1/>, więc oficjalny SDK (zestaw narzędzi programistycznych) Rust MCP <c2/> i jego asynchroniczne środowisko uruchomieniowe nigdy nie trafiają do grafu zależności opublikowanego crate'a <c3/>: użytkownik biblioteki lub Pythona nie kompiluje serwera, którego nie uruchamia. (Wydzielono go początkowo dlatego, że <c4/> jest w <b>edycji { "2024" }</b>, co wymaga rustc ≥ { "1.85" }, podczas gdy główny crate obiecywał wtedy { "1.75" }. Biblioteka i ten serwer deklarują teraz oba { "1.88" }, dolną granicę załatanego pod względem bezpieczeństwa <c5/> { "2" }.x oraz zaktualizowanych crate'ów RustCrypto.) Ciągła integracja (CI) bramkuje ten crate osobno: testy i <c6/> względem jego pliku blokady. Drzewo licencji rmcp jest czyste (Apache-2.0/MIT/BSD), więc w odróżnieniu od crate'a walidacji krzyżowej <c7/>, który poza tym odwzorowuje, podział nie wynika z licencjonowania.
 
 seg-b873b39a4921 = { "93" } wbudowanych rodzajów scenariuszy z opisami + polami wymaganymi/opcjonalnymi — aby agent mógł zbudować poprawny scenariusz.
+
+# attr:alt
+seg-b41be8bf8792 = Jeden otwarty silnik w centrum, z serwerem MCP jako jedną z jego powierzchni obok wiersza poleceń, biblioteki Rust, Pythona, WebAssembly i Kshana Studio, obrazu Docker i wtyczki JetBrains; każda powierzchnia uruchamia ten sam silnik

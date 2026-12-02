@@ -20,9 +20,6 @@ js-site-action-launch = Iniciar { $name }
 # src/site.js:375
 js-site-action-licence = Fale connosco sobre uma licença comercial
 
-# src/site.js:374
-js-site-action-pro-eval = Pedir uma avaliação do Kshana Pro
-
 # src/site.js:376
 js-site-action-study = Pedir um estudo
 
@@ -733,9 +730,6 @@ js-site-editions-pause = Pausar os anéis
 
 # src/js/editions.mjs:98
 js-site-editions-play = Reproduzir os anéis
-
-# src/js/editions.mjs:48
-js-site-editions-ring-pro = Kshana Pro
 
 # src/js/editions.mjs:49
 js-site-editions-ring-study = Estudo à medida
@@ -1786,44 +1780,6 @@ js-site-palette-none = Sem resultados
 # src/site.js:417
 js-site-palette-results = { $count } resultados
 
-# src/js/pro-power.mjs:147
-js-site-pro-band-at = Aos { $minutes } minutos: percentis 5 a 95
-
-# src/js/pro-power.mjs:147
-js-site-pro-band-range = { $lo } a { $hi } { $unit }
-
-# src/js/pro-power.mjs:148
-js-site-pro-band-runs-within = de { $n } execuções dentro de ±{ $limit } { $unit }
-
-# src/js/pro-power.mjs:92
-js-site-pro-design-readout = { $sat } satélites, { $av } % de disponibilidade · { $planes } planos a { $alt } km, { $incl }°
-
-# src/js/pro-power.mjs:91
-js-site-pro-front-design = Projeto de fronteira { $id }
-
-# src/js/pro-power.mjs:91
-js-site-pro-front-design-knee = Projeto de fronteira { $id } · joelho
-
-# src/js/pro-power.mjs:90
-js-site-pro-more-designs =
-    { $n ->
-        [one] (+{ $n } projeto de fronteira adicional neste ponto)
-        [many] (+{ $n } de projetos de fronteira adicionais neste ponto)
-       *[other] (+{ $n } projetos de fronteira adicionais neste ponto)
-    }
-
-# src/js/pro-power.mjs:94
-js-site-pro-not-rerun = não reexecutado
-
-# src/js/pro-power.mjs:93
-js-site-pro-rerun-free = reexecutado no motor gratuito:
-
-# src/js/pro-power.mjs:94
-js-site-pro-same-sha = mesmo SHA-256 { $sha }…
-
-# src/js/pro-power.mjs:94
-js-site-pro-same-sha-index = mesmo SHA-256 do resultado que o índice
-
 # src/site.js:41
 js-site-toast-copied = Copiado: { $text }
 
@@ -2009,3 +1965,6 @@ js-site-waterfall-who-selected = Banda selecionada
 
 # src/js/home-waterfall.mjs:341
 js-site-waterfall-who-worst = Pior banda
+
+# src/site.js:375
+js-site-action-partnership = Propor uma parceria

@@ -38,8 +38,6 @@ seg-32b1d38914fe = Hvad der <b>ikke</b> er dækket af denne dobbeltlicens
 
 seg-27636d757dba = <b>Det native OpenCPN-plugin</b> (<c1/>) er licenseret under <b>GPL-3.0-or-later</b> (se filen <c2/> i den mappe), ikke AGPL-3.0, og tilbydes <b>ikke</b> under den kommercielle licens. Det indlæses i OpenCPN og bygges mod OpenCPN's plugin-API-header under GPL-2.0-or-later, hvilket er det sædvanlige grundlag for OpenCPN-plugins. Resten af <c3/> (Signal K-plugin'et og OpenCPN TCP-relayet) forbliver AGPL-3.0-only.
 
-seg-f90c983e0ee3 = <b>Kshana Pro</b> og andre proprietære overlejringer er <b>separate produkter med lukket kildekode</b> på deres egne kommercielle vilkår. De er ikke en del af dette repository og tilbydes ikke under AGPL.
-
 seg-e340445b7f17 = <b>Afhængigheder</b> beholder deres egne (tilladende) licenser. Vi holder bevidst afhængighedstræet tilladende (Apache-2.0 / MIT / BSD / ISC / …) netop for at kunne tilbyde den kommercielle udgave uden problemer — en copyleft-afhængighed ville smitte den. Se <a1><c1/></a1>.
 
 seg-810191f19d4d = <b>Galileo E1-primærhukommelseskoderne</b> (<c1/>, <c2/>; <b>ikke medfølgende siden { "0.36" }</b>: hver bruger leverer sin egen kopi, <c3/> eller <c4/> / <c5/>, læst af <c6/>). Det er E1-B- og E1-C-primærkoderne i bilag C.7 og C.8 til Galileo Open Service Signal-In-Space Interface Control Document (OS SIS ICD), Issue { "2.0" }, januar { "2021" }, © European Union { "2021" }, udtrukket uændret fra PDF-filens vedhæftede filer (kilde-URL, SHA-256 og en krydskontrol mod Issue { "1.3" } står i <a1><c7/></a1>). De er <b>ikke</b> dækket af AGPL-3.0 eller den kommercielle licens, og ingen af licenserne giver nogen rettigheder over dem. Hvad selve ICD'en siger, citeret fra Issue { "2.0" }:

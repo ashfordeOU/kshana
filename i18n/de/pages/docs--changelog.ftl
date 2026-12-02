@@ -1132,9 +1132,6 @@ seg-1688bf9f0fec = <b>Acht Float-Literale neu gruppiert</b> in <c1/> und <c2/> (
 seg-81fd160937db = Zwölf neue Szenarioarten und drei neue Arten, einen Lauf zu lesen. Die Engine deckt nun das Funkspektrum, das gesamte Sonnensystem, Konstellationen um jeden Körper, Kampagnen, die Szenarien zu einer Mission verketten, sowie Positionierung, Navigation und Zeitgebung (PNT) aus der niedrigen Erdumlaufbahn (LEO) vom Signal bis zur Lösung ab. Jeder Lauf kann außerdem als Animation, als vollständiger Bericht und als Satz von Interoperabilitätsdateien für andere Werkzeuge geschrieben werden.
 
 # text
-seg-118be64d7cb2 = Rund um die Engine: eine neu gestaltete kshana.dev (eine mehrseitige Website und ein neues Dashboard Kshana Studio, das jede Fähigkeit im Browser ausführt), eine neu geschriebene README, vierzehn Werkzeuge auf dem Model-Context-Protocol-Server (MCP), ein Browser-Build, der dieselben Zahlen liefert wie der native, und eine öffentliche Seite für Kshana Pro.
-
-# text
 seg-ea31356bc17d = Szenariodateien (plus ein Suite-Manifest)
 
 # text
@@ -6092,22 +6089,10 @@ seg-fb584cf84218 = <b>Ein neu gestaltetes kshana.dev.</b> Die einzelne Playgroun
 seg-dcf2788bb430 = <b>Forschung und Zitierung.</b> Die Seite Evidence listet die fünf Kshana-Veröffentlichungen auf arXiv ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } und { "2607.06212" }), jede mit einer Zusammenfassung, einer von dieser Engine berechneten Abbildung, dem Befehl, der sie reproduziert, einem Studio-Link und BibTeX, neben dem Hinweis, wie die Software zu zitieren ist. Die README erhält denselben Abschnitt Research.
 
 # text
-seg-fab395bab130 = Eine öffentliche Seite für Kshana Pro.
-
-# text
-# c1: docs/PRO.md
-seg-167a59e94101 = <c1/> und die Seite Editions der Website sagen, was die proprietäre Pro-Überlagerung über derselben Engine hinzufügt (Designoptimierer, Unsicherheit und Sensitivität, Missionsdossier, Kampagnenüberwachung, Spektrumkoexistenz, lokaler Auftragsdienst, Anforderungsrückverfolgbarkeit), was jedes erzeugt und was nicht. Jede Pro-Zahl, die die Website zeigt, ist auf dieser öffentlichen Seite angegeben. Pro fügt kein physikalisches Modell hinzu, und die offene Engine bleibt vollständig und frei.
-
-# text
 # c1: tools/gen_readme_assets.py
 # c2: tools/capture_studio_shots.mjs
 # c3: docs/
 seg-f57f0a610943 = <b>Eine neu geschriebene README.</b> Kurze Abschnitte, ein Bild je Abschnitt, das Kshana-Zeichen, zwei Badge-Reihen, erzeugte Bilder zu Architektur, Szenarioablauf, Kette im niedrigen Erdorbit und Verifikation (<c1/>, das bei einem veralteten Bild fehlschlägt) sowie Studio-Screenshots, die <c2/> aus dem laufenden Studio aufnimmt. Die READMEs von crates.io, PyPI, npm und MCP-Server folgen demselben Design. Langes Referenzmaterial wird eingeklappt oder nach <c3/> verlegt.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-77a6f35c5c9a = <b>Die README sagt, worauf Kshana Pro aufbaut.</b> Der Abschnitt Editions und die Zeile zu Kshana Pro unter "Support & professional services" sagen jetzt, was die modellbasierten Systems-Engineering-Werkzeuge (MBSE) und Programmwerkzeuge von Pro tun und welche veröffentlichten Ausgaben der offenen Engine sie lesen (<c1/> und <c2/> jedes Laufs, die Szenariodatei, das Einheitenschema der Felder und die Bezeichnungen der Verifikationsmatrix) und worauf die Uhren-Digitalzwillinge, Trade-Studien und Nachweispakete in der offenen Engine beruhen. Nur der Wortlaut: keine Ausgabe der Engine und keine veröffentlichte Zahl ändert sich.
 
 # text
 # c1: navsignal::Modulation
@@ -8656,3 +8641,6 @@ seg-39ea22780266 = <b>Was es gekostet hat.</b> Der Name eines Commits ist ein Ha
 seg-946f34f3aeca = <c1/> { "0.26.0" } auf crates.io — <c2/> hält <c3/> fest
 
 seg-dd0c2acd6a93 = Es gibt keine Reparatur, die <c1/> auf den umgeschriebenen Commit verweisen lässt: Diese Zeichenfolge <em>ist</em> die alte Vorgeschichte, und sie lässt sich nur auflösen, indem die Historie vor dem Umschreiben veröffentlicht bleibt, was die durch das Umschreiben entfernte Urheberschaft wiederherstellen würde. Die Herkunft von { "0.26.0" } läuft daher über das Tag und nicht über das festgehaltene sha1 — und das Tag liefert exakt dieselben Bytes, aus denen das Crate gebaut wurde. Das nächste Release hält einen gültigen Commit fest, ohne dass etwas zu tun ist.
+
+# text
+seg-34ecd1c99c52 = Rund um die Engine: ein neu gestaltetes kshana.dev (eine mehrseitige Website und ein neues Kshana-Studio-Dashboard, das jede Fähigkeit im Browser ausführt), eine neu geschriebene README, 14 Werkzeuge auf dem Server für das Model Context Protocol (MCP), ein Browser-Build, der dieselben Zahlen liefert wie der native.

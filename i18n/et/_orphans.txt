@@ -246,10 +246,6 @@ seg-1af317b46992 = Kshana Studio, lihtne vaade, avaekraan, pealkirjaga What woul
 # attr:alt
 seg-3fed18478b21 = Kshana Studio, täpsem vaade, pärast kaasatud stsenaariumi constellation-multi-gnss-coverage (Four GNSS constellations, one map) käitust, mootor { "v0.38.0" } töötab kohapeal. Vasakul stsenaariumiteek, { "139" } stsenaariumi { "16" } valdkonnas. Viis sammu Choose, Set, Run, Read results ja Share or export, praegune on samm { "4" }. Põhiarvud: { "102" } satelliiti, kättesaadavus { "100" } % (PASS), mediaan asukoha täpsuse halvenemise tegur (PDOP) { "0.95" } (PASS), PDOP 95. protsentiil { "1.105" } (PASS), { "31.03" } satelliiti nähtaval keskmiselt ja { "22" } vähimalt. All paneelirida valitud Coverage-ga, taasesitusriba, maailmakaart keskmisest PDOP-ist vahemikus { "0.831" } kuni { "1.0853" } iga joonistatud satelliidiga ja ülemaailmse katvuse arvud.
 
-# Three pages of kshana.dev side by side. The Home hero: the name line Kshana · क्षण · the precise instant above the headline Rehearse the minute GNSS goes dark, with the mission console of a real run of engine { "v0.38.0" } (a globe and three live charts: clock time error, carrier-to-noise density and protection level). Evidence, Published research: the five arXiv papers built on the open engine, the newest with an engine figure. Editions, Kshana Pro, the same engine, amplified: Free runs one scenario, Pro answers the programme's question.
-# attr:alt
-seg-88302efebc1a = Kolm kshana.dev lehte kõrvuti. Avalehe hero: nimerida Kshana · क्षण · täpne hetk pealkirja Rehearse the minute GNSS goes dark kohal, koos tegeliku mootori { "v0.38.0" } käituse missioonikonsooliga (gloobus ja kolm reaalajas diagrammi: kella ajaviga, kandja ja müra tihedus ning kaitsetase). Tõendid, Published research: viis arXivi artiklit, mis tuginevad avatud mootorile, uusim mootori arvuga. Väljaanded, Kshana Pro, sama mootor, võimendatud: Free käitab ühe stsenaariumi, Pro vastab programmi küsimusele.
-
 # One engine covers the whole failure chain, from the first jammed satellite to the last nanosecond of clock holdover. The engine has { "87" } scenario kinds; <c1/> lists them and <a1><c2/></a1> documents every field.
 # text
 # c1: kshana kinds
@@ -362,10 +358,6 @@ seg-faadba4f1f85 = Kontrolli staatus kõigil { "388" } võimekusel: { "176" } va
 # text
 seg-6c1edff3e035 = { "176" } valideeritud · { "208" } modelleeritud · { "4" } partneri — <a1>SVG</a1>
 
-# Kshana's architecture: one open engine at the centre, kshana { $version } under the AGPL-3.0, with api::run_toml, a typed dispatch over every kind, and the verification ledger of { "388" } capabilities ({ "176" } VALIDATED, { "208" } MODELLED, { "4" } PARTNER). Around it, every surface runs the same engine: Command line (cargo install kshana); Rust library (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker image (ghcr.io/ashfordeou/kshana-mcp); JetBrains plugin (Marketplace: "Kshana"). Below it, Kshana Pro, a proprietary overlay that depends on the open engine as a library and never forks it, and adds no physical model.
-# attr:alt
-seg-9d69cf43cd40 = Kshana arhitektuur: üks avatud mootor keskel, kshana { $version } AGPL-3.0 all, koos api::run_toml-iga, mis on tüübitud jaotus üle iga liigi, ja { "388" } võimekuse kontrollregistriga (ledger) ({ "176" } VALIDATED, { "208" } MODELLED, { "4" } PARTNER). Selle ümber käivitab iga pind sama mootorit: käsurida (cargo install kshana); Rusti teek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Dockeri kujutis (ghcr.io/ashfordeou/kshana-mcp); JetBrainsi pistikprogramm (Marketplace: „Kshana“). Selle all on Kshana Pro, omandiõigusega pealisehitus, mis sõltub avatud mootorist teegina, ei harruta seda kunagi ega lisa ühtegi füüsikalist mudelit.
-
 # Kshana's architecture in layers. Five front doors (command line, Python, JavaScript and WebAssembly, the MCP server and the JetBrains plugin) reach one api::run_toml, a typed dispatch over { "87" } kinds. Beneath it sit eight domain layers: time and frames, clocks and timing, inertial and fusion, GNSS and integrity, astrodynamics, LEO PNT, Moon, Mars and deep space, and missions and studies, on a shared core, all cross-referenced by the verification module, the machine-checked matrix of { "388" } capabilities that is the single source of truth for every label.
 # attr:alt
 seg-9bc9a971bdb4 = Kshana arhitektuur kihtidena. Viis sissepääsu (käsurida, Python, JavaScript ja WebAssembly, MCP server ja JetBrainsi pistikprogramm) jõuavad ühe api::run_toml-ini, mis on tüübitud jaotus üle { "87" } liigi. Selle all asub kaheksa valdkonnakihti: aeg ja tugisüsteemid, kellad ja ajastus, inertsiaal ja liitmine, GNSS ja terviklikkus, astrodünaamika, LEO PNT, Kuu, Mars ja kaugkosmos ning missioonid ja uuringud, ühisel tuumal, kõik ristviidatud kontrollmooduliga, masinkontrollitud { "388" } võimekuse maatriksiga, mis on iga sildi ainus tõeallikas.
@@ -419,16 +411,6 @@ seg-af826b47d00e = { "388" } rida: { "176" } väliselt kontrollitud, { "208" } m
 # The complete, machine-checked evidence ledger: <b>{ "388" } rows — { "176" } VALIDATED, { "208" } MODELLED, { "4" } PARTNER</b>. A row may be VALIDATED only with an independent external oracle (the matrix invariant tests enforce this). The same data, with clickable per-row links to each test, module and committed fixture, is the <em>Validation ledger</em> on <a1>https://kshana.dev</a1>. See <a2>MODELLED-RATIONALE.md</a2> for why each Modelled row is not externally validated.
 # text
 seg-4cb1d67922ed = Täielik masinkontrollitud tõenduste register (ledger): <b>{ "388" } rida — { "176" } VALIDATED, { "208" } MODELLED, { "4" } PARTNER</b>. Rida võib olla VALIDATED ainult välise sõltumatu etaloni korral (maatriksi invariantsuse testid jõustavad seda). Samad andmed koos klõpsatavate rea kaupa linkidega igale testile, moodulile ja sisestatud fikstuurile on <em>Validation ledger</em> aadressil <a1>https://kshana.dev</a1>. Vt <a2>MODELLED-RATIONALE.md</a2>, miks iga modelleeritud rida ei ole välisvalideeritud.
-
-# The open engine at the centre: one mark per scenario kind ({ "87" }), filled where the kind has validated ledger rows, hollow where its rows are Modelled, a dash where no ledger module matches it by name. Kshana Pro and the custom study sit around it and connect to the kinds they build on.
-# text
-seg-0adcadeb3854 = Avatud mootor keskel: üks märk stsenaariumi liigi kohta ({ "87" }), täidetud, kui liigil on kontrollitud registrirea, õõnes, kui selle read on modelleeritud, kriips, kui ükski registrimoodul seda nime järgi ei vasta. Kshana Pro ja tellimusuuring paiknevad selle ümber ja ühenduvad liikidega, millele need toetuvad.
-
-# Engine v{ $version } · { "87" } kinds from <c1/> · ledger status from <c2/> · what Pro and a study build on: the site's editions register · no scenario or seed
-# text
-# c1: src/api.rs
-# c2: web/data/verification-matrix.json
-seg-9e896ee62ea0 = Mootor v{ $version } · { "87" } liiki failist <c1/> · registri olek failist <c2/> · millele Pro ja uuring toetuvad: saidi väljaannete register · ilma stsenaariumi ja algväärtuseta (seed)
 
 # All { "87" } scenario kinds and { "173" } bundled scenarios: native, Python, JavaScript, in the browser and over MCP (Model Context Protocol)
 # text

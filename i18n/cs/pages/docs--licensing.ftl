@@ -38,8 +38,6 @@ seg-32b1d38914fe = Co duální licence <b>nepokrývá</b>
 
 seg-27636d757dba = <b>Nativní zásuvný modul OpenCPN</b> (<c1/>) je licencován <b>GPL-3.0-or-later</b> (viz soubor <c2/> v onom adresáři), nikoli AGPL-3.0, a <b>není</b> nabízen pod komerční licencí. Načítá se do OpenCPN a je sestaven proti jeho hlavičce rozhraní zásuvných modulů pod GPL-2.0-or-later, což je obvyklý základ zásuvných modulů OpenCPN. Zbytek <c3/> (zásuvný modul Signal K a relé TCP pro OpenCPN) zůstává pouze pod AGPL-3.0.
 
-seg-f90c983e0ee3 = <b>Kshana Pro</b> a další proprietární nadstavby jsou <b>samostatné produkty s uzavřeným zdrojovým kódem</b> pod vlastními komerčními podmínkami. Nejsou součástí tohoto repozitáře a nejsou nabízeny pod AGPL.
-
 seg-e340445b7f17 = <b>Závislosti</b> si ponechávají vlastní (liberální) licence. Strom závislostí záměrně udržujeme liberální (Apache-2.0 / MIT / BSD / ISC / …) právě proto, aby bylo možné komerční edici nabízet čistě: závislost s copyleftem by ji zasáhla. Viz <a1><c1/></a1>.
 
 seg-810191f19d4d = <b>Primární paměťové kódy Galileo E1</b> (<c1/>, <c2/>; <b>od verze { "0.36" } nepřibaleno</b>: každý uživatel dodá vlastní kopii, <c3/> nebo <c4/> / <c5/>, čtenou souborem <c6/>). Jde o primární kódy E1-B a E1-C z přílohy C.7 a C.8 dokumentu Galileo Open Service Signal-In-Space Interface Control Document (OS SIS ICD), vydání { "2.0" }, leden { "2021" }, © Evropská unie { "2021" }, extrahované beze změn z příloh PDF (adresa URL zdroje, SHA-256 a křížová kontrola proti vydání { "1.3" } jsou v <a1><c7/></a1>). <b>Nevztahuje</b> se na ně AGPL-3.0 ani komerční licence a žádná z licencí k nim nic neuděluje. Co říká samotné ICD, citováno z vydání { "2.0" }:

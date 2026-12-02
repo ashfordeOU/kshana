@@ -2279,10 +2279,6 @@ seg-1d45f4717196 = Z repozitáře
 
 seg-b366150de755 = Požádat o studii
 
-seg-ac7e1a5e344a = Pro
-
-seg-6d3d0f8c9b7c = Požádat o vyhodnocení Pro
-
 seg-8f101c803442 = Každá schopnost nese <s1>své důkazy.</s1>
 
 seg-4f6445e5dd61 = Verifikační matice <b>v{ $version }</b>
@@ -2298,8 +2294,6 @@ seg-8a1cef0b9561 = Ověřeno: nezávislé vnější orákulum souhlasí
 seg-d5c32303297d = Přečtěte si registr
 
 seg-f6112ab2dfdf = Registr, výsledky, reprodukovatelný otisk i testy, které za nimi stojí, jsou všechny v otevřeném enginu.
-
-seg-69df15091cab = Sbalí důkazy do reprodukovatelného balíčku důkazů auditní kvality pro oponentní komisi. <a1>Viz níže</a1>
 
 seg-9906d9824f3e = Odpoví na vaši vlastní otázku se stejnými štítky, nikoli certifikací. <a1>Viz níže</a1>
 
@@ -3213,8 +3207,6 @@ seg-7091847e1c77 = Zveřejněný model nebo zdokumentovaná modelovací volba, v
 
 seg-1d17589ad647 = Inženýrství družicové platformy, navigační užitečné zatížení a antény, hardware kvantového užitečného zatížení a zajištění kvality letového hardwaru. Kshana si nic z toho nenárokuje; vlastní je partner.
 
-seg-5af3d58e83fa = <b>S edicí Pro:</b> <b>dosier mise</b> ověří každý požadavek proti skutečným během a uchovává tyto štítky ve své verifikační matici: požadavek splněný na základě MODELLED nebo PARTNER je označen. <a1>Zobrazit skutečný dosier</a1>
-
 seg-400016e22379 = Registr validace
 
 seg-20ec758fe328 = Každý řádek uvádí svůj požadavek, svůj stav a modul, který jej implementuje. Otevřete řádek pro jeho orákulum a testy, nebo vyberte doménu a zúžte výběr.
@@ -3709,8 +3701,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 
 seg-17ab1aee875b = Vygenerováno z verifikační matice enginu a připnuto testem. Procházejte seznam, nebo otevřete řádek pro jeho schopnost, orákulum a testy. Úplná tabulka, všechny sloupce najednou, je v dokumentaci: <a1>Přehled schopností</a1>.
 
-seg-41da0459d87a = Potřebujete tento registr jako reprodukovatelný balíček důkazů auditní kvality pro revizní komisi? <a1>Kshana Pro jej sestaví</a1>.
-
 seg-72a49f4a8a52 = Ve výchozím stavu reprodukovatelné
 
 seg-fa37e615f55e = Spusťte to znovu. Dostanete stejná čísla.
@@ -3756,16 +3746,6 @@ seg-48fb720acd5b = Mluví formáty, které už podáváte.
 seg-4f2bf101ab05 = { "18" } standardů a formátů, které engine implementuje. Zelená značka znamená, že je ověřeno proti skutečným datům, zveřejněnému příkladu nebo nezávislé referenční implementaci.
 
 seg-4dbf9694677e = Když revize potřebuje víc
-
-seg-481e625b04be = Stejné důkazy, zabalené nebo hotové za vás.
-
-seg-d2c76b1353a9 = Engine a vše výše zůstává zdarma. Na tom stavějí dvě placené cesty, na základě smlouvy.
-
-seg-1e1e6d431868 = Kshana Pro: dosier mise a balíček důkazů
-
-seg-20582558a93f = Kshana Pro reprodukovatelně balí důkazy, které žádá revizní nebo nákupní komise. Na čem staví: na tomto registru, kde každá schopnost uvádí své orákulum a svůj test, a na razítku, které nese každý výsledek. Jediným příkazem dosier mise ověří každý požadavek proti skutečným během a zapíše verifikační matici s otevřenými položkami a PDF (Portable Document Format).
-
-seg-1c8effb9400a = Zobrazit skutečný dosier
 
 seg-c24f4ecd4d42 = Studie na míru: vaše otázka, zodpovězená
 
@@ -4164,3 +4144,21 @@ seg-c321a2dafd3e = Všech { "412" }
 seg-bc4726a0baf1 = Modelováno { "232" }
 
 seg-40e80b22723c = Registr validace, { "412" } řádků, posouvatelný
+
+# text
+seg-4915d6a4e775 = Partnerství
+
+# text
+seg-44895841a3fe = Navrhnout partnerství
+
+# text
+seg-d1397785f2cd = Tytéž důkazy, hotové za vás nebo posunuté vpřed společně.
+
+# text
+seg-d054810dd301 = Engine a vše výše zůstává zdarma. Staví na nich dvě cesty a každá začíná zprávou.
+
+# text
+seg-8f03d481b909 = Partnerství: orákulum, které registr nemá
+
+# text
+seg-fb7eb4fc290a = Výzkumní partneři přinášejí nezávislé orákulum, které může posunout řádek MODELLED směrem k VALIDATED, nebo scénář, který by engine měl pokrýt. Hardwaroví partneři vlastní řádky označené PARTNER; Kshana pro ně nemá žádné orákulum.

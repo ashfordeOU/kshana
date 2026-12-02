@@ -1141,8 +1141,6 @@ seg-6b24b242333a = Pluginet "Kshana — PNT simulator": högerklicka på ett val
 
 seg-8b49f6477e8f = Öppen kärna
 
-seg-3a199156b86e = Varje yta på den här sidan är den fria öppna kärnan, under AGPL-3.0 eller en kommersiell licens för sluten integration. Behöver du den integrerad i din verktygskedja, eller en studie gjord åt dig? <a1>Skräddarsydd studie</a1>. Bevispaket och kalibrerade modeller: <a2>Kshana Pro</a2>.
-
 seg-c9844e6afd41 = Kör benchmarken
 
 seg-bd7b70852d88 = Kör benchmarken.
@@ -1168,3 +1166,6 @@ seg-56bf1281e330 = En inspelad session med servern kshana-mcp (Model Context Pro
 seg-19751efb1461 = <b>{ "53" } verktyg</b> över det publika Kshana-API:et (programmeringsgränssnitt), i det officiella MCP-registret som <c1/>. Banexporter: SP3 (Standard Product { "3" }) samt CCSDS (Consultative Committee for Space Data Systems) OMM och OEM (meddelanden om banmedelelement och efemerid, TEME: True Equator, Mean Equinox-systemet). Registrera den under <b>AI-assistent (MCP-server)</b> eller <b>Docker-avbild</b>. <a1>Dokumentation för MCP-servern</a1>
 
 seg-1b9e5d8ce426 = { "53" } verktyg som en AI-assistent kan anropa, vart och ett ett tunt skal över det publika API:t
+
+# text
+seg-df11763708b5 = Varje yta på den här sidan är den kostnadsfria öppna kärnan, under AGPL-3.0 eller en kommersiell licens för sluten integration. Behöver du den integrerad i din verktygskedja, eller en studie utförd åt dig? <a1>Skräddarsydd studie</a1>. Data, hårdvara eller forskning att kontrollera tillsammans? <a2>Partnerskap</a2>.

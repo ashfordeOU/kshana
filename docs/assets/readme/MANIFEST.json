@@ -188,9 +188,6 @@
         },
         {
           "source": "mcp/kshana-mcp/src/server.rs"
-        },
-        {
-          "source": "docs/PRO.md"
         }
       ]
     },
@@ -292,15 +289,6 @@
       "studio-home-light.jpg": "ee7ae580e46a021fbe5041957545664d45f917e21dba991e1514a5117b092bba",
       "studio-task-dark.jpg": "76b1d5afea26b737a13152a556dae66345188300908f725f6233f923d435a123",
       "studio-task-light.jpg": "b883f1b147ea0da073e6f9ad3f48401db5b37e078376e17866dc0ceb08d8b60a"
-    }
-  },
-  "site_screenshots": {
-    "captured_by": "tools/capture_site_shots.mjs",
-    "composed_by": "tools/readme_shots.py",
-    "record": "site/SHOTS.json",
-    "files": {
-      "site-strip-dark.jpg": "62183c5a7e8cd125b006e1a705b0703ba4d55f42e19e6feec2610fbdbd384922",
-      "site-strip-light.jpg": "345b401cbfd6db5dfe5b68c677b3154b1b035ebf852a936a3c2ef062d0396ae6"
     }
   }
 }

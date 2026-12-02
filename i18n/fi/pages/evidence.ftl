@@ -2241,10 +2241,6 @@ seg-1d45f4717196 = Repositoriosta
 
 seg-b366150de755 = Pyydä selvitys
 
-seg-ac7e1a5e344a = Pro
-
-seg-6d3d0f8c9b7c = Pyydä Pro-arviointia
-
 seg-8f101c803442 = Jokainen ominaisuus kantaa <s1>omia todisteitaan.</s1>
 
 seg-4f6445e5dd61 = Varmennusmatriisi <b>v{ $version }</b>
@@ -2260,8 +2256,6 @@ seg-8a1cef0b9561 = Validoitu: riippumaton ulkoinen oraakkeli on samaa mieltä
 seg-d5c32303297d = Lue kirjanpito (ledger)
 
 seg-f6112ab2dfdf = Kirjanpito (ledger), tulokset, toistettavuusleima ja niiden takana olevat testit ovat kaikki avoimessa moottorissa.
-
-seg-69df15091cab = Paketoi todisteet auditointikelpoiseksi, toistettavaksi todistepaketiksi arviointilautakunnalle. <a1>Katso alla</a1>
 
 seg-9906d9824f3e = Vastaa omaan kysymykseesi samoilla merkinnöillä, ei sertifiointi. <a1>Katso alla</a1>
 
@@ -3175,8 +3169,6 @@ seg-7091847e1c77 = Julkaistu malli tai dokumentoitu mallinnusvalinta, sisäisest
 
 seg-1d17589ad647 = Avaruusaluksen alustatekniikka, navigointikuorma ja antennilaitteisto, kvanttikuorman laitteisto sekä lentolaitteiston tuotevarmistus. Kshana ei väitä kattavansa mitään niistä; kumppani omistaa ne.
 
-seg-5af3d58e83fa = <b>Pro-versiolla:</b> <b>tehtävädossier</b> tarkistaa jokaisen vaatimuksen todellisia ajoja vasten ja säilyttää nämä merkinnät varmennusmatriisissaan: vaatimus, joka on täytetty perusteella MODELLED tai PARTNER, merkitään. <a1>Katso todellinen dossier</a1>
-
 seg-400016e22379 = Validoinnin kirjanpito (ledger)
 
 seg-20ec758fe328 = Jokainen rivi nimeää vaatimuksensa, tilansa ja sen toteuttavan moduulin. Avaa rivi nähdäksesi sen oraakkelin ja testit tai valitse toimiala rajataksesi.
@@ -3671,8 +3663,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 
 seg-17ab1aee875b = Tuotettu moottorin varmennusmatriisista ja lukittu testillä. Vieritä luetteloa tai avaa rivi nähdäksesi sen ominaisuuden, oraakkelin ja testit. Koko taulukko, kaikki sarakkeet kerralla, on dokumentaatiossa: <a1>Ominaisuusviite</a1>.
 
-seg-41da0459d87a = Tarvitsetko tämän kirjanpidon tarkastuskelpoisena, toistettavana todistepakettina arviointilautakunnalle? <a1>Kshana Pro pakkaa sen</a1>.
-
 seg-72a49f4a8a52 = Toistettavissa oletuksena
 
 seg-fa37e615f55e = Aja se uudelleen. Saat samat luvut.
@@ -3727,16 +3717,6 @@ seg-48fb720acd5b = Puhuu muotoja, joita jo käytät.
 seg-4f2bf101ab05 = { "18" } standardia ja muotoa, jotka moottori toteuttaa. Vihreä merkki tarkoittaa, että se on tarkistettu todellista dataa, julkaistua esimerkkiä tai riippumatonta vertailutoteutusta vastaan.
 
 seg-4dbf9694677e = Kun arviointi vaatii enemmän
-
-seg-481e625b04be = Samat todisteet, paketoituna tai puolestasi tehtynä.
-
-seg-d2c76b1353a9 = Moottori ja kaikki sen yläpuolella oleva pysyvät ilmaisina. Kaksi maksullista reittiä rakentuu niiden päälle sopimuksella.
-
-seg-1e1e6d431868 = Kshana Pro: tehtäväasiakirja ja todistepaketti
-
-seg-20582558a93f = Kshana Pro paketoi toistettavasti ne todisteet, joita arviointi tai hankintalautakunta pyytää. Sen perustana ovat tämä kirjanpito, jossa jokainen ominaisuus nimeää oraakkelinsa ja testinsä, sekä leima, jonka jokainen tulos kantaa. Yhdellä komennolla tehtäväasiakirja tarkistaa jokaisen vaatimuksen todellisia ajoja vasten ja kirjoittaa varmennusmatriisin avoimine kohtineen sekä PDF:n (Portable Document Format).
-
-seg-1c8effb9400a = Katso todellinen tehtäväasiakirja
 
 seg-c24f4ecd4d42 = Räätälöity tutkimus: kysymyksesi vastattuna
 
@@ -4150,3 +4130,21 @@ seg-c321a2dafd3e = Kaikki { "412" }
 seg-bc4726a0baf1 = Mallinnettu { "232" }
 
 seg-40e80b22723c = Validointikirjanpito, { "412" } riviä, vieritettävä
+
+# text
+seg-4915d6a4e775 = Kumppanuus
+
+# text
+seg-44895841a3fe = Ehdota kumppanuutta
+
+# text
+seg-d1397785f2cd = Samat todisteet, tehtynä puolestasi tai vietynä eteenpäin yhdessä.
+
+# text
+seg-d054810dd301 = Moottori ja kaikki yllä oleva pysyvät ilmaisina. Kaksi reittiä rakentuu niiden varaan, ja kumpikin alkaa viestillä.
+
+# text
+seg-8f03d481b909 = Kumppanuus: oraakkeli, jota kirjanpidolla ei ole
+
+# text
+seg-fb7eb4fc290a = Tutkimuskumppanit tuovat riippumattoman oraakkelin, joka voi siirtää MODELLED-rivin kohti VALIDATED-tasoa, tai skenaarion, joka moottorin pitäisi kattaa. Laitteistokumppanit omistavat PARTNER-merkityt rivit; Kshanalla ei ole oraakkelia niille.

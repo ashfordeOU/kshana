@@ -175,18 +175,12 @@ seg-e21e9bb02d00 = <b>Kampagnen</b>: eine verkettete Mission, ein Sweep oder ein
 # text
 seg-ba5057da54e4 = <b>Berichte, Animation und Exporte</b>: jede Größe mit ihrer Einheit und Beschriftung; eine animierte Darstellung eines Laufs; SP3 (Standard Product { "3" }), CCSDS-Bahnnachrichten (Consultative Committee for Space Data Systems), CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) und SigMF (Signal Metadata Format) als Dateien.
 
-# attr:alt
-seg-6b43a8c3031e = Eine offene Engine in der Mitte, kshana { $version }, mit einem typisierten Dispatch über { "75" } Typen; um sie herum die Kommandozeile, die Rust-Bibliothek, Python, WebAssembly und Kshana Studio, der MCP-Server, das Docker-Image und das JetBrains-Plugin; darunter Kshana Pro, ein proprietäres Overlay, das von der offenen Engine abhängt und sie nie forkt
-
 # text
 # c1: kshana-mcp
 seg-ea6f46d62e7b = Dieselbe Szenariodatei liefert auf jeder Oberfläche dieselben Bytes. MCP ist das Model Context Protocol: <a1><c1/></a1> lässt einen KI-Assistenten (künstliche Intelligenz) die Engine ausführen.
 
 # text
 seg-f51b0a8cd30e = Sechs Arbeiten auf arXiv bauen auf der offenen Engine auf, jeweils mit dem zugehörigen Befehl: <a1>arXiv:{ "2606.22054" }</a1> (die Optimismuslücke von Störungsdetektoren), <a2>arXiv:{ "2606.24210" }</a2> (ein bedingtes Schutzniveau für die Zeitgebung), <a3>arXiv:{ "2607.05415" }</a3> (wie stabil ein PNT-Resilienzwert ist), <a4>arXiv:{ "2607.02566" }</a4> (Beobachtbarkeit von Mondoberflächenstationen mit Very-Long-Baseline-Interferometrie), <a5>arXiv:{ "2607.06212" }</a5> (Geometrie am Mond-Südpol und Oberflächenbaken) und <a6>arXiv:{ "2610.23871" }</a6> (cislunare Navigation als Beobachtbarkeitsproblem: Bogenlänge, Gramian-Konditionierung und der Doppler-Hebel). Siehe <a7>Forschung</a7>.
-
-# text
-seg-dad7832bf2d2 = Die gesamte Engine ist unter der AGPL-3.0 frei. Kshana Pro, ein proprietäres Overlay, das von der offenen Engine abhängt und sie nie forkt, sowie individuelle Studien sind per Vertrag von Ashforde® OÜ erhältlich: <a1>contact@ashforde.org</a1>. Es gibt keine Preise; siehe <a2>docs/PRO.md</a2>.
 
 # text
 seg-d217f23af0c2 = Mehr erfahren
@@ -225,3 +219,9 @@ seg-fd6daa52df11 = { "176" } von { "412" } Fähigkeiten gegen unabhängige exter
 seg-4a3ebec6d011 = <b>{ "176" } von { "412" }</b> Fähigkeiten gegen unabhängige externe Referenzen validiert; { "232" } ehrlich als modelliert gekennzeichnet, { "4" } im Besitz von Partnern. Jede Fähigkeit trägt in einem maschinengeprüften Register genau eine Kennzeichnung: VALIDATED (eine unabhängige externe Referenz stimmt überein: reale Daten, eine unabhängige Implementierung oder veröffentlichte Referenzvektoren), MODELLED (in sich konsistent, und das wird offen gesagt) oder PARTNER (ein Hardware-Partner besitzt sie). Zu den Prüfungen gehören: alle { "666" } SGP4-Vektoren (Simplified General Perturbations { "4" }) von AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 bis auf { "4.12" } mm und das Cowell-Kraftmodell bis auf { "0.08" } m gegen Orekit { "12.2" }.
 
 seg-d69651a71fbe = Wie eine Fähigkeit ihre Kennzeichnung erwirbt: Fähigkeit, unabhängige Referenz, Test, Registerkennzeichnung. Der Verifikationsstatus über alle { "412" } Fähigkeiten: { "176" } validiert, { "232" } modelliert, { "4" } im Besitz von Partnern
+
+# attr:alt
+seg-297f274cff37 = Eine offene Engine im Zentrum, kshana { $version }, mit einer typisierten Verteilung über { "75" } Arten; darum herum die Befehlszeile, die Rust-Bibliothek, Python, WebAssembly und Kshana Studio, der MCP-Server, das Docker-Image und das JetBrains-Plugin
+
+# text
+seg-2a0c0ee20fdb = Die ganze Engine ist kostenlos unter der AGPL-3.0. Wenn ein Programm mehr braucht als die offene Engine, gibt es zwei Wege, und jeder beginnt mit einer Nachricht an Ashforde® OÜ (<a1>contact@ashforde.org</a1>): eine individuelle Studie, eine MODELLED-Studie zur PNT-Resilienz Ihres Systems, die mit der offenen Engine für Sie erstellt wird, oder eine Partnerschaft, gemeinsame Arbeit an Daten, Hardware oder Forschung, die die offene Engine prüfen kann. Es gibt keine Preise; siehe <a2>Mit uns arbeiten</a2>.

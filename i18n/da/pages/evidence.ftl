@@ -2240,10 +2240,6 @@ seg-1d45f4717196 = Fra repositoriet
 
 seg-b366150de755 = Anmod om et studie
 
-seg-ac7e1a5e344a = Pro
-
-seg-6d3d0f8c9b7c = Anmod om en Pro-evaluering
-
 seg-8f101c803442 = Hver funktion bærer <s1>sin evidens.</s1>
 
 seg-4f6445e5dd61 = Verifikationsmatrix <b>v{ $version }</b>
@@ -2259,8 +2255,6 @@ seg-8a1cef0b9561 = Valideret: en uafhængig ekstern reference er enig
 seg-d5c32303297d = Læs registeret
 
 seg-f6112ab2dfdf = Registeret, resultaterne, reproducerbarhedsstemplet og testene bag dem ligger alle i den åbne motor.
-
-seg-69df15091cab = Pakker evidensen i en reproducerbar bevispakke af revisionskvalitet til en gennemgangskomité. <a1>Se nedenfor</a1>
 
 seg-9906d9824f3e = Besvarer dit eget spørgsmål med de samme mærker, ikke en certificering. <a1>Se nedenfor</a1>
 
@@ -3174,8 +3168,6 @@ seg-7091847e1c77 = En publiceret model eller et dokumenteret modelvalg, internt 
 
 seg-1d17589ad647 = Konstruktion af rumfartøjets bus, navigationsnyttelast og antennehardware, kvantenyttelastens hardware og produktsikring af flyvehardware. Kshana gør ikke krav på nogen af dem; en partner ejer dem.
 
-seg-5af3d58e83fa = <b>Med Pro:</b> et <b>missionsdossier</b> kontrollerer hvert krav mod rigtige kørsler og beholder disse etiketter i sin verifikationsmatrix: et krav, der er opfyldt på et grundlag, der er MODELLED eller PARTNER, bliver markeret. <a1>Se et rigtigt dossier</a1>
-
 seg-400016e22379 = Valideringsregister
 
 seg-20ec758fe328 = Hver række navngiver sit krav, sin status og det modul, der implementerer det. Åbn en række for dens reference og tests, eller vælg et domæne for at indsnævre.
@@ -3670,8 +3662,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 
 seg-17ab1aee875b = Genereret ud fra motorens verifikationsmatrix og fastlåst af en test. Rul i listen, eller åbn en række for dens funktion, reference og tests. Den fulde tabel med alle kolonner på én gang findes i dokumentationen: <a1>Funktionsreference</a1>.
 
-seg-41da0459d87a = Har du brug for dette register som en reproducerbar bevispakke i revisionskvalitet til et bedømmelsesorgan? <a1>Kshana Pro pakker det</a1>.
-
 seg-72a49f4a8a52 = Reproducerbar som standard
 
 seg-fa37e615f55e = Kør den igen. Få de samme tal.
@@ -3717,16 +3707,6 @@ seg-48fb720acd5b = Taler de formater, du allerede indberetter i.
 seg-4f2bf101ab05 = { "18" } standarder og formater, som motoren implementerer. Et grønt mærke betyder, at den er kontrolleret mod rigtige data, et publiceret eksempel eller en uafhængig referenceimplementering.
 
 seg-4dbf9694677e = Når en gennemgang kræver mere
-
-seg-481e625b04be = Samme belæg, pakket eller udført for dig.
-
-seg-d2c76b1353a9 = Motoren og alt ovenfor forbliver gratis. To betalte veje bygger videre på dem, under kontrakt.
-
-seg-1e1e6d431868 = Kshana Pro: et missionsdossier og en bevispakke
-
-seg-20582558a93f = Kshana Pro pakker det belæg, en gennemgang eller et indkøbsudvalg beder om, reproducerbart. Det bygger på dette register, hvor hver funktion navngiver sin uafhængige reference og sin test, og på det stempel, hvert resultat bærer. Med én kommando kontrollerer et missionsdossier hvert krav mod rigtige kørsler og skriver en verifikationsmatrix med dens åbne punkter og en PDF (Portable Document Format).
-
-seg-1c8effb9400a = Se et rigtigt dossier
 
 seg-c24f4ecd4d42 = Et skræddersyet studie: dit spørgsmål, besvaret
 
@@ -4125,3 +4105,21 @@ seg-c321a2dafd3e = Alle { "412" }
 seg-bc4726a0baf1 = Modelleret { "232" }
 
 seg-40e80b22723c = Valideringsregister, { "412" } rækker, kan rulles
+
+# text
+seg-4915d6a4e775 = Partnerskab
+
+# text
+seg-44895841a3fe = Foreslå et partnerskab
+
+# text
+seg-d1397785f2cd = Samme evidens, udført for dig eller bragt videre sammen.
+
+# text
+seg-d054810dd301 = Motoren og alt ovenfor forbliver gratis. To veje bygger på dem, og hver begynder med en besked.
+
+# text
+seg-8f03d481b909 = Et partnerskab: en uafhængig reference, som registret ikke har
+
+# text
+seg-fb7eb4fc290a = Forskningspartnere bringer en uafhængig reference, der kan flytte en MODELLED række mod VALIDATED, eller et scenarie, som motoren bør dække. Hardwarepartnere ejer de rækker, der er betegnet PARTNER; Kshana har ingen uafhængig reference for dem.

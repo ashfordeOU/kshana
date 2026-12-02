@@ -404,8 +404,6 @@ seg-65bab13d3eb4 = Openen in de JetBrains Marketplace
 
 seg-8b49f6477e8f = Open kern
 
-seg-3a199156b86e = Elk onderdeel op deze pagina is de vrije open kern, onder de AGPL-3.0 of een commerciële licentie voor gesloten integratie. Wilt u het in uw toolchain geïntegreerd hebben, of een studie voor u laten uitvoeren? <a1>Studie op maat</a1>. Bewijspakketten en gekalibreerde modellen: <a2>{ -brand } Pro</a2>.
-
 seg-c9844e6afd41 = De benchmark uitvoeren
 
 seg-bd7b70852d88 = De benchmark uitvoeren.
@@ -803,3 +801,6 @@ seg-56bf1281e330 = Een opgenomen sessie met de kshana-mcp-server (Model Context 
 seg-19751efb1461 = <b>{ "53" } hulpmiddelen</b> via de openbare { -brand }-API (application programming interface), in het officiële MCP-register als <c1/>. Baanexports: SP3 (Standard Product { "3" }) en CCSDS (Consultative Committee for Space Data Systems) OMM en OEM (berichten met gemiddelde baanelementen en efemeriden, TEME: True Equator, Mean Equinox-stelsel). Registreer het onder <b>AI-assistent (MCP-server)</b> of <b>Docker-image</b>. <a1>Documentatie van de MCP-server</a1>
 
 seg-1b9e5d8ce426 = { "53" } hulpmiddelen die een AI-assistent kan aanroepen, elk een dunne laag om de publieke API
+
+# text
+seg-df11763708b5 = Elk oppervlak op deze pagina is de gratis open kern, onder de AGPL-3.0 of een commerciële licentie voor gesloten integratie. Wilt u het geïntegreerd in uw toolchain, of een studie die voor u wordt uitgevoerd? <a1>Studie op maat</a1>. Data, hardware of onderzoek om samen te controleren? <a2>Partnerschap</a2>.

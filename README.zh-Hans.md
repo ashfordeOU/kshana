@@ -29,7 +29,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-3F4B67?style=flat-square&labelColor=0A1226" height="18" alt="许可证：AGPL-3.0-only"></a>
   <br>
   <a href="https://doi.org/10.5281/zenodo.20528627"><img src="https://img.shields.io/badge/DOI-zenodo.20528627-7E4B00?style=flat-square&labelColor=0A1226" height="18" alt="DOI 10.5281/zenodo.20528627，涵盖每个发布版本的 Zenodo 概念记录"></a>
-  <a href="#editions"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="可从 Ashforde® OÜ 获得商业许可，见“版本”一节"></a>
+  <a href="#work-with-us"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="可从 Ashforde® OÜ 获得商业许可，见“与我们合作”"></a>
   <a href="https://crates.io/crates/kshana"><img src="https://img.shields.io/crates/v/kshana?label=crates.io&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="crates.io 上的 kshana，当前发布版本"></a>
   <a href="https://pypi.org/project/kshana/"><img src="https://img.shields.io/pypi/v/kshana?label=PyPI&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="PyPI 上的 kshana，当前发布版本"></a>
   <a href="https://www.npmjs.com/package/kshana"><img src="https://img.shields.io/npm/v/kshana?label=npm&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="npm 上的 kshana，当前发布版本"></a>
@@ -86,7 +86,7 @@
 - [一次运行如何进行](#how-a-run-works)、[任务](#missions)
 - [证据](#evidence)：台账、[能力领域](#capability-domains)
 - [安装](#install)、[架构](#architecture)（及[图示](#diagrams)）、[AI 助手](#ai-assistant)
-- [版本](#editions)、[研究](#research)、[引用](#cite)、[许可证](#licence)
+- [与我们合作](#work-with-us)、[研究](#research)、[引用](#cite)、[许可证](#licence)
 - [参考](#reference)：用法、场景格式、输出、仓库结构、常见问题、故障排除、版本管理、路线图、贡献、文档
 
 </details>
@@ -602,13 +602,7 @@ Studio 的源代码及其构建说明见 [`web/README.md`](web/README.md)。
 
 [kshana.dev](https://kshana.dev) 的其余部分由本仓库自身的文件和
 引擎运行构建而成：任务、能力、证据台账、已发表的研究以及
-版本。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/site/site-strip-dark.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/site/site-strip-light.jpg">
-  <img src="docs/assets/readme/site/site-strip-light.jpg" alt="kshana.dev 的三个页面并排显示。首页主视觉：名称行 Kshana · क्षण · 精确的瞬间，位于标题“演练 GNSS 失效的那一分钟”之上，下方是引擎 v0.40.0 一次真实运行的任务控制台（一个地球仪和三张实时图表：时钟时间误差、载噪比和保护级）。证据页的已发表研究：基于这个开源引擎的六篇 arXiv 论文，最新的一篇带有一张引擎图。版本页的 Kshana Pro，同一个引擎，功能放大：免费版运行一个场景，Pro 回答项目层面的问题。" width="100%">
-</picture>
+如何与我们合作。
 
 <a id="capabilities"></a>
 ## 能力
@@ -886,7 +880,7 @@ Kit）或 Orekit；它与它们并列使用，并与它们交换文件。量子�
 而不是替代品）。界定这一范围是有意为之。如果你需要第一性原理的冷原子
 干涉仪误差预算（例如 CARIOQA-PMP 级——Cold Atom Rubidium Interferometry
 in Orbit for Quantum Accelerometry, Pathfinder Mission Preparation——或 X-37B 式验证），请参阅
-P2 路线图并[与我们联系](#support--professional-services)开展合作。
+P2 路线图并[与我们联系](#work-with-us)开展合作。
 
 </details>
 
@@ -1254,13 +1248,12 @@ console.log(summary(toml));
 
 一个开源引擎位于中心，每种接口都运行它：命令行、Rust
 库、Python、WebAssembly 和 Kshana Studio、MCP 服务器、Docker 镜像以及
-JetBrains 插件。同一个场景文件在每种接口上都给出相同的字节。Kshana Pro 作为
-独立的叠加层位于其上，它依赖引擎，从不分叉引擎。
+JetBrains 插件。同一个场景文件在每种接口上都给出相同的字节。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/architecture-light.svg">
-  <img src="docs/assets/readme/architecture-light.svg" alt="Kshana 的架构：一个开源引擎位于中心，即采用 AGPL-3.0 的 kshana 0.40.0，带有 api::run_toml（对每种类型的类型化分派）以及包含 413 项能力的验证台账（176 项 VALIDATED、233 项 MODELLED、4 项 PARTNER）。在其周围，每种接口都运行同一个引擎：命令行（cargo install kshana）；Rust 库（cargo add kshana）；Python（pip install kshana）；WebAssembly + Kshana Studio（npm install kshana）；MCP 服务器（cargo install kshana-mcp）；Docker 镜像（ghcr.io/ashfordeou/kshana-mcp）；JetBrains 插件（Marketplace：&quot;Kshana&quot;）。在其下方是 Kshana Pro，一个专有叠加层，它将开源引擎作为库来依赖，从不分叉它，也不添加任何物理模型。" width="100%">
+  <img src="docs/assets/readme/architecture-light.svg" alt="Kshana 的架构：一个开源引擎位于中心，即采用 AGPL-3.0 的 kshana 0.40.0，带有 api::run_toml（对每种类型的类型化分派）以及包含 413 项能力的验证台账（176 项 VALIDATED、233 项 MODELLED、4 项 PARTNER）。在其周围，每种接口都运行同一个引擎：命令行（cargo install kshana）；Rust 库（cargo add kshana）；Python（pip install kshana）；WebAssembly + Kshana Studio（npm install kshana）；MCP 服务器（cargo install kshana-mcp）；Docker 镜像（ghcr.io/ashfordeou/kshana-mcp）；JetBrains 插件（Marketplace：&quot;Kshana&quot;）。" width="100%">
 </picture>
 
 <details>
@@ -1493,109 +1486,30 @@ OpenCPN 集成提供数据：[`docs/MARINE-INTEGRATIONS.md`](docs/MARINE-INTEGRA
 
 </details>
 
-<a id="editions"></a>
-## 版本
+<a id="work-with-us"></a>
+## 与我们合作
 
-整个引擎是免费的。Kshana Pro 和定制研究面向有更多需求的项目，
-每条付费途径都从一条消息开始：这里不列价格。
+整个引擎是免费的：全部 93 种场景类型，没有功能限制，依 AGPL-3.0 提供。
+当项目需要的不止开源引擎时，有两条途径，每条都从一条消息开始。
+这里不列价格。
 
-| | 免费版 | Kshana Pro | 定制研究 |
+| | 免费 | 定制研究 | 合作伙伴关系 |
 |---|---|---|---|
-| 它是什么 | 整个开源引擎，全部 92 种场景类型，没有功能限制 | 同一引擎之上的专有叠加层，依合同提供 | 为你完成的、针对你的系统的 MODELLED PNT 韧性研究 |
-| 许可证 | AGPL-3.0（GNU Affero 通用公共许可证第 3 版），或商业许可证 | 专有 | 合同 |
-| 如何开始 | [安装](#install)或打开 [kshana.dev](https://kshana.dev) | [申请 Pro 评估](mailto:contact@ashforde.org?subject=Kshana%20Pro%20evaluation) | [申请研究](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) |
+| 是什么 | 完整的开源引擎 | 由我们使用开源引擎为你的系统完成一项 MODELLED 的 PNT 韧性研究 | 在开源引擎能够核查的数据、硬件或研究上开展联合工作 |
+| 许可 | AGPL-3.0 或商业许可 | 合同 | 协议 |
+| 如何开始 | [安装](#install)或打开 [kshana.dev](https://kshana.dev) | [申请研究](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) | [提议合作](mailto:contact@ashforde.org?subject=Kshana%20partnership) |
 
-Pro 是什么，用 [`docs/PRO.md`](docs/PRO.md) 中的话来说：
+**定制研究。** 我们使用开源引擎为你的系统、威胁和任务建模，并交付
+场景文件、结果和一份书面报告。每个数字都可以由你收到的文件重新运行得出。
+研究是 MODELLED 分析，不是认证。
 
-> **开源 Kshana 的严格超集。** Pro 将开源引擎作为库来依赖，
-> 从不分叉它。每种开源场景类型都能在 Pro 中原样运行，开源场景
-> 在 Pro 中运行完全不需要许可证。
->
-> **没有新的物理。** Pro 不添加也不改变任何物理模型。Pro 的每个数字都
-> 来自开源引擎的运行，因此 Pro 的数字与其所来源的开源场景类型一样可信，
-> 绝不会更可信。
-
-Pro 回答项目的下一步问题：飞哪种设计（设计优化器及其
-帕累托前沿），答案有多确定（不确定性与敏感性），以及任务
-是否满足其需求（任务档案、需求可追溯性、权衡研究、
-场景回归检查、时钟数字孪生、研究档案以及本地部署
-服务）。它还监视一组战役数字，当某个数字变差时使流水线失败，
-在两个方向上对照开放的卫星导航信号测试候选信号计划
-（频谱共存），并在带哈希链交付台账的本地作业服务中
-排队执行研究。每一项及其产出和不做的事情，都在
-[`docs/PRO.md`](docs/PRO.md) 中说明。Pro 产出的任何内容都不是认证，定制研究
-也不是认证。
-
-<details>
-<summary>Kshana Pro 从开源引擎读取什么，以及来自 Ashforde® OÜ 的支持</summary>
-
-<br>
-
-**Kshana Pro 建立在什么之上。** Pro 的每个部分都基于开源引擎工作，并保持
-引擎不变：
-
-- **设计优化器、不确定性研究和任务档案**通过引擎的公共接口运行开源引擎
-  场景，并根据运行结果计算每个数字。每项输出都保留开源引擎为
-  每个数字给出的 VALIDATED、MODELLED 或 PARTNER 等级，绝不会更高。
-- **时钟数字孪生**使用开源引擎的时钟模型及其 Allan 偏差
-  估计器：孪生体按器件已公布的 Allan 预算校准，然后用
-  开源估计器估计孪生体的 Allan 偏差来进行检查。
-- **权衡研究**将每个架构选项作为开源引擎场景原样运行，
-  并根据从每次运行结果中读取的品质因数对选项排序。
-- **战役监视**从包中各场景的开源引擎运行结果中读取其数字，
-  并与上一次通过的运行进行比较。
-- **频谱共存**从 `leo-signal` 和 `constellation-design` 类型的开源引擎运行中
-  读取每个物理数字，只添加对可见卫星的求和
-  以及对各计划的排序。
-- **本地作业服务**通过同一个引擎运行开源和 Pro 场景，
-  并按运行返回的原样存储每个结果。
-- **证据包**为每次运行记录开源引擎在其结果上标记的场景哈希，
-  因此包中的数字可以通过重新运行其场景来复现。
-- **系统工程与项目工具。** Kshana Pro 的基于模型的
-  系统工程（MBSE）与项目工具对照开源引擎的运行检查项目的需求：
-  它导入以逗号分隔值（CSV）形式表示的需求，或以需求交换格式（ReqIF）或
-  系统建模语言第 2 版（SysML v2）文本的一个有文档说明的子集表示的需求，
-  根据一次运行写出的值，带单位地评估每条验收
-  准则，并生成验证交叉引用矩阵（VCRM）、SysML v2 模型、变更影响报告和离线
-  证据包。它不重新运行也不重新计算任何内容，只读取开源引擎
-  发布的内容：每次运行的 `result.json`（准则所指的字段、其单位、
-  由场景哈希、随机种子、引擎版本和模式版本组成的可复现性标记，以及
-  该运行的标签和数字等级）、其 `report.json`（类型、可复现性记录和
-  能力标签）、场景文件（其哈希、类型、随机种子和参数）、
-  字段单位模式（每个字段的单位、来源和证据等级）以及
-  验证矩阵（每项能力的 VALIDATED、MODELLED 或 PARTNER 标签）。
-
-<a id="support--professional-services"></a>
-### 支持与专业服务
-
-Kshana 采用 AGPL-3.0 免费开源，**由 Ashforde® OÜ**（爱沙尼亚）**专业开发和
-维护**。开源引擎本身是完整且可用的。
-对于有更多需求的组织，Ashforde® OÜ 提供：
-
-- **商业支持与集成**——将 Kshana 嵌入你的工具链、定制
-  场景以及优先修复。
-- **定制传感器模型**——按你的硬件校准，包括在私有叠加层中维护的
-  出口敏感韧性模型。
-- **Kshana Pro**——专有的基于模型的系统工程（MBSE）与项目
-  工具，对照开源引擎的运行检查项目的需求，并
-  生成验证交叉引用矩阵（VCRM）、系统建模语言
-  第 2 版（SysML v2）模型、变更影响报告和离线证据包。它
-  不重新运行任何内容，只读取引擎发布的输出：每次运行的 `result.json`
-  和 `report.json`、场景文件、字段单位模式以及验证
-  矩阵的标签（完整列表见[版本](#editions)）。
-- **Kshana Pro 设计、不确定性与任务工具**——设计空间的帕累托前沿、
-  数千次运行上的不确定性与敏感性，以及带验证矩阵和 PDF 的
-  一条命令生成的任务档案；见 [`docs/PRO.md`](docs/PRO.md)。
-- **Kshana Pro 战役监视、频谱共存与作业服务**——当被监视的数字变差时
-  失败的流水线、在两个方向上对照开放卫星导航信号测试的信号计划，
-  以及带哈希链交付台账的本地作业队列；见 [`docs/PRO.md`](docs/PRO.md)。
-- 关于量子/经典 PNT 性能分析的**培训与咨询**。
-
-这是开放核心模式：引擎采用开放许可，并将一直如此；维持
-业务的是专业知识、支持和专有扩展——而不是许可费。
-联系 **contact@ashforde.org** · [ashforde.org](https://ashforde.org)。
-
-</details>
+**合作伙伴关系。**
+- **数据合作伙伴**共享录制数据或测量值；`kshana partner check` 只检查
+  提交内容的格式，不做任何评分（[`docs/PARTNER-DATA.md`](docs/PARTNER-DATA.md)）。
+- **硬件合作伙伴**负责验证矩阵中标注为 PARTNER 的能力；
+  对于这些行，Kshana 不持有参考基准（oracle）。
+- **研究合作伙伴**带来能将 MODELLED 行推向 VALIDATED 的独立参考基准（oracle），
+  或引擎应当覆盖的场景。
 
 <a id="research"></a>
 ## 研究
@@ -2260,7 +2174,7 @@ AGPL 的著佐权（copyleft）条款（特别是：如果你修改了 Kshana �
 向这些用户提供你修改后的源代码）。如果这不适合你——例如你需要
 将 Kshana 嵌入专有产品或运行闭源网络服务——可以从 Ashforde® OÜ 获得商业
 许可证；见 [`LICENSING.md`](LICENSING.md) 和
-[支持](#support--professional-services)。
+[与我们合作](#work-with-us)。
 
 </details>
 
@@ -2400,7 +2314,6 @@ IMU 误差预算、两个独立的（时钟 + 位置）卡尔曼估计器（以
 | [可复现性与来源](docs/REPRODUCIBILITY.md) | 审阅者 / 打包者 | 确定性保证、基准固定、SBOM（软件物料清单）、构建来源证明 |
 | [Wheel 平台标签](docs/WHEEL_TAGS.md) | 打包者 | abi3 Python wheel 矩阵——`pip install kshana` 解析到哪个平台标签 |
 | [定位](docs/POSITIONING.md) | 评估者 | Kshana 相对于 RTKLIB/gLAB 的位置（互补），以及无需安装的浏览器层 |
-| [Kshana Pro](docs/PRO.md) | 评估者 / 项目经理 | 专有的 Pro 叠加层在同一引擎之上增加了什么：设计优化器、不确定性与敏感性、任务档案、战役监视、频谱共存、本地作业服务、需求可追溯性；每项产出什么以及不做什么 |
 | [技术报告](paper/kshana-technical-report.md) · [JOSS 论文](paper/paper.md) | 审阅者 / 引用者 / 评估者 | 完整的扩展研究论文——架构、各领域模型、验证、案例研究和局限——以及简洁的 JOSS（Journal of Open Source Software）投稿 |
 | [SGP4 验证](docs/SGP4-VALIDATION.md) | 审阅者 / 引用者 | 与 AIAA 2006-6753 参考的一致性（666 个状态，约 4 mm）**以及**与独立的 `sgp4` crate 的直接对比（一致到亚微米 / 4.12 mm） |
 | [力模型验证](docs/AGENCY-ORBIT-VALIDATION.md) | 审阅者 / 引用者 | 全力模型引擎（`src/precise_od.rs`）对机构星历的拟合——方法和经验证的残差 |

@@ -24,7 +24,6 @@ site-footer-benchmark = 基准测试
 site-footer-install = 安装
 site-footer-mcp = MCP 服务器
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · Ashforde® OÜ 出品 · AGPL-3.0，另提供商业许可选项
 site-footer-provenance = 每张图表均绘自引擎 v{ $version } 的一次已记录运行，并注明其场景、随机种子和复现路径。
 
@@ -809,11 +808,7 @@ studio-main-every-panel-and-field = 每个面板和字段
 
 studio-main-the-advanced-view-is-the = 高级视图是完整的仪表板：本次运行的每个面板并排显示，并包含场景的每个字段、扫描、比较以及引擎自身的报告。它会以您的设置在此场景上打开。
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = 申请评估
 
 studio-main-talk-to-us-about-a = 就商业许可与我们联系
 

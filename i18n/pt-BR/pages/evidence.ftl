@@ -3508,12 +3508,6 @@ seg-1d45f4717196 = Do repositório
 seg-b366150de755 = Solicitar um estudo
 
 # text
-seg-ac7e1a5e344a = Pro
-
-# text
-seg-6d3d0f8c9b7c = Solicitar uma avaliação do Pro
-
-# text
 seg-8f101c803442 = Toda capacidade traz <s1>a sua evidência.</s1>
 
 # text
@@ -3536,9 +3530,6 @@ seg-d5c32303297d = Leia o registro
 
 # text
 seg-f6112ab2dfdf = O registro, os resultados, o carimbo de reprodutibilidade e os testes por trás deles estão todos no motor aberto.
-
-# text
-seg-69df15091cab = Reúne as evidências em um pacote de evidências reprodutível, com rigor de auditoria, para um comitê de revisão. <a1>Veja abaixo</a1>
 
 # text
 seg-9906d9824f3e = Responde à sua própria pergunta com os mesmos rótulos, não uma certificação. <a1>Veja abaixo</a1>
@@ -4918,9 +4909,6 @@ seg-7091847e1c77 = Um modelo publicado ou uma escolha de modelagem documentada, 
 # text
 seg-1d17589ad647 = Engenharia do barramento da espaçonave, carga útil de navegação e hardware de antena, hardware de carga útil quântica e garantia de produto de hardware de voo. O Kshana não reivindica nenhum deles; um parceiro é responsável por eles.
 
-# text
-seg-5af3d58e83fa = <b>Com o Pro:</b> um <b>dossiê de missão</b> verifica cada requisito com execuções reais e mantém estes rótulos em sua matriz de verificação: um requisito atendido em base MODELLED ou PARTNER é sinalizado. <a1>Veja um dossiê real</a1>
-
 # attr:aria-label, text
 seg-400016e22379 = Registro de validação
 
@@ -5663,9 +5651,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 seg-17ab1aee875b = Gerado a partir da matriz de verificação do motor e fixado por um teste. Role a lista ou abra uma linha para ver sua capacidade, sua referência independente e seus testes. A tabela completa, com todas as colunas de uma vez, está na documentação: <a1>Referência de capacidades</a1>.
 
 # text
-seg-41da0459d87a = Precisa deste registro como um pacote de evidências reprodutível, de nível de auditoria, para uma banca de revisão? <a1>O Kshana Pro o empacota</a1>.
-
-# text
 seg-72a49f4a8a52 = Reprodutível por padrão
 
 # text
@@ -5742,21 +5727,6 @@ seg-4f2bf101ab05 = { "18" } normas e formatos que o motor implementa. Uma marca 
 
 # attr:aria-label, text
 seg-4dbf9694677e = Quando uma revisão exige mais
-
-# text
-seg-481e625b04be = A mesma evidência, empacotada ou feita para você.
-
-# text
-seg-d2c76b1353a9 = O motor e tudo o que está acima continuam gratuitos. Dois caminhos pagos se apoiam neles, sob contrato.
-
-# text
-seg-1e1e6d431868 = Kshana Pro: um dossiê de missão e um pacote de evidências
-
-# text
-seg-20582558a93f = O Kshana Pro empacota, de forma reprodutível, as evidências que uma banca de revisão ou de aquisição pede. Ele se apoia neste registro, em que cada capacidade nomeia sua referência independente e seu teste, e no carimbo que todo resultado traz. Em um único comando, um dossiê de missão verifica cada requisito com execuções reais e grava uma matriz de verificação com seus itens em aberto e um PDF (Portable Document Format).
-
-# text
-seg-1c8effb9400a = Veja um dossiê real
 
 # text
 seg-c24f4ecd4d42 = Um estudo sob medida: sua pergunta, respondida
@@ -6294,3 +6264,21 @@ seg-c321a2dafd3e = Todas { "412" }
 seg-bc4726a0baf1 = Modeladas { "232" }
 
 seg-40e80b22723c = Registro de validação, { "412" } linhas, rolável
+
+# text
+seg-4915d6a4e775 = Parceria
+
+# text
+seg-44895841a3fe = Propor uma parceria
+
+# text
+seg-d1397785f2cd = As mesmas evidências, feitas para você ou levadas adiante em conjunto.
+
+# text
+seg-d054810dd301 = O motor e tudo o que está acima continuam gratuitos. Dois caminhos se apoiam neles, e cada um começa com uma mensagem.
+
+# text
+seg-8f03d481b909 = Uma parceria: uma referência independente que o registro não tem
+
+# text
+seg-fb7eb4fc290a = Parceiros de pesquisa trazem uma referência independente que pode levar uma linha MODELLED em direção a VALIDATED, ou um cenário que o motor deveria cobrir. Parceiros de hardware são donos das linhas rotuladas PARTNER; o Kshana não tem referência independente para elas.

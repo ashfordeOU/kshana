@@ -27,7 +27,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-3F4B67?style=flat-square&labelColor=0A1226" height="18" alt="Licence: AGPL-3.0-only"></a>
   <br>
   <a href="https://doi.org/10.5281/zenodo.20528627"><img src="https://img.shields.io/badge/DOI-zenodo.20528627-7E4B00?style=flat-square&labelColor=0A1226" height="18" alt="DOI 10.5281/zenodo.20528627, the Zenodo concept record of every release"></a>
-  <a href="#editions"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="A commercial licence is available from Ashforde® OÜ, see Editions"></a>
+  <a href="#work-with-us"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="A commercial licence is available from Ashforde® OÜ, see Work with us"></a>
   <a href="https://crates.io/crates/kshana"><img src="https://img.shields.io/crates/v/kshana?label=crates.io&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana on crates.io, the current published version"></a>
   <a href="https://pypi.org/project/kshana/"><img src="https://img.shields.io/pypi/v/kshana?label=PyPI&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana on PyPI, the current published version"></a>
   <a href="https://www.npmjs.com/package/kshana"><img src="https://img.shields.io/npm/v/kshana?label=npm&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana on npm, the current published version"></a>
@@ -85,7 +85,7 @@
 - [How a run works](#how-a-run-works), [Missions](#missions)
 - [Evidence](#evidence): the ledger, [capability domains](#capability-domains)
 - [Install](#install), [Architecture](#architecture) (and the [diagrams](#diagrams)), [AI assistant](#ai-assistant)
-- [Editions](#editions), [Research](#research), [Cite](#cite), [Licence](#licence)
+- [Work with us](#work-with-us), [Research](#research), [Cite](#cite), [Licence](#licence)
 - [Reference](#reference): usage, scenario format, output, repository layout, FAQ, troubleshooting, versioning, roadmap, contributing, documentation
 
 </details>
@@ -630,14 +630,8 @@ The Studio's source and its build notes are in [`web/README.md`](web/README.md).
 ### The site
 
 The rest of [kshana.dev](https://kshana.dev) is built from this repository's own files and
-engine runs: missions, capabilities, the evidence ledger, the published research and the
-editions.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/site/site-strip-dark.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/site/site-strip-light.jpg">
-  <img src="docs/assets/readme/site/site-strip-light.jpg" alt="Three pages of kshana.dev side by side. The Home hero: the name line Kshana · क्षण · the precise instant above the headline Rehearse the minute GNSS goes dark, with the mission console of a real run of engine v0.41.0 (a globe and three live charts: clock time error, carrier-to-noise density and protection level). Evidence, Published research: the six arXiv papers built on the open engine, the newest with an engine figure. Editions, Kshana Pro, the same engine, amplified: Free runs one scenario, Pro answers the programme's question." width="100%">
-</picture>
+engine runs: missions, capabilities, the evidence ledger, the published research and how to
+work with us.
 
 ## Capabilities
 
@@ -914,7 +908,7 @@ maneuver / orbit-determination building blocks, but is the performance-simulatio
 *above* GMAT (General Mission Analysis Tool)/Orekit, not a replacement). Owning this scope is deliberate. If you need first-principles cold-atom
 interferometer error budgets (e.g. CARIOQA-PMP-grade — Cold Atom Rubidium Interferometry
 in Orbit for Quantum Accelerometry, Pathfinder Mission Preparation — or X-37B-style validation), see
-the P2 roadmap and [get in touch](#support--professional-services) to collaborate.
+the P2 roadmap and [get in touch](#work-with-us) to collaborate.
 
 </details>
 
@@ -1274,13 +1268,12 @@ console.log(summary(toml));
 
 One open engine sits at the centre, and every surface runs it: the command line, the Rust
 library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the
-JetBrains plugin. The same scenario file gives the same bytes on each. Kshana Pro sits on
-top as a separate overlay that depends on the engine and never forks it.
+JetBrains plugin. The same scenario file gives the same bytes on each.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/architecture-light.svg">
-  <img src="docs/assets/readme/architecture-light.svg" alt="Kshana's architecture: one open engine at the centre, kshana 0.41.0 under the AGPL-3.0, with api::run_toml, a typed dispatch over every kind, and the verification ledger of 413 capabilities (176 VALIDATED, 233 MODELLED, 4 PARTNER). Around it, every surface runs the same engine: Command line (cargo install kshana); Rust library (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker image (ghcr.io/ashfordeou/kshana-mcp); JetBrains plugin (Marketplace: &quot;Kshana&quot;). Below it, Kshana Pro, a proprietary overlay that depends on the open engine as a library and never forks it, and adds no physical model." width="100%">
+  <img src="docs/assets/readme/architecture-light.svg" alt="Kshana's architecture: one open engine at the centre, kshana 0.41.0 under the AGPL-3.0, with api::run_toml, a typed dispatch over every kind, and the verification ledger of 413 capabilities (176 VALIDATED, 233 MODELLED, 4 PARTNER). Around it, every surface runs the same engine: Command line (cargo install kshana); Rust library (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker image (ghcr.io/ashfordeou/kshana-mcp); JetBrains plugin (Marketplace: &quot;Kshana&quot;)." width="100%">
 </picture>
 
 <details>
@@ -1511,110 +1504,29 @@ in the official MCP registry as `io.github.ashfordeOU/kshana-mcp`.
 
 </details>
 
-## Editions
+## Work with us
 
-The whole engine is free. Kshana Pro and custom studies are for programmes that need more,
-and every paid route starts with a message: there are no prices here.
+The whole engine is free: all 93 scenario kinds, no feature gate, under the AGPL-3.0.
+When a programme needs more than the open engine, there are two routes, and each starts
+with a message. There are no prices here.
 
-| | Free | Kshana Pro | Custom study |
+| | Free | Custom study | Partnership |
 |---|---|---|---|
-| What it is | the whole open engine, all 93 scenario kinds, no feature gate | a proprietary overlay on the same engine, under contract | a MODELLED PNT-resilience study of your system, done for you |
-| Licence | AGPL-3.0 (GNU Affero General Public License, version 3), or a commercial licence | proprietary | contract |
-| How to start | [install](#install) or open [kshana.dev](https://kshana.dev) | [request a Pro evaluation](mailto:contact@ashforde.org?subject=Kshana%20Pro%20evaluation) | [request a study](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) |
+| What it is | the whole open engine | a MODELLED PNT-resilience study of your system, done for you with the open engine | joint work on data, hardware or research that the open engine can check |
+| Licence | AGPL-3.0, or a commercial licence | contract | agreement |
+| How to start | [install](#install) or open [kshana.dev](https://kshana.dev) | [request a study](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) | [propose a partnership](mailto:contact@ashforde.org?subject=Kshana%20partnership) |
 
-What Pro is, in the words of [`docs/PRO.md`](docs/PRO.md):
+**Custom studies.** We model your system, threat and mission with the open engine and
+deliver the scenario files, the results and a written report. Every figure can be re-run
+from the files you receive. A study is MODELLED analysis; it is not a certification.
 
-> **A strict superset of open Kshana.** Pro depends on the open engine as a library and
-> never forks it. Every open scenario kind runs in Pro unchanged, and an open scenario runs
-> in Pro with no licence at all.
->
-> **No new physics.** Pro adds no physical model and changes none. Every Pro number comes
-> from runs of the open engine, so a Pro figure is as trustworthy as the open scenario kind
-> it came from, and never more.
-
-Pro answers a programme's next questions: which design to fly (a design optimiser and its
-Pareto front), how sure the answer is (uncertainty and sensitivity), and whether the mission
-meets its requirements (a mission dossier, requirements traceability, trade studies, a
-scenario regression check, clock digital twins, a study dossier and an on-premises
-service). It also watches a campaign of figures and fails a pipeline when one gets worse,
-tests candidate signal plans against the open satellite-navigation signals in both
-directions (spectrum coexistence), and queues studies in an on-premises job service with a
-hash-chained delivery ledger. Each is described, with what it produces and what it does not do, in
-[`docs/PRO.md`](docs/PRO.md). Nothing Pro produces is a certification, and a custom study is
-not a certification either.
-
-<details>
-<summary>What Kshana Pro reads from the open engine, and support from Ashforde® OÜ</summary>
-
-<br>
-
-**What Kshana Pro builds on.** Every part of Pro works from the open engine and leaves
-it unchanged:
-
-- **The design optimiser, the uncertainty study and the mission dossier** run open-engine
-  scenarios through the engine's public interface and compute every number from the runs'
-  results. Each output keeps the VALIDATED, MODELLED or PARTNER tier the open engine gave
-  each figure, never a higher one.
-- **Clock digital twins** use the open engine's clock model and its Allan-deviation
-  estimator: a twin is calibrated to the device's published Allan budget, then checked by
-  estimating the twin's Allan deviation with the open estimator.
-- **Trade studies** run every architecture option as an open-engine scenario, unchanged,
-  and rank the options on a figure of merit read from each run's result.
-- **Campaign watch** reads its figures from the results of open-engine runs of the
-  scenarios in a pack, and compares them with the previous passing run.
-- **Spectrum coexistence** reads every physical number from open-engine runs of the
-  `leo-signal` and `constellation-design` kinds, and adds only the sum over the satellites
-  in view and the ranking of the plans.
-- **The on-premises job service** runs open and Pro scenarios through the same engine and
-  stores each result as the run returned it.
-- **Evidence packs** record, for each run, the scenario hash the open engine stamps on
-  its result, so a figure in a pack can be reproduced by re-running its scenario.
-- **Systems-engineering and programme tooling.** Kshana Pro's model-based
-  systems-engineering (MBSE) and programme tooling checks a programme's requirements
-  against runs of the open engine: it imports requirements as comma-separated values
-  (CSV), or as a documented subset of the Requirements Interchange Format (ReqIF) or of
-  Systems Modeling Language version 2 (SysML v2) text, evaluates each acceptance
-  criterion, with its unit, against the values a run wrote, and produces a verification
-  cross-reference matrix (VCRM), a SysML v2 model, a change-impact report and an offline
-  evidence pack. It re-runs and recomputes nothing, and reads only what the open engine
-  publishes: each run's `result.json` (the fields a criterion names, their units, the
-  reproducibility stamp of scenario hash, seed, engine version and schema version, and
-  the run's label and figure tiers), its `report.json` (kind, reproducibility record and
-  capability labels), the scenario file (its hash, kind, seed and parameters), the
-  field-units schema (each field's unit, provenance and evidence tier) and the
-  verification matrix (each capability's VALIDATED, MODELLED or PARTNER label).
-
-### Support & professional services
-
-Kshana is free and open source under the AGPL-3.0 and **professionally developed and
-maintained by Ashforde® OÜ** (Estonia). The open engine is complete and usable on its
-own. For organisations that need more, Ashforde® OÜ offers:
-
-- **Commercial support & integration** — embedding Kshana in your toolchain, custom
-  scenarios, and priority fixes.
-- **Custom sensor models** — calibrated to your hardware, including export-sensitive
-  resilience models maintained in a private overlay.
-- **Kshana Pro** — proprietary model-based systems-engineering (MBSE) and programme
-  tooling that checks a programme's requirements against runs of the open engine and
-  produces a verification cross-reference matrix (VCRM), a Systems Modeling Language
-  version 2 (SysML v2) model, a change-impact report and an offline evidence pack. It
-  re-runs nothing and reads only the engine's published outputs: each run's `result.json`
-  and `report.json`, the scenario file, the field-units schema and the verification
-  matrix's labels (the full list is under [Editions](#editions)).
-- **Kshana Pro design, uncertainty and mission tooling** — the Pareto front of a design
-  space, uncertainty and sensitivity over thousands of runs, and a one-command mission
-  dossier with a verification matrix and a PDF; see [`docs/PRO.md`](docs/PRO.md).
-- **Kshana Pro campaign watch, spectrum coexistence and job service** — a pipeline that
-  fails when a watched figure gets worse, signal plans tested against the open
-  satellite-navigation signals in both directions, and an on-premises job queue with a
-  hash-chained delivery ledger; see [`docs/PRO.md`](docs/PRO.md).
-- **Training & consulting** on quantum/classical PNT performance analysis.
-
-This is the open-core model: the engine is, and stays, openly licensed; the sustaining
-business is expertise, support, and the proprietary extensions — not license fees.
-Contact **contact@ashforde.org** · [ashforde.org](https://ashforde.org).
-
-</details>
+**Partnerships.**
+- **Data partners** share recordings or measurements; `kshana partner check` checks the
+  format of a submission and scores nothing ([`docs/PARTNER-DATA.md`](docs/PARTNER-DATA.md)).
+- **Hardware partners** own the capabilities labelled PARTNER in the verification matrix;
+  Kshana holds no oracle for those rows.
+- **Research partners** bring an independent oracle that can move a MODELLED row toward
+  VALIDATED, or a scenario the engine should cover.
 
 ## Research
 
@@ -2275,7 +2187,7 @@ AGPL's copyleft (notably: if you modify Kshana and offer it over a network, you 
 offer those users your modified source). If that does not suit you — e.g. you need to
 embed Kshana in a proprietary product or run a closed network service — a commercial
 licence is available from Ashforde® OÜ; see [`LICENSING.md`](LICENSING.md) and
-[Support](#support--professional-services).
+[Work with us](#work-with-us).
 
 </details>
 
@@ -2417,7 +2329,6 @@ entry for every user-visible change. Participation is governed by our
 | [Reproducibility &amp; provenance](docs/REPRODUCIBILITY.md) | reviewers / packagers | determinism guarantees, golden-pinning, SBOM (software bill of materials), build provenance |
 | [Wheel platform tags](docs/WHEEL_TAGS.md) | packagers | the abi3 Python wheel matrix — which platform tag `pip install kshana` resolves |
 | [Positioning](docs/POSITIONING.md) | evaluators | where Kshana sits vs RTKLIB/gLAB (complementary), and the zero-install browser tier |
-| [Kshana Pro](docs/PRO.md) | evaluators / programme managers | what the proprietary Pro overlay adds over the same engine: design optimiser, uncertainty and sensitivity, mission dossier, campaign watch, spectrum coexistence, on-premises job service, requirements traceability; what each produces and what it does not do |
 | [Technical report](paper/kshana-technical-report.md) · [JOSS paper](paper/paper.md) | reviewers / citers / evaluators | the full extended research paper — architecture, per-domain models, validation, case studies, and limitations — plus the concise JOSS (Journal of Open Source Software) submission |
 | [SGP4 validation](docs/SGP4-VALIDATION.md) | reviewers / citers | agreement with the AIAA 2006-6753 reference (666 states, ~4 mm) **and** a head-to-head against the independent `sgp4` crate (agree to sub-micron / 4.12 mm) |
 | [Force-model validation](docs/AGENCY-ORBIT-VALIDATION.md) | reviewers / citers | the full-force engine (`src/precise_od.rs`) fit to agency ephemerides — methodology and validated residuals |

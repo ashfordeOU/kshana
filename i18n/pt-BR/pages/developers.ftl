@@ -1661,9 +1661,6 @@ seg-65bab13d3eb4 = Abrir no JetBrains Marketplace
 # text
 seg-8b49f6477e8f = Núcleo aberto
 
-# text
-seg-3a199156b86e = Toda superfície desta página é o núcleo aberto gratuito, sob a AGPL-3.0 ou uma licença comercial para integração fechada. Precisa dele integrado à sua cadeia de ferramentas, ou de um estudo feito por outra pessoa? <a1>Estudo personalizado</a1>. Pacotes de evidências e modelos calibrados: <a2>Kshana Pro</a2>.
-
 # attr:aria-label
 seg-c9844e6afd41 = Executar o benchmark
 
@@ -1695,3 +1692,6 @@ seg-56bf1281e330 = Uma sessão gravada com o servidor kshana-mcp (Model Context 
 seg-19751efb1461 = <b>{ "53" } ferramentas</b> sobre a API pública (interface de programação de aplicações) do Kshana, no registro oficial de MCP como <c1/>. Exportações de órbita: SP3 (Standard Product { "3" }) e OMM e OEM do CCSDS (Consultative Committee for Space Data Systems) (mensagens de elementos médios de órbita e de efemérides, TEME: referencial True Equator, Mean Equinox). Registre-o em <b>Assistente de IA (servidor MCP)</b> ou <b>Imagem Docker</b>. <a1>Documentação do servidor MCP</a1>
 
 seg-1b9e5d8ce426 = { "53" } ferramentas que um assistente de IA pode chamar, cada uma um invólucro fino sobre a API pública
+
+# text
+seg-df11763708b5 = Todas as superfícies desta página são o núcleo aberto gratuito, sob a AGPL-3.0 ou uma licença comercial para integração fechada. Precisa dele integrado à sua cadeia de ferramentas, ou de um estudo feito para você? <a1>Estudo sob medida</a1>. Dados, hardware ou pesquisa para verificar juntos? <a2>Parceria</a2>.

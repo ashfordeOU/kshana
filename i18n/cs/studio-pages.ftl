@@ -141,9 +141,6 @@ seg-26c2c51a2409 = Dvouřádkové sady prvků dráhy, vložené sem: čtou se na
 # geometry/index.html
 seg-277e0df0547c = Nastavení
 
-# advanced/index.html
-seg-280926ba03ec = Potřebujete digitální dvojče hodin kalibrované na vaše zařízení, kompromisní studii s balíčkem důkazů auditní kvality, nebo integraci s uzavřeným zdrojovým kódem? To je Kshana Pro, dostupná na základě smlouvy. <a1>Požádejte o vyhodnocení</a1> · <a2>Promluvte si s námi o komerční licenci</a2> · <a3>Požádejte o studii</a3>
-
 # index.html
 seg-2a56e1f52830 = Nástroje
 
@@ -793,9 +790,6 @@ seg-bbdd5511b2d4 = Vyberte trasu…
 seg-bd17501804af = Syntetický příklad
 
 # advanced/index.html
-seg-bdb4733dec65 = Edice
-
-# advanced/index.html
 seg-bdf48a0aa8ee = Stav filtru <s1>Kalmanova vnitřní konzistence</s1>
 
 # training/index.html
@@ -822,9 +816,6 @@ seg-c7d4820fefdf = nepozorováno
 
 # trust/index.html
 seg-c822f981cfcf = Brána
-
-# index.html
-seg-ca95c1e1237a = Potřebujete kalibrované digitální dvojče vlastního zařízení, balíček důkazů auditní kvality nebo integraci s uzavřeným zdrojovým kódem? To je <a1>Kshana Pro</a1>, na základě smlouvy.
 
 # training/index.html
 seg-cae10fb9bff8 = Scénář
@@ -1044,12 +1035,21 @@ seg-fd4e582c272e = Vyberte jeden nebo více souborů <c1/> nebo <c2/>. Soubory A
 # geometry/index.html
 seg-fd600e95e731 = <b>Graf oblohy</b> je obloha viděná z místa: každá značka je družice ve svém azimutu (kompasový směr) a elevaci (úhel nad obzorem). Barva i tvar říkají, do které konstelace patří.
 
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: digitální dvojče hodin kalibrované na vaše zařízení, kompromisní studie s balíčkem důkazů auditní kvality nebo integrace s uzavřeným zdrojovým kódem, dostupné na základě smlouvy. <a2>Požádejte o vyhodnocení</a2> · <a3>Promluvte si s námi o komerční licenci</a3> · <a4>Požádejte o studii</a4>
-
 # advanced/index.html
 seg-fdb067cc01c0 = Otevřít validační registr
 
 # observatory/index.html
 # c1: docs/observatory/METHOD.md
 seg-ff19c890942d = Každá hodnota je MODELLED: neexistuje referenční pravda ani vnější orákulum. Poznámka k metodě je <c1/> v repozitáři.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Spolupráce s námi</a1>: MODELLED studie vašeho vlastního systému, provedená s otevřeným enginem, nebo partnerství na datech, hardwaru či výzkumu. <a2>Požádat o studii</a2> · <a3>Navrhnout partnerství</a3> · <a4>Promluvit si o komerční licenci</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Potřebujete MODELLED studii vlastního systému, nebo partnerství na datech, hardwaru či výzkumu? <a1>Spolupráce s námi</a1>. <a2>Požádat o studii</a2> · <a3>Navrhnout partnerství</a3> · <a4>Promluvit si o komerční licenci</a4>
+
+# index.html
+seg-b3ff5760ecfb = Potřebujete MODELLED studii vlastního systému, nebo partnerství na datech, hardwaru či výzkumu? <a1>Spolupráce s námi</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Spolupráce s námi

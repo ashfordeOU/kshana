@@ -54,8 +54,6 @@ seg-69c587fb2ce0 = GitHub
 
 seg-95f55687acc0 = 会社
 
-seg-37fd98ea8b9c = Kshana Pro
-
 seg-cf742dee26e9 = contact@ashforde.org
 
 seg-9ddc420c2f24 = Kshana v{ $version } · Ashforde® OÜ · AGPL-3.0（商用ライセンスも選択可能）
@@ -433,3 +431,6 @@ seg-5fee8df421d2 = ミッションスレッド
 seg-37d29d8303fe = km
 
 seg-a0d832aec3c8 = マトリクスの行の安定した ID（ID
+
+# text
+seg-f3a2a8f80c51 = 一緒に取り組む

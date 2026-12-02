@@ -24,7 +24,6 @@ site-footer-benchmark = Benchmark
 site-footer-install = Instalacja
 site-footer-mcp = Serwer MCP
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · Ashforde® OÜ · AGPL-3.0, z możliwością licencji komercyjnej
 site-footer-provenance = Każdy wykres pochodzi z zarejestrowanego przebiegu silnika w wersji v{ $version } i podaje swój scenariusz, ziarno (seed) oraz sposób jego odtworzenia.
 
@@ -829,11 +828,7 @@ studio-main-every-panel-and-field = Każdy panel i pole
 
 studio-main-the-advanced-view-is-the = Widok zaawansowany to pełny panel: wszystkie panele tego przebiegu obok siebie, każde pole scenariusza, przeglądy, porównania i raport samego silnika. Otwiera się na tym scenariuszu, z Twoimi ustawieniami.
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = Poproś o ewaluację
 
 studio-main-talk-to-us-about-a = Porozmawiaj z nami o licencji komercyjnej
 

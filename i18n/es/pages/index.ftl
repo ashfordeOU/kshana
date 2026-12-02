@@ -468,33 +468,6 @@ seg-b366150de755 = Solicitar un estudio
 # text
 seg-12f050093898 = Por qué lo necesita todo el mundo
 
-# text
-seg-d997b6a5a416 = Por qué Pro, aún más
-
-# text
-seg-4ff013b472ff = ¿Qué diseño deberíamos volar?
-
-# attr:aria-label
-seg-f4eb65b9b27a = Constelación de navegación lunar: menor número de satélites frente a disponibilidad, toda la Luna: { "608" } diseños ejecutados, un frente de Pareto de { "12" } diseños
-
-# text
-seg-c8ce2e4a6687 = ¿Con qué seguridad lo sabemos y qué determina el resultado?
-
-# attr:aria-label
-seg-049c503c23db = Holdover del reloj con un nivel de ruido incierto: del percentil 5 al 95 de { "2,000" } ejecuciones frente al límite de { "20" } ns
-
-# text
-seg-3dd37275b448 = ¿La misión satisface sus requisitos y podemos entregar esa prueba?
-
-# text
-seg-7fbde256debf = no alcanzado
-
-# text
-seg-f6ccb7a322b3 = puntos abiertos
-
-# text
-seg-6d3d0f8c9b7c = Solicitar una evaluación de Pro
-
 # attr:title
 seg-813d6d41b891 = Copiar el comando que lo reproduce
 
@@ -552,10 +525,6 @@ seg-f0e9de10d9ef = cargo install kshana<s1>Copiar</s1>
 # text
 # c1: ⌘K
 seg-ec3957c0f5f1 = Pulse <c1/> para buscar páginas, escenarios y documentación
-
-# text
-# c1:
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>El mismo motor, amplificado: { "608" } diseños, un frente de Pareto</s2>
 
 # attr:aria-label
 seg-b807a8887172 = Telemetría reproducida a partir de la ejecución de campaña encadenada
@@ -1032,15 +1001,6 @@ seg-548449af47a8 = guarda { "50" } ns
 seg-21e942dadf02 = Leyenda de la constelación
 
 # text
-seg-09d18cf767a7 = Núcleo abierto, Kshana Pro, estudio a medida
-
-# text
-seg-302606971c35 = Gratis para todos. Pro, cuando la respuesta tiene que resistir una revisión.
-
-# text
-seg-27c12083529b = Kshana Pro es una capa propietaria que depende del núcleo abierto y nunca lo bifurca, disponible bajo contrato. Sin precios en una página web: toda vía de pago empieza con un mensaje a <a1>contact@ashforde.org</a1>.
-
-# text
 seg-43ceda17e71c = Núcleo abierto · gratis · AGPL-3.0
 
 # text
@@ -1053,64 +1013,10 @@ seg-0af87a1caff4 = El mismo núcleo bajo licencia comercial, para integración c
 seg-f6406933eb77 = Instalar el motor
 
 # text
-seg-6a74a165bfd0 = Kshana Pro · bajo contrato
-
-# text
-seg-298532756f74 = El frente de Pareto de un espacio de diseño, con cada diseño del frente como un escenario que el motor gratuito vuelve a ejecutar.
-
-# text
-seg-a699256db841 = Incertidumbre y sensibilidad a lo largo de miles de ejecuciones.
-
-# text
-seg-665005551d84 = Un dosier de misión con un solo comando, con una matriz de verificación y un archivo PDF (Portable Document Format).
-
-# text
-seg-455cb5040f80 = Paquetes de evidencias reproducibles y de nivel de auditoría; gemelos digitales de reloj calibrados con el presupuesto de Allan publicado de su dispositivo; estudios comparativos de arquitectura clasificados según una figura de mérito; herramientas de ingeniería de sistemas basada en modelos (MBSE) y de programa.
-
-# text
-seg-3e30593288a1 = Qué incluye Pro
-
-# text
 seg-be42106ce1bc = Estudio a medida · hecho por nosotros
 
 # text
 seg-254836cd23af = Estudio a medida: la respuesta, no la herramienta
-
-# text
-seg-fb87be7dc462 = Un estudio modelado de resiliencia PNT de su sistema, por ejemplo una auditoría de la brecha de optimismo. No es una certificación.
-
-# text
-seg-b9d62e7772a7 = Modelos de sensores y de resiliencia calibrados con su hardware.
-
-# text
-seg-57320238c0f4 = Trabajo sujeto a control de exportaciones, bajo la habilitación y el NDA (acuerdo de confidencialidad) correspondientes.
-
-# text
-seg-e36049d768ce = Integración, formación y consultoría.
-
-# text
-seg-3303866fbf99 = El mismo motor, amplificado: salida real de Kshana Pro
-
-# text
-# c1:
-seg-f5513a1750f1 = <a1><s1><c1/>Optimizador de diseño</s1></a1>
-
-# text
-seg-2bbc6243b4b1 = <b>{ "608" } diseños</b>, todos ejecutados: el frente de Pareto y su codo
-
-# text
-# c1:
-seg-56e344605a3d = <a1><s1><c1/>Incertidumbre y sensibilidad</s1></a1>
-
-# text
-seg-a0b3c138f981 = <b>{ "2,000" } ejecuciones</b>: una banda de confianza frente a un límite
-
-# text
-# c1:
-seg-6de95aaa8ba4 = <a1><s1><c1/>Dosier de misión</s1></a1>
-
-# text
-seg-905e5eef45e5 = <b>{ "12" } requisitos</b> comprobados frente a ejecuciones reales, PDF (Portable Document Format) de 21 páginas
 
 # text
 seg-7d9ee2bfbb90 = Descubra dónde falla su temporización, antes de que falle.
@@ -1144,3 +1050,40 @@ seg-98ebce268546 = <b>Órbitas:</b> Motor v{ $version }, compilación <c1/> · <
 seg-bb2975f5a7dd = Motor v{ $version }, compilación <c1/> · <c2/> · semilla { "20260928" }
 
 seg-ee04b167d80a = { "176" } de { "412" } capacidades coinciden con referencias independientes externas; el resto se etiqueta como modelado, en voz alta.
+
+# text
+seg-44895841a3fe = Proponer una colaboración
+
+# text
+seg-e1095e1f9918 = Un estudio MODELLED de la resiliencia PNT de su sistema, la amenaza y su misión, hecho con el motor abierto. No es una certificación.
+
+# text
+seg-f8a37c41d75f = Gratis, estudio a medida, colaboración
+
+# text
+seg-7a7e3df52706 = Gratis para todos. A un mensaje de distancia cuando necesite más.
+
+# text
+seg-a3411a9e70ca = Todo el motor es gratuito. Cuando un programa necesita más que el motor abierto, hay dos vías, y cada una empieza con un mensaje a <a1>contact@ashforde.org</a1>. Aquí no hay precios.
+
+# text
+seg-3af50393650c = Los archivos de escenario, los resultados y un informe escrito.
+
+# text
+seg-47adcc97837f = Cada cifra puede volver a calcularse a partir de los archivos que recibe.
+
+# text
+seg-50f3ab917561 = Colaboración · acuerdo
+
+# text
+seg-5fe89852f384 = Colaboración: trabajo que el motor abierto puede comprobar
+
+# text
+# c1: kshana partner check
+seg-f49cc9fd3345 = Los socios de datos comparten grabaciones o mediciones; <c1/> comprueba el formato y no puntúa nada.
+
+# text
+seg-de4600015bea = Los socios de hardware son responsables de las capacidades etiquetadas PARTNER en la matriz de verificación.
+
+# text
+seg-2ab85829a00f = Los socios de investigación aportan una referencia independiente que puede llevar una fila MODELLED hacia VALIDATED, o un escenario que el motor debería cubrir.

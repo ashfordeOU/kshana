@@ -175,18 +175,12 @@ seg-e21e9bb02d00 = <b>Kampaaniad</b>: aheldatud missioon, parameetriskaneerimine
 # text
 seg-ba5057da54e4 = <b>Aruanded, animatsioon ja eksport</b>: iga arv koos oma ühiku ja sildiga; käitamise animeeritud joonis; SP3 (Standard Product { "3" }), CCSDS (Consultative Committee for Space Data Systems) orbiidisõnumid, CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) ja SigMF (Signal Metadata Format) failid.
 
-# attr:alt
-seg-6b43a8c3031e = Üks avatud mootor keskel, kshana { $version }, tüübitud suunamisega { "75" } liiki hõlmavale; selle ümber käsurida, Rusti teek, Python, WebAssembly ja Kshana Studio, MCP server, Dockeri tõmmis ja JetBrainsi plugin; selle all Kshana Pro, patenteeritud kiht, mis sõltub avatud mootorist ja ei hargne sellest kunagi
-
 # text
 # c1: kshana-mcp
 seg-ea6f46d62e7b = Sama stsenaariumifail annab igal liidesel samad baidid. MCP on Model Context Protocol: <a1><c1/></a1> laseb tehisintellekti (AI) assistendil mootorit käitada.
 
 # text
 seg-f51b0a8cd30e = Kuus arXivi artiklit tuginevad avatud mootorile, igaühel koos selle taga oleva käsuga: <a1>arXiv:{ "2606.22054" }</a1> (häiretuvastajate optimismilõhe), <a2>arXiv:{ "2606.24210" }</a2> (tingimuslik ajastuse kaitsetase), <a3>arXiv:{ "2607.05415" }</a3> (kui stabiilne on PNT vastupidavuse skoor), <a4>arXiv:{ "2607.02566" }</a4> (Kuu pinnajaamade jälgitavus väga pika baasjoonega interferomeetria abil), <a5>arXiv:{ "2607.06212" }</a5> (Kuu lõunapoolse polaarala geomeetria ja pinnamajakad) ja <a6>arXiv:{ "2610.23871" }</a6> (tsislunaarne navigatsioon jälgitavusprobleemina: kaare pikkus, Grami maatriksi tingimuslikkus ja Doppleri kangi efekt). Vt <a7>Uuringud</a7>.
-
-# text
-seg-dad7832bf2d2 = Kogu mootor on vaba AGPL-3.0 all. Kshana Pro, patenteeritud kiht, mis sõltub avatud mootorist ja ei hargne sellest kunagi, ning kohandatud uuringud on lepingu alusel saadaval Ashforde® OÜ-lt: <a1>contact@ashforde.org</a1>. Hindu ei ole; vt <a2>docs/PRO.md</a2>.
 
 # text
 seg-d217f23af0c2 = Loe lähemalt
@@ -225,3 +219,9 @@ seg-fd6daa52df11 = { "412" } võimekusest { "176" } valideeritud sõltumatute v�
 seg-4a3ebec6d011 = <b>{ "412" } võimekusest { "176" }</b> on valideeritud sõltumatute väliste etalonide (oraaklite) vastu; { "232" } on ausalt märgistatud modelleeritud, { "4" } on partneri omad. Iga võimekus kannab masinkontrollitud registris (ledger) ühte silti: VALIDATED (sõltumatu väline etalon nõustub: tegelikud andmed, sõltumatu teostus või avaldatud etalonvektorid), MODELLED (sisemiselt kooskõlas ja see on öeldud välja) või PARTNER (selle eest vastutab riistvarapartner). Kontrollide hulgas: kõik { "666" } SGP4 (Simplified General Perturbations { "4" }) vektorit AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 täpsusega { "4.12" } mm ja Cowelli jõumudel täpsusega { "0.08" } m Orekit { "12.2" } suhtes.
 
 seg-d69651a71fbe = Kuidas võimekus oma sildi teenib: võimekus, etalon (oraakel), test, registri (ledger) silt. Kontrollistaatus kõigi { "412" } võimekuse lõikes: { "176" } valideeritud, { "232" } modelleeritud, { "4" } partneri omad
+
+# attr:alt
+seg-297f274cff37 = Üks avatud mootor keskel, kshana { $version }, tüübitud jaotusega üle { "75" } liigi; selle ümber käsurida, Rusti teek, Python, WebAssembly ja Kshana Studio, MCP-server, Dockeri tõmmis ja JetBrainsi pistikprogramm
+
+# text
+seg-2a0c0ee20fdb = Kogu mootor on tasuta AGPL-3.0 litsentsi all. Kui programm vajab rohkemat kui avatud mootor, on kaks teed ja kumbki algab sõnumiga ettevõttele Ashforde® OÜ (<a1>contact@ashforde.org</a1>): tellimusuuring ehk teie süsteemi MODELLED PNT-vastupidavuse uuring, mis tehakse teie eest avatud mootoriga, või partnerlus ehk ühine töö andmete, riistvara või uurimistööga, mida avatud mootor saab kontrollida. Hindu ei ole; vt <a2>Tee meiega koostööd</a2>.

@@ -20,7 +20,6 @@ Kshana is an open-source simulator for PNT (positioning, navigation and timing) 
 Launch Kshana Studio
 
 Press ⌘K to search pages, scenarios and docs
-Kshana ProSame engine, amplified: 608 designs, one Pareto front
 
 Event log · campaign-jam-spoof-holdover-integrityReal events
 
@@ -460,12 +459,14 @@ Campaign: Engine v0.41.0, build dd7509f · campaign-jam-spoof-holdover-integrity
 
 Orbits: Engine v0.41.0, build dd7509f · constellation-multi-gnss-coverage.toml · deterministic, no seedOpen in Kshana StudioReportJSONTOML
 
-Open core, Kshana Pro, custom study
-## Free for everyone. Pro when the answer has to stand up in a review.
+Free, custom study, partnership
 
-Kshana Pro is a proprietary overlay that depends on the open core and never forks it, available under contract. No prices on a web page: every paid route starts with a message to contact@ashforde.org.
+## Free for everyone. A message away when you need more.
+
+The whole engine is free. When a programme needs more than the open engine, there are two routes, and each starts with a message to contact@ashforde.org. There are no prices here.
 
 Open core · free · AGPL-3.0
+
 ### Why everyone needs it
 
 - Anyone who takes position or time from GNSS is exposed: jamming, spoofing and signal loss reach vehicles, networks, grids and spacecraft alike.
@@ -478,53 +479,29 @@ Open core · free · AGPL-3.0
 
 Launch Kshana Studio Install the engine
 
-Kshana Pro · under contract
-### Why Pro, even more
-
-- The Pareto front of a design space, with every front design as a scenario the free engine re-runs.
-
-- Uncertainty and sensitivity over thousands of runs.
-
-- A one-command mission dossier with a verification matrix and a PDF (Portable Document Format) file.
-
-- Audit-grade, reproducible evidence packs; clock digital twins calibrated to your device's published Allan budget; architecture trade studies ranked on a figure of merit; model-based systems-engineering (MBSE) and programme tooling.
-
-Request a Pro evaluation What Pro includes
-
 Custom study · done for you
+
 ### Custom study: the answer, not the tool
 
-- A Modelled PNT-resilience study of your system, for example an optimism-gap audit. Not a certification.
+- A MODELLED PNT-resilience study of your system, threat and mission, done with the open engine. Not a certification.
 
-- Sensor and resilience models calibrated to your hardware.
+- The scenario files, the results and a written report.
 
-- Export-controlled work under the appropriate clearance and NDA (non-disclosure agreement).
-
-- Integration, training and consulting.
+- Every figure can be re-run from the files you receive.
 
 Request a study Why and who it is for
 
-### Same engine, amplified: real Kshana Pro output
-What Pro includes
+Partnership · agreement
 
-Design optimiser
-### Which design should we fly?
+### Partnership: work the open engine can check
 
-608 designs, all run: the Pareto front and its knee
-Uncertainty and sensitivity
-### How sure are we, and what drives the result?
+- Data partners share recordings or measurements; kshana partner check checks the format and scores nothing.
 
-2,000 runs: a confidence band against a limit
-Mission dossier
-### Does the mission meet its requirements, and can we hand that over?
+- Hardware partners own the capabilities labelled PARTNER in the verification matrix.
 
-7met
+- Research partners bring an independent oracle that can move a MODELLED row toward VALIDATED, or a scenario the engine should cover.
 
-4not met
-
-15open items
-
-12 requirements checked against real runs, 21-page PDF (Portable Document Format)
+Propose a partnership Work with us
 
 ## Find where your timing breaks, before it does.
 
@@ -546,7 +523,6 @@ Pick your sector  Open the orbit console
 
 - Free core every scenario and chart on this page
 
-- Pro the Pareto front of a design space, uncertainty and sensitivity, and a one-command mission dossier
 
 - Custom study models calibrated to your hardware, done for you
 
@@ -640,9 +616,6 @@ campaignNewleo-resilience-spoof-monitorsLow-orbit signals under spoofing: which 
 Free core
 Run every scenario file in this sector in Kshana Studio or from any install, read the ledger and export reports.
 
-Pro adds
-Pro: audit-grade, reproducible evidence packs for a review.
-Request a Pro evaluation
 
 Custom study adds
 Custom: export-controlled resilience work under the appropriate clearance and NDA (non-disclosure agreement).
@@ -713,9 +686,6 @@ A geostationary user: set the user orbit in an orbit-kind scenario, the way orbi
 Free core
 Run every scenario file in this sector in Kshana Studio or from any install, read the ledger and export reports.
 
-Pro adds
-Pro: architecture trade studies ranked on a figure of merit. Pro: clock digital twins calibrated to your device's published Allan budget.
-Request a Pro evaluation
 Compare the editions
 
 ### Will a lander, a rover or an orbiter at the Moon, at Mars or further out get a trustworthy position and time, and what does the local time scale add to the error budget?
@@ -750,9 +720,6 @@ solar-systemNewsolar-system-tourEvery body the engine knows at one epoch, from t
 Free core
 Run every scenario file in this sector in Kshana Studio or from any install, read the ledger and export reports.
 
-Pro adds
-Pro: clock digital twins calibrated to your device's published Allan budget. Pro: architecture trade studies ranked on a figure of merit.
-Request a Pro evaluation
 Compare the editions
 
 ### After a jammer takes GNSS away, how long does my UAS (uncrewed aircraft system) stay inside its position budget, and is integrity available on my route?
@@ -779,9 +746,6 @@ campaignNewcampaign-sweep-jammer-powerThe same receiver while the jammer's power
 Free core
 Run every scenario file in this sector in Kshana Studio or from any install, read the ledger and export reports.
 
-Pro adds
-Pro: audit-grade, reproducible evidence packs for a review.
-Request a Pro evaluation
 
 Custom study adds
 Custom: sensor and resilience models calibrated to your hardware.
@@ -824,9 +788,6 @@ The jamming footprint under What a run shows maps maritime-strait-jamming over a
 Free core
 Run every scenario file in this sector in Kshana Studio or from any install, read the ledger and export reports.
 
-Pro adds
-Pro: audit-grade, reproducible evidence packs for a review.
-Request a Pro evaluation
 
 Custom study adds
 Custom: sensor and resilience models calibrated to your hardware.
@@ -896,9 +857,6 @@ campaignNewleo-vertical-rail-maritimeThe bundled rail and maritime cases again, 
 Free core
 Run every scenario file in this sector in Kshana Studio or from any install, read the ledger and export reports.
 
-Pro adds
-Pro: audit-grade, reproducible evidence packs for a review.
-Request a Pro evaluation
 
 Custom study adds
 Custom: sensor and resilience models calibrated to your hardware.
@@ -939,9 +897,6 @@ Power grid and finance: your sector's time-accuracy limit goes in as threshold_n
 Free core
 Run every scenario file in this sector in Kshana Studio or from any install, read the ledger and export reports.
 
-Pro adds
-Pro: clock digital twins calibrated to your device's published Allan budget. Pro: audit-grade, reproducible evidence packs for a review.
-Request a Pro evaluation
 Compare the editions
 
 ### If the GNSS time reference is lost, does my network clock stay inside the ITU-T masks, and for how long?
@@ -970,9 +925,6 @@ campaignNewleo-vertical-5g-network-timingBase-station timing for a mobile networ
 Free core
 Run every scenario file in this sector in Kshana Studio or from any install, read the ledger and export reports.
 
-Pro adds
-Pro: clock digital twins calibrated to your device's published Allan budget. Pro: audit-grade, reproducible evidence packs for a review.
-Request a Pro evaluation
 Compare the editions
 
 The engine carries ITU-T G.8272, G.8272.1, G.8273.2 and G.8271.1 limits, including PRTC-A, PRTC-B and ePRTC (primary reference time clock, classes A and B, and enhanced).
@@ -1043,7 +995,6 @@ Engine v0.41.0, build dd7509f · constellation-multi-gnss-coverage.toml · deter
 
 Orbits: re-propagated from the run's own elements and checked against the engine's ground tracks. Planets: NASA imagery.
 
-With Pro: the design optimiser runs a whole constellation design space around the Earth, the Moon or Mars through this engine and returns its Pareto front, each front design written out as a plain scenario file. See a real front
 
 03Failure modes
 ## Six ways GNSS fails, and who it hits.
@@ -1162,7 +1113,7 @@ Engine v0.41.0 · small-uas-jammed-nav.toml · seed 7Open in Kshana StudioReport
 05Who it is for
 ## A way in for every role.
 
-Eight kinds of user, each with the entry point, the command they would reach for first, and what Pro or custom work adds for them.
+Eight kinds of user, each with the entry point, the command they would reach for first, and what a custom study adds for them.
 
 ### Mission and systems engineer
 
@@ -1172,7 +1123,7 @@ Start at Capability atlas
 
 kshana scenarios/hybrid-pnt.toml
 
-Free today: everything in the open engine. Pro: architecture trade studies ranked on a figure of merit.
+Free today: everything in the open engine.
 
 ### PNT or GNSS specialist
 
@@ -1192,7 +1143,7 @@ Start at Ways to use it
 
 kshana --study scenarios/quantum-pnt-demonstrator.suite.toml
 
-Free today: everything in the open engine. Pro: audit-grade, reproducible evidence packs for a review.
+Free today: everything in the open engine.
 
 ### Procurement or programme reviewer
 
@@ -1202,7 +1153,7 @@ Start at Verification matrix
 
 https://github.com/ashfordeOU/kshanaOpen
 
-Free today: everything in the open engine. Pro: audit-grade, reproducible evidence packs for a review.
+Free today: everything in the open engine.
 
 ### Researcher or student
 
@@ -1222,7 +1173,7 @@ Start at Timing wall
 
 kshana scenarios/telecom-prtc-holdover-24h.toml
 
-Free today: everything in the open engine. Pro: clock digital twins calibrated to your device's published Allan budget.
+Free today: everything in the open engine.
 
 ### AI-assistant user
 
@@ -1302,9 +1253,6 @@ Every body in the engine's solar-system run (solar-system-tour.toml.toml, engine
 
 - Free core
 Everything shown on this page: every scenario kind, scenario file, band, clock and body runs in the open engine under the AGPL-3.0 (GNU Affero General Public License, version 3), with no feature gate.
-
-- Kshana Pro
-Marked where it builds on a capability: the design optimiser, uncertainty and sensitivity, the mission dossier, calibrated clock twins and ranked trade studies. What Pro adds
 
 - Custom study
 When it has to be done for you: sensor models calibrated to your hardware, or a Modelled resilience study. Request a study
@@ -1605,7 +1553,6 @@ ultrastable-optical | Ultra-stable/optical onboard oscillator class, white-FM si
 
 Each model id and its provenance are read from the scenario files.
 
-Kshana Pro calibrates a clock digital twin to your device's published Allan budget, built on the clock kind and the classes above. What Pro adds
 
 ### GNSS lost. Where is each clock after 10 min?
 
@@ -1679,7 +1626,6 @@ g8262-1-eeec | Enhanced synchronous Ethernet equipment clock (eEEC), locked mode
 
 Both tables are read from src/telecom_timing.rs; the telecom-timing kind checks a clock against any mask.
 
-Kshana Pro calibrates a clock digital twin to a device's published Allan budget and checks it with the open engine's Allan-deviation estimator; a twin of your own device is built under contract. What Pro adds
 
 ### Telecom holdover: MTIE and TDEV of a Microchip 8040C, standard performance telecom-timing
 
@@ -1729,7 +1675,6 @@ kshana constellation-design  Real run
 
 T+00:00
 
-With Pro: the design optimiser returns the Pareto front of a whole constellation design space around the Earth, the Moon or Mars, each front design written out as a plain scenario file, and a ranked trade study compares architectures on a figure of merit. See a real front
 
 07The solar system · solar-system kind
 Free core
@@ -1777,7 +1722,6 @@ kshana campaign  Real run
 
 Kshana Studio plays each campaign back in your browser; the command and the scenario file reproduce each run, and the chained run's own report is published.
 
-With Pro: stated input uncertainties give confidence bands, the probability of meeting a limit and a ranking of the inputs that drive the result, over thousands of runs that can be stopped and resumed. See a real band
 
 03Make it yours · Kshana Studio
 
@@ -2001,21 +1945,9 @@ study suitequantum-pnt-demonstrator.suite
 
 Nothing matches that filter.
 
-- Pro: calibrated clock twin builds on clock, lunar-time-offset, timetransfer, quantum-time-transfer, lunar-time-budget, telecom-timing, slot-timing. See what it adds
-
-- Pro: ranked trade study builds on sweep, sweep-nd, combined-altpnt, quantum-trade, hybrid-optical-rf, conflict-resilience. See what it adds
 
 - Custom study builds on impairment-eval. See what it adds
 
-- Pro: design optimiser builds on constellation-design. See what it adds
-
-- Pro: uncertainty and sensitivity builds on clock, leo-pnt-chain. See what it adds
-
-- Pro: mission dossier builds on body-pnt, campaign, constellation-design, leo-pnt-chain, spectrum. See what it adds
-
-- Pro: campaign watch builds on campaign. See what it adds
-
-- Pro: spectrum coexistence builds on constellation-design, leo-signal. See what it adds
 
 Kind has validated ledger rowsKind's rows are ModelledNot matched to a ledger module by name
 
@@ -2388,7 +2320,6 @@ Engine v0.41.0 · web/data/verification-matrix.json, generated from src/verifica
 
 - Free coreThe ledger, the results, the reproducibility stamp and the tests behind them are all in the open engine.
 
-- ProPackages the evidence into an audit-grade, reproducible evidence pack for a review board. See below
 
 - Custom studyAnswers your own question with the same labels, not a certification. See below
 
@@ -2516,7 +2447,6 @@ Partner-owned
 
 Spacecraft bus engineering, navigation payload and antenna hardware, quantum payload hardware, and flight-hardware product assurance. Kshana claims none of them; a partner owns them.
 
-With Pro: a mission dossier checks every requirement against real runs and keeps these labels in its verification matrix: a requirement met on a MODELLED or PARTNER basis is flagged. See a real dossier
 
 03Validation ledger
 
@@ -8306,7 +8236,6 @@ Nothing matches that filter.
 
 Generated from the engine's verification matrix and pinned by a test. Scroll the list, or open a row for its capability, oracle and tests. The full table, every column at once, is in the docs: Capability reference.
 
-ProNeed this ledger as an audit-grade, reproducible evidence pack for a review board? Kshana Pro packages it.
 
 04Reproducible by default
 
@@ -8390,16 +8319,9 @@ Nothing matches that filter.
 
 When a review needs more
 
-## Same evidence, packaged or done for you.
+## Same evidence, done for you or moved forward together.
 
-The engine and everything above stay free. Two paid routes build on them, under contract.
-
-Pro
-### Kshana Pro: a mission dossier and an evidence pack
-
-Kshana Pro packages the evidence a review or procurement board asks for, reproducibly. What it builds on: this ledger, where every capability names its oracle and its test, and the stamp every result carries. In one command, a mission dossier checks every requirement against real runs and writes a verification matrix with its open items and a PDF (Portable Document Format).
-
-Request a Pro evaluation See a real dossier
+The engine and everything above stay free. Two routes build on them, and each starts with a message.
 
 Custom study
 ### A custom study: your question, answered
@@ -8407,6 +8329,13 @@ Custom study
 A custom study answers your own question with the same labels: every figure Validated or Modelled, not a certification. Export-controlled work is handled under clearance and NDA (non-disclosure agreement).
 
 Request a study Why and who it is for
+
+Partnership
+### A partnership: an oracle the ledger does not have
+
+Research partners bring an independent oracle that can move a MODELLED row toward VALIDATED, or a scenario the engine should cover. Hardware partners own the rows labelled PARTNER; Kshana holds no oracle for those.
+
+Propose a partnership Work with us
 
 Benchmark
 
@@ -9832,35 +9761,45 @@ Run it yourself: kshana bench score turns a submission and a split's truth into 
 
 ========================================================================
 URL: https://kshana.dev/editions
-Title: Editions: open source and Kshana Pro · Kshana
+Title: Work with us · Kshana
 ========================================================================
 
-Editions · open core, Pro and custom study
-# Free to build on. Pro when it has to stand up in review.
+Work with us · free, custom study, partnership
 
-The engine is, and stays, open source under the AGPL-3.0 (GNU Affero General Public License, version 3), with no feature gate. Ashforde® OÜ sustains it with expertise and a proprietary overlay, not with seat fees on the open engine. There are no prices on this site: every paid route starts with a message.
+# Free to build on. A message away when you need more.
 
-Launch Kshana Studio See Kshana ProTalk to us
+The engine is, and stays, open source under the AGPL-3.0 (GNU Affero General Public License, version 3), with no feature gate: all 93 scenario kinds. When a programme needs more than the open engine, there are two routes, a custom study or a partnership, and each starts with a message. There are no prices on this site.
+
+Launch Kshana Studio Compare the routesTalk to us
 
 One engine · kshana v0.41.0 From the repository
 
 - Open coreLaunch Kshana Studio
 
-- Kshana ProRequest an evaluation
-
 - Custom studyRequest a study
 
-The open engine at the centre: one mark per scenario kind (93), filled where the kind has validated ledger rows, hollow where its rows are Modelled, a dash where no ledger module matches it by name. Kshana Pro and the custom study sit around it and connect to the kinds they build on.
+- PartnershipPropose a partnership
 
-Engine v0.41.0 · 93 kinds from src/api.rs · ledger status from web/data/verification-matrix.json · what Pro and a study build on: the site's editions register · no scenario or seedCompare the editions
+The open engine at the centre: one mark per scenario kind (93), filled where the kind has validated ledger rows, hollow where its rows are Modelled, a dash where no ledger module matches it by name. The custom study sits around it and connects to the kinds it builds on.
+
+Engine v0.41.0 · 93 kinds from src/api.rs · ledger status from web/data/verification-matrix.json · what a study builds on: the site's register · no scenario or seedCompare the routes
+
+Compare the routesLicenceHow a study runsContact
 
 01Three ways to work with us
 
-## Compare the editions.
+## Free, custom study, partnership.
 
-The same engine sits under all three. Read across a row to compare why it matters, who each one is for, what it includes and how it starts.
+The same open engine sits under all three. Read across a row to compare why it matters, who each one is for, what it includes and how it starts.
+
+Free · AGPL-3.0 or commercial licence
+
+### Free
+
+The whole open engine and every surface, free with no feature gate. Everything on this site runs on it.
 
 Why everyone needs it
+
 Anyone who takes position or time from GNSS (Global Navigation Satellite Systems) is exposed: jamming, spoofing and signal loss reach vehicles, networks, grids and spacecraft alike. The open core shows how exposed, and says which figures are checked.
 
 Who it is for
@@ -9882,39 +9821,19 @@ What is included
 - The free kshana --study suite runner
 
 Terms
+
 Free under the AGPL-3.0. The same core is also offered under a commercial licence, for closed integration into proprietary products (below).
 
 Launch Kshana Studio Ask about a commercial licence
 
-Why Pro, even more
-Open Kshana runs one scenario and tells you what it gives. Kshana Pro answers the questions a programme asks next: which design to fly, how sure the answer is, and whether the mission meets its requirements in a form a review board can check.
+Contract · done for you
 
-Who it is for
+### Custom study
 
-- Programmes that must hand a mission dossier or an audit-grade evidence pack to a review or procurement board
-
-- Architects choosing a design from the Pareto front of a whole design space, or from trade studies ranked on a figure of merit
-
-- Timing and hardware teams who need a clock digital twin calibrated to their device
-
-What is included
-
-- A design optimiser: the Pareto front of a design space, with every front design as a scenario the free engine re-runs
-
-- Uncertainty and sensitivity over thousands of runs
-
-- A one-command mission dossier with a verification matrix and a PDF (Portable Document Format) file
-
-- Audit-grade, reproducible evidence packs, clock digital twins calibrated to a device's published Allan budget, and architecture trade studies ranked on a figure of merit
-
-- Model-based systems-engineering (MBSE) and programme tooling that checks a programme's requirements against runs of the open engine, reading only the outputs the engine publishes
-
-Terms
-Kshana Pro is available under contract. It depends on the open core and never forks it, so nothing is taken out of the free engine.
-
-Request an evaluation See it amplified
+Work done for you, on your system: the paid custom study, not the free kshana --study command.
 
 Why a custom study
+
 When the question is yours but the time, the modelling or the clearance is not: we model your system with the same engine, label every figure Validated or Modelled, and hand back a result you can reproduce.
 
 Who it is for
@@ -9927,7 +9846,9 @@ Who it is for
 
 What is included
 
-- A Modelled PNT-resilience study, for example an optimism-gap audit. Not a certification.
+- A MODELLED PNT-resilience study of your system, threat and mission, done with the open engine. Not a certification.
+
+- The scenario files, the results and a written report: every figure can be re-run from the files you receive
 
 - Sensor and resilience models calibrated to your hardware
 
@@ -9936,11 +9857,45 @@ What is included
 - Commercial support and integration, training and consulting
 
 Terms
+
 Scoped to your question and delivered under contract, reproducible from scenario, seed and engine version.
 
 Request a study How a study runs
 
+Agreement · joint work
+
+### Partnership
+
+Joint work on data, hardware or research that the open engine can check.
+
+Why a partnership
+
+When you hold recordings, hardware or an independent oracle that the open engine does not: together we put it where the open engine can check it, in the open.
+
+Who it is for
+
+- Data partners, who share recordings or measurements
+
+- Hardware partners, who own the capabilities labelled PARTNER in the verification matrix
+
+- Research partners, who bring an independent oracle or a scenario the engine should cover
+
+What is included
+
+- kshana partner check checks the format of a data submission and scores nothing (partner data)
+
+- Kshana holds no oracle for the PARTNER rows: the hardware partner owns them
+
+- An independent oracle can move a MODELLED row toward VALIDATED
+
+Terms
+
+Under an agreement. Nothing is taken out of the free engine.
+
+Propose a partnership Talk to us
+
 Open core licence
+
 ### One engine, two licences.
 
 Pick the one that fits how you use it. Both cover the same open engine; nothing is held back from either.
@@ -9948,6 +9903,7 @@ Pick the one that fits how you use it. Both cover the same open engine; nothing 
 Licensing guidecontact@ashforde.org
 
 Option A · open source
+
 #### GNU AGPL-3.0
 
 Use, study, modify and redistribute it free of charge. If you distribute a derivative, or let people use a modified engine over a network, you share its source under the same licence.
@@ -9955,6 +9911,7 @@ Use, study, modify and redistribute it free of charge. If you distribute a deriv
 Right for academic work, open-source projects, internal evaluation and research.
 
 Option B · from Ashforde® OÜ
+
 #### Commercial licence
 
 - Embed the engine in a closed-source product
@@ -9967,363 +9924,7 @@ Option B · from Ashforde® OÜ
 
 Ask about a commercial licence
 
-Kshana Pro and the other proprietary overlays are separate products under their own contract, not part of either licence. What the commercial licence covers
-
-Kshana Pro · the same engine, amplified
-## Free runs one scenario. Pro answers the programme's question.
-
-Open Kshana runs one scenario and tells you what it gives. Kshana Pro answers the questions a programme asks next, over the same engine and the same scenario files: which design to fly, how sure the answer is, and whether the mission meets its requirements in a form a review board can check.
-
-- A strict superset of open Kshana.Every open scenario kind runs in Pro unchanged, and an open scenario runs in Pro with no licence at all.
-
-- No new physics.Every Pro number comes from runs of the open engine, so a Pro figure is as trustworthy as the open scenario kind it came from, and never more.
-
-- Reproducible in the free engine.Anyone with open Kshana can re-run one and get the same figure.
-
-- Honest labels carried through.Every Pro result is labelled MODELLED. Every figure keeps the tier the open engine gave it (Validated, Modelled or Partner), never a higher one.
-
-Design optimiser
-### Which design should we fly?
-
-- FreeA free user scores one design they wrote by hand.
-
-- ProA Pro user states the design space (each variable a scenario setting with its allowed values), the constraints and two or three objectives, and gets the whole Pareto front: the designs that no other design beats on every objective at once.
-
-The base scenario can be of any open kind, so the same tool designs a constellation around the Earth, the Moon or Mars, or trades a link budget. Every design is one run of the open engine. Each front design is written out as a plain open scenario file, with the Secure Hash Algorithm (SHA-256) hash of the result the free engine gives for it.
-
-What it does not do. It has no cost model, so a variable no objective penalises drifts to the edge of its range. Constellation studies score geometry only: no signal power, satellite health or terrain.
-
-Pareto front · Lunar navigation constellationKshana Pro output
-
-every design runPareto frontkneereference: Bundled lunar relay design (8 + 6 satellites)
-
-Front design 004 · knee · 16 satellites, 85.0404 % availability · 2 planes at 8,000 km, 45° · re-run in the free engine: same SHA-256 89882372…
-
-608 designs, all run (whole moon): a front of 12 designs at 6 points; 12 of 12 re-run in the free engine with the same result hash. MODELLED.608 designs, all run (south polar cap): a front of 9 designs at 4 points; 9 of 9 re-run in the free engine with the same result hash. MODELLED.
-
-Kshana Pro 0.2.0 on open engine 0.29.0 · kshana-pro design · 609 engine runs · run digest df81aad4…
-
-Uncertainty and sensitivity
-### How sure are we, and what drives the result?
-
-- FreeA free user gets one number, or a spread over random seeds.
-
-- ProA Pro user states how uncertain each input is and gets confidence bands, the probability of meeting a limit, and a ranking of the inputs that drive the result.
-
-It works on any open scenario. Inputs are ranked by Sobol' sensitivity indices or by standardised regression coefficients, and a ranking that is not reliable is flagged as such. A long study can be stopped and resumed.
-
-What it does not do. Inputs are treated as independent. More runs narrow the sampling error, not the model error: a MODELLED kind stays MODELLED.
-
-Uncertainty and sensitivityKshana Pro output
-
-5th to 95th percentile of 2,000 runsmedianbase runshare within the limit
-
-After 60 minutes: 1,366 of 2,000 runs within ±20 ns, a probability of 0.683 (95 % interval 0.6623 to 0.703)
-
-Clock holdover with an uncertain noise level · input q_wf (the clock's white-frequency-noise level): uniform(4.5e-20 to 2.7e-19), ASSUMED · MODELLED · Kshana Pro 0.2.0 on open engine 0.29.0 · kshana-pro uncertainty · 2,000 engine runs · run digest abab765e…
-
-Fused position error, with the low-Earth-orbit layer: mean 0.4312 m, 5th to 95th percentile 0.2465 to 0.6041 m · top driver Low-Earth-orbit orbit and clock error, total index 0.99
-
-Position error, GNSS alone: mean 1.6041 m, 5th to 95th percentile 1.5389 to 1.6739 m · top driver Global Positioning System (GPS) signal-in-space range error, total index 0.68
-
-Peak carrier-to-noise density of the pass: mean 60.7336 dB-Hz (decibel-hertz), 5th to 95th percentile 59.0898 to 62.3719 dB-Hz · top driver Low-Earth-orbit transmit power, total index 1.01
-
-Low-Earth-orbit (LEO) PNT chain: what drives the position error with and without the LEO layer · Sobol' indices, n * (k + 2) = 1024 * (4 + 2) = 6144 runs · 4 of 4 input uncertainties ASSUMED · MODELLED · Kshana Pro 0.2.0 on open engine 0.29.0 · kshana-pro uncertainty · 6,144 engine runs · run digest fb54eac6…
-
-Mission dossier
-### Does the mission meet its requirements, and can we hand that over?
-
-- FreeA free user gets one report per run.
-
-- ProA Pro user gets one mission dossier in one command: requirements checked against real runs, a verification matrix with its open items, and a PDF (Portable Document Format) in which every number can be re-derived with the free engine.
-
-A requirement met on a MODELLED or PARTNER basis is flagged. Requirements to be verified by test, inspection or demonstration stay open items however the run went.
-
-What it does not do. Simulation evidence counts as analysis and does not replace a test, an inspection or a demonstration. A dossier is not a certification, a qualification or an acceptance by any authority.
-
-Mission dossier · Navigation resilience programme: Earth, Moon and MarsKshana Pro output
-
-12requirements
-
-7met
-
-4not met
-
-1not verified
-
-15open items
-
--
-
-LEO-001ppp.cases[1].median_convergence_min <= 10 minmetMODELLED
-
-With 240 low Earth orbit (LEO) satellites added, precise point positioning (PPP) shall converge within 10 minutes (median over the seeded runs).
-
-Method: analysis · run RUN-LEO · value read: 7.5 min
-`ppp.cases[1].median_convergence_min <= 10 min`: 7.5 min <= 10 min is true
-Open item: MODELLED basis
-
--
-
-LEO-002ppp.cases[0].median_convergence_min <= 10 minnot metMODELLED
-
-With GPS and Galileo alone, precise point positioning (PPP) shall converge within 10 minutes (median over the seeded runs).
-
-Method: analysis · run RUN-LEO · value read: 11.5 min
-`ppp.cases[0].median_convergence_min <= 10 min`: 11.5 min <= 10 min is false
-Open item: not met
-
--
-
-LEO-003fusion.fused.rms_error_3d_m <= 0.5 mmetMODELLED
-
-With the LEO layer the fused three-dimensional position error shall be 0.5 m root mean square (RMS) or better.
-
-Method: test · run RUN-LEO · value read: 0.4349 m
-`fusion.fused.rms_error_3d_m <= 0.5 m`: 0.434888 m <= 0.5 m is true
-Open item: method, MODELLED basis
-
--
-
-LUN-001global.availability_pct >= 95 %not metMODELLED
-
-The lunar relay constellation shall give a position fix with a position dilution of precision (PDOP) of 6 or better over at least 95 % of the lunar surface and of the day.
-
-Method: analysis · run RUN-LUNAR · value read: 21.3286 %
-`global.availability_pct >= 95 %`: 21.3286 % >= 95 % is false
-Open item: not met
-
--
-
-LUN-002global.pdop.median <= 6metMODELLED
-
-Where the lunar relay constellation gives a fix, the median position dilution of precision (PDOP) shall be 6 or better.
-
-Method: analysis · run RUN-LUNAR · value read: 5.22 1
-`global.pdop.median <= 6`: 5.22 <= 6 is true
-Open item: MODELLED basis
-
--
-
-SPC-001timeline.bands[3].min_cn0_dbhz >= 25 dB-HzmetPARTNER
-
-Under the scripted L-band interference, the GPS L5 carrier-to-noise density ratio (C/N0) shall stay at or above 25 dB-Hz.
-
-Method: analysis · run RUN-SPECTRUM · value read: 44.0752 dB-Hz
-`timeline.bands[3].min_cn0_dbhz >= 25 dB-Hz`: 44.075187 dB-Hz >= 25 dB-Hz is true
-Open item: PARTNER basis
-
--
-
-SPC-002timeline.bands[0].min_cn0_dbhz >= 25 dB-Hznot metPARTNER
-
-Under the scripted L-band interference, the GPS L1 coarse/acquisition (C/A) carrier-to-noise density ratio (C/N0) shall stay at or above 25 dB-Hz.
-
-Method: analysis · run RUN-SPECTRUM · value read: 3.2329 dB-Hz
-`timeline.bands[0].min_cn0_dbhz >= 25 dB-Hz`: 3.232859 dB-Hz >= 25 dB-Hz is false
-Open item: not met
-
--
-
-CMP-001timeline.channels.time_error_ns.values <= timeline.channels.guard_ns.values for all valuesnot metPARTNER
-
-In the chained jamming, spoofing and holdover mission the clock time error shall stay within its 50 ns guard at every timeline step.
-
-Method: analysis · run RUN-CAMPAIGN · value read: 51.7825 ns
-`timeline.channels.time_error_ns.values <= timeline.channels.guard_ns.values` for all: 275 of 458 elements satisfy (first failing); element 214: 51.782497 ns <= 50 ns
-Open item: not met
-
--
-
-CMP-002min(timeline.events[].t_s) <= 30 minmetPARTNER
-
-In the chained mission a spoofing alarm shall be raised within 30 minutes of the start.
-
-Method: demonstration · run RUN-CAMPAIGN · value read: 1,200 s
-`min(timeline.events[].t_s) <= 30 min`: 1200 s <= 1800 s is true
-Open item: method, PARTNER basis
-
--
-
-MARS-001fom.rms_error_relays_m <= 5 mmetMODELLED
-
-Around Mars the constellation-only position error shall be 5 m root mean square (RMS) or better over one sol.
-
-Method: analysis · run RUN-MARS · value read: 1.8827 m
-`fom.rms_error_relays_m <= 5 m`: 1.882704 m <= 5 m is true
-Open item: MODELLED basis
-
--
-
-MARS-002fom.availability_relays >= 99 %metMODELLED
-
-Around Mars the constellation shall give a position fix at 99 % of epochs or more.
-
-Method: analysis · run RUN-MARS · value read: 1 1
-`fom.availability_relays >= 99 %`: 1 >= 0.99 is true
-Open item: MODELLED basis
-
--
-
-OPS-001no machine-checkable criterionnot verified
-
-The receiver housing shall carry the programme's identification label.
-
-Method: inspection · run none · value read: no run traced
-
-Open item: no evidence, manual verification
-
-21 pages, one command. Open the generated PDF (Portable Document Format)
-
-Kshana Pro 0.2.0 on open engine 0.29.0 · kshana-pro mission build · 5 runs and one trade study · 7 met, all on a MODELLED or PARTNER basis · dossier SHA-256 49df1e0e… · development build
-
-Three more answers
-
-### Did the last change make a figure we care about worse?
-
-- FreeA free user runs a campaign and reads the result.
-
-- ProA Pro user names the figures that matter in a set of scenarios, says what worse means for each, and gets a pipeline that fails when a change to a scenario, a model or the engine makes one of them worse, or stops meeting its requirement.
-
-It extends the scenario regression check. A Monte Carlo figure is judged with statistics instead of a tolerance, so a new set of random seeds is not called a regression and a doubled spread is. Every run is appended to a history in which each record carries the hash of the one before, and a check reports whether that chain is intact.
-
-What it does not do. A watch proves that a MODELLED figure stayed stable or moved; it does not prove the figure is true. A figure with no stated direction is reported and never fails a run.
-
-Campaign watch · six revisions, one historyKshana Pro output
-
-Watched figure · revision
-
-carrier-to-noise density ratio (C/N0) at the end of the jamming phase○·▲▼··
-
-largest time error on the mission timeline○····≈
-
-satellites tracking at the end of the jamming phase○··▼··
-
-share of the mission under alarm○··▼·▲
-
-spoofing detected (phase length)○····▲
-
-time error at the end of holdover○····≈
-
-▼regressed▲improved·unchanged≈moved within its tolerance○first run: becomes the baseline
-
-Revision r4-stronger-jammer · jammer raised from -33 to -24 dBW (decibels relative to one watt): C/N0 at the end of the jamming phase 30.60 → 21.82 dB-Hz (decibel-hertz), below the 25 dB-Hz floor, requirement not met; satellites tracking 8 → 0; three watches regressed · fail, exit code 1
-
-The bundled campaign pack, 10 watched figures over three open campaigns, run twice: pass both times, 0 of 125 figures moved, history of 2 records intact.
-
-Kshana Pro 0.2.0 on open engine 0.29.0 · kshana-pro ci · demonstration revisions of campaign-jam-spoof-holdover-integrity.toml · history 6 records, chain intact, last hash bb2f10eb… · MODELLEDOpen in Kshana Studio
-
-### Will our signal plan interfere with GNSS, or suffer from it?
-
-- FreeA free user checks one satellite's signal against one GNSS signal.
-
-- ProA Pro user tests one or more candidate signal plans, each a signal design and a constellation, against every open-service GNSS signal the engine models, with every satellite of the plan in view at once, and gets a verdict per plan and signal against a limit the study states.
-
-Both directions are tested: the loss of C/N0 each plan causes to each GNSS signal, and the loss the GNSS signals cause to the plan. Pro adds only the sum over the satellites in view at each cell of a worldwide grid and the ranking of the plans. The limit and its source are inputs; no limit is built in.
-
-What it does not do. The result is an upper bound: every satellite in view is taken at the maximum received power, with no power that varies with elevation and no receive-antenna pattern. It is not a coordination filing and not a regulatory finding.
-
-Spectrum coexistence · 4 example signal plansKshana Pro output
-
-Plan · signalGPS L1 C/AGalileo E1GPS L5Galileo E5aGalileo E5bGalileo E5 AltBOC
-
-L band, 288 satellites
-
-L band, 144 satellitesranked front
-
-C band, 288 satellites
-
-Wide C band, 288 satellitesranked front
-
-L band, 288 satellites → Galileo E5 AltBOC · worst loss caused 0.00544 dB (decibel), at a cell with 17 of its satellites in view: a margin of 0.0946 dB to the 0.1 dB limit · compatible
-
-0 dB0.00544 dB, the worst cell · limit 0.1 dB
-
-Worst loss the plan L band, 288 satellites causes at each cell of the worldwide grid, over the signals it overlaps: an upper bound, every satellite in view at the maximum received power.
-
-4 of 4 plans compatible · the GNSS signals cost the L-band plans at most 0.00908 dB
-
-Kshana Pro 0.2.0 on open engine 0.29.0 · kshana-pro coexist · 10 engine runs (constellation-design, leo-signal) · scenario hash 479364bd… · MODELLED upper bound · the 0.1 dB limit was chosen for the example only, not a regulatory criterion · C/A: coarse/acquisition; AltBOC: alternative binary offset carrier
-
-### Can the team queue studies on its own network and prove what was delivered?
-
-- FreeA free user runs one scenario at a time on one machine.
-
-- ProA Pro team queues studies on its own network, lets them run while no one watches, and can show afterwards exactly which result was delivered for which request.
-
-It extends the on-premises service: Pro can run as a small HTTP (Hypertext Transfer Protocol) service on your own network: it reports its health, its version and the kinds it can run, and runs a scenario posted to it. A job's identifier is the SHA-256 of the operation and the request, so the same request is the same job and is not run twice. After a stop or a crash, every unfinished job is queued again and no finished job is run again. Without a licence it serves the open engine only and refuses every Pro feature.
-
-What it does not do. One request per connection, with no streaming: a client polls. One licence for the whole service and one shared access token, not user management. No cancellation, time limit, priority or retention policy.
-
-On-premises job service · one recorded sessionKshana Pro output
-
-- 01POST /jobs a link-budget scenario202accepted and queued · job fb6e50ff…
-
-- 02GET /jobs/{id}200succeeded on its first attempt · kind link-budget
-
-- 03POST /jobs the same request again200the same job, already finished: nothing run twice
-
-- 04GET /ledger/verify200verified, chain intact · 3 records · 1 delivered job · no mismatch
-
-- 05GET /openapi.json200OpenAPI 3.1 · 13 paths, from the service's own route table
-
-- 06GET / the job board200loads nothing from outside
-
-- 07restart then GET /jobs/{id}200the finished job still shows one attempt
-
-- 08kill -9 while a job runs, then restart—the unfinished job ran again and succeeded; the finished job was not run again · ledger 9 records, 3 delivered jobs, verified
-
-- 09no licence: POST /jobs a Pro scenario403refused on submission: nothing queued
-
-- 10no licence: POST /jobs an open scenario202accepted and queued
-
-Kshana Pro on open engine 0.29.0 · kshana-pro serve --data-dir, two workers (the restart test: one) · HTTP status codes as the service returned them · a local run on public scenario files with the development entitlement, not a customer deployment
-
-### Also in Kshana Pro
-
-#### Requirements and traceability
-
-Kshana Pro's model-based systems-engineering (MBSE) and programme tooling checks a programme's requirements against runs of the open engine: it imports requirements as comma-separated values (CSV), or as a documented subset of the Requirements Interchange Format (ReqIF) or of Systems Modeling Language version 2 (SysML v2) text, and produces a verification cross-reference matrix (VCRM), a SysML v2 model, a change-impact report and an offline evidence pack. It re-runs and recomputes nothing.
-
-The open engine's outputs it reads
-
-- result.jsonthe fields a criterion names, their units, the reproducibility stamp of scenario hash, seed, engine version and schema version, and the run's label and figure tiers
-
-- report.jsonkind, reproducibility record and capability labels
-
-- scenario fileits hash, kind, seed and parameters
-
-- field-units schemaeach field's unit, provenance and evidence tier
-
-- verification matrixeach capability's VALIDATED, MODELLED or PARTNER label
-
-#### Trade studies
-
-A trade study runs every architecture option as an unchanged open-engine scenario, ranks the options on a figure of merit read from each run's result, and writes an evidence pack that records each option's scenario hash, so any figure in it can be reproduced by re-running that scenario.
-
-#### Clock digital twin
-
-A clock twin is calibrated to a device's published Allan-deviation budget, then checked by estimating the twin's own Allan deviation with the open engine's estimator and comparing the two within a stated tolerance. A twin of your own device needs your characterisation data and is built under contract and a non-disclosure agreement.
-
-#### Study dossier
-
-One scenario becomes a reproducible technical note in HTML (HyperText Markup Language) and JSON (JavaScript Object Notation): scope, method, results with a tier on every figure, limitations, and the exact scenario text run.
-
-- Pro needs a licence. Without one, Pro runs open scenarios only and refuses every Pro feature with a message naming what is required.
-
-- Some work needs a signed customer. A twin of your own device needs your characterisation data and is built under contract and a non-disclosure agreement.
-
-- Nothing Pro produces is a certification. Every result is modelled, and says so.
-
-#### Done as a custom study
-
-- Models of your hardware. Sensor or resilience models calibrated to your hardware are built only under contract, with your data.
-
-- Export-controlled resilience models are not publicly offered. Such work is done only under the appropriate clearance and a non-disclosure agreement.
-
-Request a Pro evaluation Licensing guide
-
-The charts in this section are drawn from the files the Pro commands wrote for the worked examples that ship with Pro: modelled results, not statements about any real mission. The wording is quoted from the public Kshana Pro page of the open repository.
+What the commercial licence covers
 
 02Custom study · how it runs
 
@@ -10343,6 +9944,10 @@ Not the same as kshana --study: that free command runs a suite of scenarios you 
 
 Install the open coreFrom the manifests
 
+Try in the browserCommand line (Rust)PythonJavaScript and WebAssemblyAI assistant (MCP server, cargo)
+
+LatestPin v0.41.0
+
 For anyone, nothing to install.
 
 Launch Kshana Studio
@@ -10351,33 +9956,9 @@ The engine runs locally as WebAssembly; nothing is uploaded.
 
 Open Kshana StudioStudio guide
 
-For engineers who want the kshana command.
-
-Then check itkshana --version
-
-crates.io: kshanaCommand-line usage
-
-For analysts and notebooks.
-
-Then check itpython -c "import kshana; print(kshana.version())"
-
-PyPI: kshanaPython API guide
-
-For web and Node.js developers.
-
-Then check itnpm ls kshana
-
-npm: kshananpm and WebAssembly guide
-
-For anyone using an MCP-capable assistant.
-
-Then check itcargo install --list | grep kshana-mcp
-
-crates.io: kshana-mcpMCP server guide
-
 Talk to usNo forms, no prices
 
-- Evaluate Kshana ProRequest an evaluation under contract
+- Propose a partnershipData, hardware or research the open engine can check
 
 - Request a custom studyTell us the system and the decision it feeds
 
@@ -10685,7 +10266,7 @@ Kshana · क्षण · the precise instant
 An open-source simulator for PNT (positioning, navigation and timing) resilience.
 
 Continuous integration status on main Line coverage near 95 % of src/, measured in docs/COVERAGE.md and gated at 85 % in continuous integration 176 of 413 capabilities VALIDATED against an independent external oracle, from the verification matrix SonarQube Cloud quality gate status Release v0.41.0 English and 17 more languages, machine translated Licence: AGPL-3.0-only
-DOI 10.5281/zenodo.20528627, the Zenodo concept record of every release A commercial licence is available from Ashforde® OÜ, see Editions kshana on crates.io, the current published version kshana on PyPI, the current published version kshana on npm, the current published version
+DOI 10.5281/zenodo.20528627, the Zenodo concept record of every release A commercial licence is available from Ashforde® OÜ, see Work with us kshana on crates.io, the current published version kshana on PyPI, the current published version kshana on npm, the current published version
 
 Open Kshana Studio · Install · Capabilities · Evidence · Research · Documentation · Cite
 
@@ -10708,7 +10289,7 @@ Contents
 
 - Install, Architecture (and the diagrams), AI assistant
 
-- Editions, Research, Cite, Licence
+- Work with us, Research, Cite, Licence
 
 - Reference: usage, scenario format, output, repository layout, FAQ, troubleshooting, versioning, roadmap, contributing, documentation
 
@@ -10958,7 +10539,7 @@ The Studio's source and its build notes are in web/README.md.
 
 ### The site#
 
-The rest of kshana.dev is built from this repository's own files and engine runs: missions, capabilities, the evidence ledger, the published research and the editions.
+The rest of kshana.dev is built from this repository's own files and engine runs: missions, capabilities, the evidence ledger, the published research and how to work with us.
 
 ## Capabilities#
 
@@ -11460,7 +11041,7 @@ console.log(summary(toml));
 
 ## Architecture#
 
-One open engine sits at the centre, and every surface runs it: the command line, the Rust library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the JetBrains plugin. The same scenario file gives the same bytes on each. Kshana Pro sits on top as a separate overlay that depends on the engine and never forks it.
+One open engine sits at the centre, and every surface runs it: the command line, the Rust library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the JetBrains plugin. The same scenario file gives the same bytes on each.
 
 Inside the engine: the domain layers and the verification ledger
 
@@ -11670,63 +11251,28 @@ score_benchmark |  A kshana-bench submission scored against a truth file, both J
 
 render_leaderboard |  kshana-bench result files rendered as the static leaderboard page (HTML text), each validated first. |
 
-## Editions#
+## Work with us#
 
-The whole engine is free. Kshana Pro and custom studies are for programmes that need more, and every paid route starts with a message: there are no prices here.
+The whole engine is free: all 93 scenario kinds, no feature gate, under the AGPL-3.0. When a programme needs more than the open engine, there are two routes, and each starts with a message. There are no prices here.
 
-|  Free |  Kshana Pro |  Custom study |
+|  Free |  Custom study |  Partnership |
 
-What it is |  the whole open engine, all 93 scenario kinds, no feature gate |  a proprietary overlay on the same engine, under contract |  a MODELLED PNT-resilience study of your system, done for you |
+What it is |  the whole open engine |  a MODELLED PNT-resilience study of your system, done for you with the open engine |  joint work on data, hardware or research that the open engine can check |
 
-Licence |  AGPL-3.0 (GNU Affero General Public License, version 3), or a commercial licence |  proprietary |  contract |
+Licence |  AGPL-3.0, or a commercial licence |  contract |  agreement |
 
-How to start |  install or open kshana.dev |  request a Pro evaluation |  request a study |
+How to start |  install or open kshana.dev |  request a study |  propose a partnership |
 
-What Pro is, in the words of docs/PRO.md:
+Custom studies. We model your system, threat and mission with the open engine and deliver the scenario files, the results and a written report. Every figure can be re-run from the files you receive. A study is MODELLED analysis; it is not a certification.
 
-A strict superset of open Kshana. Pro depends on the open engine as a library and never forks it. Every open scenario kind runs in Pro unchanged, and an open scenario runs in Pro with no licence at all.
+Partnerships.
 
-No new physics. Pro adds no physical model and changes none. Every Pro number comes from runs of the open engine, so a Pro figure is as trustworthy as the open scenario kind it came from, and never more.
+- Data partners share recordings or measurements; kshana partner check checks the format of a submission and scores nothing (docs/PARTNER-DATA.md).
 
-Pro answers a programme's next questions: which design to fly (a design optimiser and its Pareto front), how sure the answer is (uncertainty and sensitivity), and whether the mission meets its requirements (a mission dossier, requirements traceability, trade studies, a scenario regression check, clock digital twins, a study dossier and an on-premises service). It also watches a campaign of figures and fails a pipeline when one gets worse, tests candidate signal plans against the open satellite-navigation signals in both directions (spectrum coexistence), and queues studies in an on-premises job service with a hash-chained delivery ledger. Each is described, with what it produces and what it does not do, in docs/PRO.md. Nothing Pro produces is a certification, and a custom study is not a certification either.
+- Hardware partners own the capabilities labelled PARTNER in the verification matrix; Kshana holds no oracle for those rows.
 
-What Kshana Pro reads from the open engine, and support from Ashforde® OÜ
+- Research partners bring an independent oracle that can move a MODELLED row toward VALIDATED, or a scenario the engine should cover.
 
-What Kshana Pro builds on. Every part of Pro works from the open engine and leaves it unchanged:
-
-- The design optimiser, the uncertainty study and the mission dossier run open-engine scenarios through the engine's public interface and compute every number from the runs' results. Each output keeps the VALIDATED, MODELLED or PARTNER tier the open engine gave each figure, never a higher one.
-
-- Clock digital twins use the open engine's clock model and its Allan-deviation estimator: a twin is calibrated to the device's published Allan budget, then checked by estimating the twin's Allan deviation with the open estimator.
-
-- Trade studies run every architecture option as an open-engine scenario, unchanged, and rank the options on a figure of merit read from each run's result.
-
-- Campaign watch reads its figures from the results of open-engine runs of the scenarios in a pack, and compares them with the previous passing run.
-
-- Spectrum coexistence reads every physical number from open-engine runs of the leo-signal and constellation-design kinds, and adds only the sum over the satellites in view and the ranking of the plans.
-
-- The on-premises job service runs open and Pro scenarios through the same engine and stores each result as the run returned it.
-
-- Evidence packs record, for each run, the scenario hash the open engine stamps on its result, so a figure in a pack can be reproduced by re-running its scenario.
-
-- Systems-engineering and programme tooling. Kshana Pro's model-based systems-engineering (MBSE) and programme tooling checks a programme's requirements against runs of the open engine: it imports requirements as comma-separated values (CSV), or as a documented subset of the Requirements Interchange Format (ReqIF) or of Systems Modeling Language version 2 (SysML v2) text, evaluates each acceptance criterion, with its unit, against the values a run wrote, and produces a verification cross-reference matrix (VCRM), a SysML v2 model, a change-impact report and an offline evidence pack. It re-runs and recomputes nothing, and reads only what the open engine publishes: each run's result.json (the fields a criterion names, their units, the reproducibility stamp of scenario hash, seed, engine version and schema version, and the run's label and figure tiers), its report.json (kind, reproducibility record and capability labels), the scenario file (its hash, kind, seed and parameters), the field-units schema (each field's unit, provenance and evidence tier) and the verification matrix (each capability's VALIDATED, MODELLED or PARTNER label).
-
-### Support & professional services#
-
-Kshana is free and open source under the AGPL-3.0 and professionally developed and maintained by Ashforde® OÜ (Estonia). The open engine is complete and usable on its own. For organisations that need more, Ashforde® OÜ offers:
-
-- Commercial support & integration — embedding Kshana in your toolchain, custom scenarios, and priority fixes.
-
-- Custom sensor models — calibrated to your hardware, including export-sensitive resilience models maintained in a private overlay.
-
-- Kshana Pro — proprietary model-based systems-engineering (MBSE) and programme tooling that checks a programme's requirements against runs of the open engine and produces a verification cross-reference matrix (VCRM), a Systems Modeling Language version 2 (SysML v2) model, a change-impact report and an offline evidence pack. It re-runs nothing and reads only the engine's published outputs: each run's result.json and report.json, the scenario file, the field-units schema and the verification matrix's labels (the full list is under Editions).
-
-- Kshana Pro design, uncertainty and mission tooling — the Pareto front of a design space, uncertainty and sensitivity over thousands of runs, and a one-command mission dossier with a verification matrix and a PDF; see docs/PRO.md.
-
-- Kshana Pro campaign watch, spectrum coexistence and job service — a pipeline that fails when a watched figure gets worse, signal plans tested against the open satellite-navigation signals in both directions, and an on-premises job queue with a hash-chained delivery ledger; see docs/PRO.md.
-
-- Training & consulting on quantum/classical PNT performance analysis.
-
-This is the open-core model: the engine is, and stays, openly licensed; the sustaining business is expertise, support, and the proprietary extensions — not license fees. Contact contact@ashforde.org · ashforde.org.
 
 ## Research#
 
@@ -12074,7 +11620,7 @@ Can I use it from Python or in a browser? Yes — see Install: the Python and We
 
 How do I model my own sensor? Write a scenario .toml with your sensor's published figures in the provenance fields. See Scenario format and the examples in scenarios/.
 
-Is it free for commercial use? Yes — under the AGPL-3.0, including in commercial settings, as long as you honour the AGPL's copyleft (notably: if you modify Kshana and offer it over a network, you must offer those users your modified source). If that does not suit you — e.g. you need to embed Kshana in a proprietary product or run a closed network service — a commercial licence is available from Ashforde® OÜ; see LICENSING.md and Support.
+Is it free for commercial use? Yes — under the AGPL-3.0, including in commercial settings, as long as you honour the AGPL's copyleft (notably: if you modify Kshana and offer it over a network, you must offer those users your modified source). If that does not suit you — e.g. you need to embed Kshana in a proprietary product or run a closed network service — a commercial licence is available from Ashforde® OÜ; see LICENSING.md and Work with us.
 
 Troubleshooting
 
@@ -12173,8 +11719,6 @@ Reproducibility & provenance |  reviewers / packagers |  determinism guarantees,
 Wheel platform tags |  packagers |  the abi3 Python wheel matrix — which platform tag pip install kshana resolves |
 
 Positioning |  evaluators |  where Kshana sits vs RTKLIB/gLAB (complementary), and the zero-install browser tier |
-
-Kshana Pro |  evaluators / programme managers |  what the proprietary Pro overlay adds over the same engine: design optimiser, uncertainty and sensitivity, mission dossier, campaign watch, spectrum coexistence, on-premises job service, requirements traceability; what each produces and what it does not do |
 
 Technical report · JOSS paper |  reviewers / citers / evaluators |  the full extended research paper — architecture, per-domain models, validation, case studies, and limitations — plus the concise JOSS (Journal of Open Source Software) submission |
 
@@ -29440,7 +28984,7 @@ the disk fills |  lower keep or rotate_mb; the space is rotate_mb × keep per so
 
 - A source blocked on a device read stops only with the process.
 
-- One Station is open. Managing several from one place (fleet management) is part of Kshana Pro.
+- One Station is open. Managing several from one place (fleet management) is not part of this repository.
 
 ========================================================================
 URL: https://kshana.dev/docs/connect
@@ -33343,9 +32887,9 @@ The same scenario file gives the same bytes on every surface. MCP is the Model C
 
 Six papers on arXiv are built on the open engine, each with the command behind it: arXiv:2606.22054 (the optimism gap of interference detectors), arXiv:2606.24210 (a conditional timing protection level), arXiv:2607.05415 (how stable a PNT resilience score is), arXiv:2607.02566 (lunar surface station observability with very-long-baseline interferometry), arXiv:2607.06212 (lunar south-polar geometry and surface beacons) and arXiv:2610.23871 (cislunar navigation as an observability problem: arc length, Gramian conditioning and the Doppler lever). See Research.
 
-## Editions#
+## Work with us#
 
-The whole engine is free under the AGPL-3.0. Kshana Pro, a proprietary overlay that depends on the open engine and never forks it, and custom studies are available under contract from Ashforde® OÜ: contact@ashforde.org. There are no prices; see docs/PRO.md.
+The whole engine is free under the AGPL-3.0. When a programme needs more than the open engine, there are two routes, and each starts with a message to Ashforde® OÜ (contact@ashforde.org): a custom study, a MODELLED PNT-resilience study of your system done for you with the open engine, or a partnership, joint work on data, hardware or research that the open engine can check. There are no prices; see Work with us.
 
 ## Learn more#
 
@@ -33569,9 +33113,9 @@ The same scenario file gives the same bytes on every surface. MCP is the Model C
 
 Six papers on arXiv are built on the open engine, each with the command behind it: arXiv:2606.22054 (the optimism gap of interference detectors), arXiv:2606.24210 (a conditional timing protection level), arXiv:2607.05415 (how stable a PNT resilience score is), arXiv:2607.02566 (lunar surface station observability with very-long-baseline interferometry), arXiv:2607.06212 (lunar south-polar geometry and surface beacons) and arXiv:2610.23871 (cislunar navigation as an observability problem: arc length, Gramian conditioning and the Doppler lever). See Research.
 
-## Editions#
+## Work with us#
 
-The whole engine is free under the AGPL-3.0. Kshana Pro, a proprietary overlay that depends on the open engine and never forks it, and custom studies are available under contract from Ashforde® OÜ: contact@ashforde.org. There are no prices; see docs/PRO.md.
+The whole engine is free under the AGPL-3.0. When a programme needs more than the open engine, there are two routes, and each starts with a message to Ashforde® OÜ (contact@ashforde.org): a custom study, a MODELLED PNT-resilience study of your system done for you with the open engine, or a partnership, joint work on data, hardware or research that the open engine can check. There are no prices; see Work with us.
 
 ## Learn more#
 
@@ -37771,7 +37315,7 @@ A patch release on 0.29.0: the measured coverage figure, the project's name line
 
 Twelve new scenario kinds and three new ways to read a run. The engine now covers the radio spectrum, the whole solar system, constellations around any body, campaigns that chain scenarios into one mission, and positioning, navigation and timing (PNT) from low Earth orbit (LEO) from the signal to the fix. Every run can also be written as an animation, a full report and a set of interoperability files for other tools.
 
-Around the engine: a redesigned kshana.dev (a multi-page site, and a new Kshana Studio dashboard that runs every capability in the browser), a rewritten README, fourteen tools on the Model Context Protocol (MCP) server, a browser build that gives the same numbers as the native one, and a public page for Kshana Pro.
+Around the engine: a redesigned kshana.dev (a multi-page site, and a new Kshana Studio dashboard that runs every capability in the browser), a rewritten README, fourteen tools on the Model Context Protocol (MCP) server, a browser build that gives the same numbers as the native one.
 
 |  0.28.0 |  0.29.0 |
 
@@ -38184,7 +37728,6 @@ The library gains an off-by-default bundled-scenarios feature that exposes the r
 
 - Research and citation. The Evidence page lists the five Kshana papers on arXiv (2606.22054, 2606.24210, 2607.02566, 2607.05415 and 2607.06212), each with a summary, a figure computed by this engine, the command that reproduces it, a Studio link and BibTeX, beside how to cite the software. The README gains the same Research section.
 
-- A public page for Kshana Pro. docs/PRO.md and the site's Editions page say what the proprietary Pro overlay adds over the same engine (design optimiser, uncertainty and sensitivity, mission dossier, campaign watch, spectrum coexistence, on-premises job service, requirements traceability), what each produces and what it does not do. Every Pro figure the site shows is stated in that public page. Pro adds no physical model, and the open engine stays whole and free.
 
 - A rewritten README. Short sections, one image per section, the Kshana mark, two badge rows, generated architecture, scenario-flow, low-Earth-orbit-chain and verification images (tools/gen_readme_assets.py, which fails on a stale image), and Studio screenshots taken from the running Studio by tools/capture_studio_shots.mjs. The crates.io, PyPI, npm and MCP server READMEs follow the same design. Long reference material is folded or moved to docs/.
 
@@ -38192,7 +37735,6 @@ The library gains an off-by-default bundled-scenarios feature that exposes the r
 
 - <scenario>.report.html is now the advanced run report described under Added, and the CLI's wrote … line names <scenario>.report.json as well. The one-page scorecard it replaced is unchanged as RunOutput::html_report(), which the Python and WebAssembly bindings still return. OracleKind::modelled_reason() exposes the sentence docs/MODELLED-RATIONALE.md prints for each MODELLED row; that document is unchanged.
 
-- The README says what Kshana Pro builds on. The Editions section and the Kshana Pro line under "Support & professional services" now state what Pro's model-based systems-engineering (MBSE) and programme tooling does and which of the open engine's published outputs it reads (each run's result.json and report.json, the scenario file, the field-units schema and the verification matrix's labels), and what the clock digital twins, trade studies and evidence packs rest on in the open engine. Wording only: no engine output and no published number changes.
 
 - Compatibility. The public enum navsignal::Modulation gains an Mboc variant, which is a breaking change for a caller that matches it exhaustively. The ephemeris kind's gcrs_r_m and gcrs_v_m_s columns change (see "Revisions to published numbers"). A run is still reproduced by the engine version that made it.
 
@@ -39597,7 +39139,6 @@ The goal is to be publicly verifiable (so any reviewer can run and audit the eng
 The native OpenCPN plugin (integrations/opencpn/plugin/) is licensed GPL-3.0-or-later (see the LICENSE file in that directory), not AGPL-3.0, and is not offered under the commercial licence. It is loaded into OpenCPN and built against its GPL-2.0-or-later plugin API header, which is the usual basis for OpenCPN plugins. The rest of integrations/ (the Signal K plugin and the OpenCPN TCP relay) stays AGPL-3.0-only.
 
 -
-Kshana Pro and other proprietary overlays are separate, closed-source products under their own commercial terms. They are not part of this repository and are not offered under the AGPL.
 
 -
 Dependencies keep their own (permissive) licences. We deliberately keep the dependency tree permissive (Apache-2.0 / MIT / BSD / ISC / …) precisely so the commercial edition can be offered cleanly — a copyleft dependency would taint it. See deny.toml.

@@ -31,6 +31,9 @@ seg-d69e23e80f28 = Developers
 # text
 seg-781a33f8799b = Docs
 
+# text
+seg-f3a2a8f80c51 = Work with us
+
 # attr:aria-label, text
 seg-bdb4733dec65 = Editions
 
@@ -81,9 +84,6 @@ seg-69c587fb2ce0 = GitHub
 
 # text
 seg-95f55687acc0 = Company
-
-# text
-seg-37fd98ea8b9c = Kshana Pro
 
 # text
 seg-cf742dee26e9 = contact@ashforde.org

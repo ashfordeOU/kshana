@@ -520,9 +520,6 @@ seg-6499faeb5966 = Estado do portão de qualidade do SonarQube Cloud
 seg-ca94ec23de8d = <a1><s1>Licença: AGPL-3.0-only</s1></a1> <br/> <a2><s2>DOI 10.5281/zenodo.20528627, o registro conceitual do Zenodo de cada release</s2></a2>
 
 # text
-seg-51c45cd1350f = Uma licença comercial está disponível junto à Ashforde® OÜ, veja Edições
-
-# text
 seg-a3d12dac7f28 = kshana no crates.io, a versão publicada atual
 
 # text
@@ -554,9 +551,6 @@ seg-c2064e375612 = <a1>Evidências</a1>: o registro, <a2>domínios de capacidade
 
 # text
 seg-23e2c8d83f87 = <a1>Instalar</a1>, <a2>Arquitetura</a2> (e os <a3>diagramas</a3>), <a4>assistente de IA</a4>
-
-# text
-seg-aef054bb3ad9 = <a1>Edições</a1>, <a2>Pesquisa</a2>, <a3>Citar</a3>, <a4>Licença</a4>
 
 # text
 seg-371775dc255d = <a1>Referência</a1>: uso, formato de cenário, saída, estrutura do repositório, FAQ, solução de problemas, versionamento, roteiro, contribuição, documentação
@@ -879,9 +873,6 @@ seg-6d955a8881fd = O código-fonte do Studio e suas notas de compilação estão
 
 # text
 seg-655d43f8ee92 = O site
-
-# text
-seg-8a4b804467d2 = O restante de <a1>kshana.dev</a1> é construído a partir dos próprios arquivos e execuções do motor deste repositório: missões, capacidades, o registro de evidências, a pesquisa publicada e as edições.
 
 # text
 seg-921d30a36374 = como um jammer toma a banda L do GNSS, banda por banda, segundo a segundo
@@ -2075,9 +2066,6 @@ seg-58ea673e61fc = Além de <c1/>, o módulo expõe <c2/> (JSON, SVG e o resumo 
 seg-f589eb87e902 = O pacote npm é o motor inteiro compilado para WebAssembly. No Node.js, entregue o binário a <c1/>; em um navegador, <c2/> o busca (consulte <a1><c3/></a1>).
 
 # text
-seg-7488a0b0a215 = Um único motor aberto fica no centro, e todas as superfícies o executam: a linha de comando, a biblioteca Rust, Python, WebAssembly e o Kshana Studio, o servidor MCP, a imagem Docker e o plugin do JetBrains. O mesmo arquivo de cenário produz os mesmos bytes em cada uma. O Kshana Pro fica por cima como uma camada separada que depende do motor e nunca o bifurca.
-
-# text
 seg-9ac1f9e2d1b1 = Por dentro do motor: as camadas de domínio e o registro de verificação
 
 # text
@@ -2361,22 +2349,7 @@ seg-d95bbb38e253 = O LunaNet Augmented Forward Signal verificado em relação ao
 seg-d958c43ba8c1 = O pacote assinado de ida e volta em laboratório: cenário, documento <c1/>, registro do receptor e pontuação, vinculados por hash
 
 # text
-seg-22377c58ecb2 = O motor inteiro é gratuito. O Kshana Pro e os estudos sob medida são para programas que precisam de mais, e todo caminho pago começa com uma mensagem: não há preços aqui.
-
-# text
 seg-a91762c0aabe = Gratuito
-
-# text
-seg-af56c940e13a = uma camada proprietária sobre o mesmo motor, sob contrato
-
-# text
-seg-cd381d248ffb = um estudo de resiliência de PNT MODELLED do seu sistema, feito para você
-
-# text
-seg-c25a3f546887 = AGPL-3.0 (GNU Affero General Public License, versão { "3" }), ou uma licença comercial
-
-# text
-seg-985c916fc71f = proprietário
 
 # text
 seg-3efb1ab7f428 = contrato
@@ -2388,89 +2361,7 @@ seg-dddd771482a1 = Como começar
 seg-27546f4004b9 = <a1>instale</a1> ou abra <a2>kshana.dev</a2>
 
 # text
-seg-ed09a7073af5 = solicite uma avaliação do Pro
-
-# text
 seg-68340a1233ff = solicite um estudo
-
-# text
-# c1: docs/PRO.md
-seg-fedf4c64c70b = O que é o Pro, nas palavras de <a1><c1/></a1>:
-
-# text
-seg-8e45f6fbb075 = <b>Um superconjunto estrito do Kshana aberto.</b> O Pro depende do motor aberto como biblioteca e nunca o bifurca. Todo tipo de cenário aberto roda no Pro sem alterações, e um cenário aberto roda no Pro sem nenhuma licença.
-
-# text
-seg-feece95f1d76 = <b>Nenhuma física nova.</b> O Pro não acrescenta nenhum modelo físico e não altera nenhum. Todo número do Pro vem de execuções do motor aberto, de modo que uma figura do Pro é tão confiável quanto o tipo de cenário aberto de que veio, e nunca mais.
-
-# text
-# c1: docs/PRO.md
-seg-0aca4bbd4ed5 = O Pro responde às próximas perguntas de um programa: qual projeto levar ao voo (um otimizador de projeto e sua fronteira de Pareto), quão segura é a resposta (incerteza e sensibilidade) e se a missão atende aos seus requisitos (um dossiê de missão, rastreabilidade de requisitos, estudos de trade, uma verificação de regressão de cenários, gêmeos digitais de relógio, um dossiê de estudo e um serviço local). Ele também acompanha uma campanha de figuras e faz um pipeline falhar quando uma delas piora, testa planos de sinal candidatos em relação aos sinais abertos de navegação por satélite nos dois sentidos (coexistência espectral) e enfileira estudos em um serviço local de tarefas com um registro de entregas encadeado por hash. Cada um está descrito, com o que produz e o que não faz, em <a1><c1/></a1>. Nada que o Pro produz é uma certificação, e um estudo sob medida também não é uma certificação.
-
-# text
-seg-bc8a7901a490 = O que o Kshana Pro lê do motor aberto, e o suporte da Ashforde® OÜ
-
-# text
-seg-9a0afa43f0ea = <b>Sobre o que o Kshana Pro se apoia.</b> Cada parte do Pro trabalha a partir do motor aberto e o deixa inalterado:
-
-# text
-seg-d128e5855929 = <b>O otimizador de projeto, o estudo de incerteza e o dossiê de missão</b> executam cenários do motor aberto pela interface pública do motor e calculam cada número a partir dos resultados das execuções. Cada saída mantém o nível VALIDATED, MODELLED ou PARTNER que o motor aberto deu a cada figura, nunca um superior.
-
-# text
-seg-8f709ba56eba = <b>Gêmeos digitais de relógio</b> usam o modelo de relógio do motor aberto e seu estimador de desvio de Allan: um gêmeo é calibrado ao orçamento de Allan publicado do dispositivo e depois verificado estimando o desvio de Allan do gêmeo com o estimador aberto.
-
-# text
-seg-8e962b95a07a = <b>Estudos de trade</b> executam cada opção de arquitetura como um cenário do motor aberto, sem alterações, e classificam as opções por uma figura de mérito lida do resultado de cada execução.
-
-# text
-seg-26cb2b80149d = <b>O acompanhamento de campanha</b> lê suas figuras dos resultados de execuções do motor aberto dos cenários de um pacote e as compara com a execução anterior que passou.
-
-# text
-# c1: leo-signal
-# c2: constellation-design
-seg-0d3fceebd2fa = <b>A coexistência espectral</b> lê cada número físico de execuções do motor aberto dos tipos <c1/> e <c2/>, e acrescenta apenas a soma sobre os satélites à vista e a classificação dos planos.
-
-# text
-seg-3f5774536077 = <b>O serviço local de tarefas</b> executa cenários abertos e do Pro pelo mesmo motor e armazena cada resultado como a execução o devolveu.
-
-# text
-seg-2ffc21f8dbf3 = <b>Pacotes de evidências</b> registram, para cada execução, o hash do cenário que o motor aberto carimba em seu resultado, de modo que uma figura em um pacote possa ser reproduzida executando-se novamente o seu cenário.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-8c7245384d50 = <b>Ferramentas de engenharia de sistemas e de programa.</b> As ferramentas de engenharia de sistemas baseada em modelos (MBSE) e de programa do Kshana Pro conferem os requisitos de um programa com execuções do motor aberto: importam requisitos como valores separados por vírgula (CSV), ou como um subconjunto documentado do Requirements Interchange Format (ReqIF) ou do texto da Systems Modeling Language versão { "2" } (SysML v2), avaliam cada critério de aceitação, com sua unidade, em relação aos valores que uma execução gravou, e produzem uma matriz de referência cruzada de verificação (VCRM), um modelo SysML v2, um relatório de impacto de mudanças e um pacote de evidências offline. Elas não reexecutam nem recalculam nada, e leem apenas o que o motor aberto publica: o <c1/> de cada execução (os campos que um critério nomeia, suas unidades, o carimbo de reprodutibilidade com hash do cenário, semente, versão do motor e versão do esquema, e o rótulo e os níveis das figuras da execução), seu <c2/> (tipo de cenário, registro de reprodutibilidade e rótulos de capacidade), o arquivo de cenário (seu hash, tipo de cenário, semente e parâmetros), o esquema de unidades de campo (a unidade, a procedência e o nível de evidência de cada campo) e a matriz de verificação (o rótulo VALIDATED, MODELLED ou PARTNER de cada capacidade).
-
-# text
-seg-93911f432aa2 = Suporte e serviços profissionais
-
-# text
-seg-5a793f457442 = O Kshana é gratuito e de código aberto sob a AGPL-3.0 e <b>desenvolvido e mantido profissionalmente pela Ashforde® OÜ</b> (Estônia). O motor aberto é completo e utilizável por si só. Para organizações que precisam de mais, a Ashforde® OÜ oferece:
-
-# text
-seg-6e169de76fc6 = <b>Suporte comercial e integração</b> — incorporação do Kshana à sua cadeia de ferramentas, cenários personalizados e correções prioritárias.
-
-# text
-seg-e41af701def5 = <b>Modelos de sensor sob medida</b> — calibrados ao seu hardware, incluindo modelos de resiliência sujeitos a controle de exportação mantidos em uma camada privada.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-c90aa9512c01 = <b>Kshana Pro</b> — ferramentas proprietárias de engenharia de sistemas baseada em modelos (MBSE) e de programa que conferem os requisitos de um programa com execuções do motor aberto e produzem uma matriz de referência cruzada de verificação (VCRM), um modelo Systems Modeling Language versão { "2" } (SysML v2), um relatório de impacto de mudanças e um pacote de evidências offline. Elas não reexecutam nada e leem apenas as saídas publicadas do motor: o <c1/> e o <c2/> de cada execução, o arquivo de cenário, o esquema de unidades de campo e os rótulos da matriz de verificação (a lista completa está em <a1>Edições</a1>).
-
-# text
-# c1: docs/PRO.md
-seg-3ad44fe86fcf = <b>Ferramentas do Kshana Pro para projeto, incerteza e missão</b> — a fronteira de Pareto de um espaço de projeto, incerteza e sensibilidade ao longo de milhares de execuções, e um dossiê de missão com um único comando, com matriz de verificação e um PDF; consulte <a1><c1/></a1>.
-
-# text
-# c1: docs/PRO.md
-seg-956b1bda368c = <b>Acompanhamento de campanha, coexistência espectral e serviço de tarefas do Kshana Pro</b> — um pipeline que falha quando uma figura monitorada piora, planos de sinal testados em relação aos sinais abertos de navegação por satélite nos dois sentidos e uma fila local de tarefas com um registro de entregas encadeado por hash; consulte <a1><c1/></a1>.
-
-# text
-seg-5745e72ae8f2 = <b>Treinamento e consultoria</b> em análise de desempenho de PNT quântico/clássico.
-
-# text
-seg-821dee6c4114 = Este é o modelo de núcleo aberto: o motor é, e continua sendo, licenciado de forma aberta; o negócio que o sustenta é conhecimento especializado, suporte e as extensões proprietárias — não taxas de licença. Contato: <b><a1>contact@ashforde.org</a1></b> · <a2>ashforde.org</a2>.
 
 # text
 seg-7b708eaa9ed7 = Os estudos construídos sobre o motor aberto são publicados no arXiv. Cada um nomeia o comando do motor por trás dele, de modo que seus números possam ser regenerados a partir de um cenário ou exemplo de estudo versionado.
@@ -2988,10 +2879,6 @@ seg-b9cd5c5d1f4b = <b>Posso usá-lo a partir de Python ou em um navegador?</b> S
 seg-ed251e142b29 = <b>Como modelo meu próprio sensor?</b> Escreva um <c1/> de cenário com as figuras publicadas do seu sensor nos campos <c2/>. Consulte <a1>Formato de cenário</a1> e os exemplos em <c3/>.
 
 # text
-# c1: LICENSING.md
-seg-f40679da402e = <b>É gratuito para uso comercial?</b> Sim — sob a AGPL-3.0, inclusive em contextos comerciais, desde que você respeite o copyleft da AGPL (em especial: se você modificar o Kshana e oferecê-lo por uma rede, deverá oferecer a esses usuários o seu código-fonte modificado). Se isso não lhe serve — por exemplo, se você precisa incorporar o Kshana a um produto proprietário ou executar um serviço de rede fechado — uma licença comercial está disponível na Ashforde® OÜ; consulte <a1><c1/></a1> e <a2>Suporte</a2>.
-
-# text
 seg-47e61b61094b = Solução de problemas
 
 # text
@@ -3200,12 +3087,6 @@ seg-90a7258f4d22 = avaliadores
 
 # text
 seg-b34c84423464 = onde o Kshana fica em relação ao RTKLIB/gLAB (complementar), e a camada de navegador sem instalação
-
-# text
-seg-b2296ef28d12 = avaliadores / gerentes de programa
-
-# text
-seg-5a701a5ccf6a = o que a camada proprietária Pro acrescenta sobre o mesmo motor: otimizador de projeto, incerteza e sensibilidade, dossiê de missão, acompanhamento de campanha, coexistência espectral, serviço local de tarefas, rastreabilidade de requisitos; o que cada um produz e o que não faz
 
 # text
 seg-13b35332debb = <a1>Relatório técnico</a1> · <a2>Artigo JOSS</a2>
@@ -3531,8 +3412,6 @@ seg-69022d84094d = Kshana Studio, visão simples, tela inicial, com o título O 
 
 seg-5d3bb72c6490 = Kshana Studio, visão avançada, após uma execução do cenário incluído constellation-multi-gnss-coverage (Quatro constelações GNSS, um mapa), motor v{ $version } em execução local. À esquerda, a biblioteca de cenários, { "139" } cenários em { "16" } domínios. Os cinco passos Escolher, Ajustar, Executar, Ler resultados e Compartilhar ou exportar, com o passo { "4" } atual. Números principais: { "102" } satélites, disponibilidade { "100" } % (PASS), diluição de precisão da posição (PDOP) mediana { "0.95" } (PASS), percentil 95 do PDOP { "1.105" } (PASS), { "31.03" } satélites à vista em média e { "22" } no mínimo. Abaixo, a fileira de painéis com Cobertura selecionada, a barra de reprodução, um mapa-múndi do PDOP médio de { "0.831" } a { "1.0853" } com todos os satélites desenhados, e os números da cobertura global.
 
-seg-b8f6321e9e0d = Três páginas do kshana.dev lado a lado. O destaque do Início: a linha do nome Kshana · क्षण · o instante preciso acima do título Ensaie o minuto em que o GNSS se apaga, com o console de missão de uma execução real do motor v{ $version } (um globo e três gráficos ao vivo: erro de tempo do relógio, densidade de portadora para ruído e nível de proteção). Evidências, Pesquisa publicada: os seis artigos do arXiv construídos sobre o motor aberto, o mais recente com uma figura do motor. Edições, Kshana Pro, o mesmo motor, ampliado: o Free executa um cenário, o Pro responde à pergunta do programa.
-
 seg-d3d6b030b588 = Região do emissor
 
 seg-56eee3458645 = onde, sob hipóteses declaradas, pode estar uma fonte de relatos de posição degradados: regiões com confiança declarada, um centroide com sua elipse, nunca um ponto (MODELLED; <c1/>)
@@ -3563,8 +3442,6 @@ seg-43bd621a1f5b = Como uma execução flui. Um arquivo TOML de cenário (um tip
 
 seg-fb8bcc54a31d = Os { "93" } tipos de cenário incorporados com descrições + campos obrigatórios/opcionais — para que o agente possa montar um cenário válido
 
-seg-2f38fc515db6 = todo o motor aberto, todos os { "93" } tipos de cenário, sem restrição de recursos
-
 seg-5374f780c396 = Veja <c1/> para pelo menos um exemplo prático de cada tipo de cenário ({ "93" } tipos, { "195" } arquivos <c2/> de cenário + { "1" } manifesto de suíte — vários tipos de cenário trazem mais de um exemplo). Nem todo tipo de cenário tem um arquivo com o seu nome: <c3/> → <c4/> e <c5/> → <c6/> são dois de vários casos assim. Liste os tipos de cenário despacháveis a qualquer momento com os erros de <c7/>, o <c8/> do Python ou a ferramenta <c9/> do MCP.
 
 seg-d106dd5461ed = <a1><c1/></a1> é um servidor MCP: seu assistente executa o motor de verdade e lê de volta o seu JSON, em vez de adivinhar a matemática. Cada uma de suas { "53" } ferramentas é um invólucro fino sobre uma função pública da biblioteca <c2/>, de modo que nenhuma lógica de simulação fica no servidor.
@@ -3589,6 +3466,61 @@ seg-903f40bceba8 = Estado de verificação das { "412" } capacidades: { "176" } 
 
 seg-9bfd6ba56a18 = { "176" } validadas · { "232" } modeladas · { "4" } de parceiros — <a1>SVG</a1>
 
-seg-74c21b004d86 = A arquitetura do Kshana: um motor aberto no centro, kshana { $version } sob a AGPL-3.0, com api::run_toml, um despacho tipado sobre todos os tipos de cenário, e o registro de verificação de { "412" } capacidades ({ "176" } VALIDATED, { "232" } MODELLED, { "4" } PARTNER). Ao redor, cada superfície executa o mesmo motor: linha de comando (cargo install kshana); biblioteca Rust (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); servidor MCP (cargo install kshana-mcp); imagem Docker (ghcr.io/ashfordeou/kshana-mcp); plugin JetBrains (Marketplace: "Kshana"). Abaixo, o Kshana Pro, uma camada proprietária que depende do motor aberto como biblioteca, nunca o bifurca e não acrescenta nenhum modelo físico.
-
 seg-e6c6926110e6 = A arquitetura do Kshana em camadas. Cinco portas de entrada (linha de comando, Python, JavaScript e WebAssembly, o servidor MCP e o plugin JetBrains) chegam a um único api::run_toml, um despacho tipado sobre { "93" } tipos de cenário. Abaixo dele ficam oito camadas de domínio: tempo e referenciais, relógios e temporização, inercial e fusão, GNSS e integridade, astrodinâmica, PNT em LEO, Lua, Marte e espaço profundo, e missões e estudos, sobre um núcleo compartilhado, todas referenciadas cruzadamente pelo módulo de verificação, a matriz de { "412" } capacidades verificada por máquina, que é a única fonte de verdade de cada rótulo.
+
+# text
+seg-c9f6ad7893ab = Uma licença comercial está disponível na Ashforde® OÜ, veja Trabalhe conosco
+
+# text
+seg-07d354d49399 = <a1>Trabalhe conosco</a1>, <a2>Pesquisa</a2>, <a3>Citar</a3>, <a4>Licença</a4>
+
+# text
+seg-478a2748c9fc = O restante do <a1>kshana.dev</a1> é construído a partir dos próprios arquivos deste repositório e de execuções do motor: missões, capacidades, o registro de evidências, a pesquisa publicada e como trabalhar conosco.
+
+# text
+seg-8ea5b070d2dc = Um motor aberto fica no centro, e todas as superfícies o executam: a linha de comando, a biblioteca Rust, o Python, o WebAssembly e o Kshana Studio, o servidor MCP, a imagem Docker e o plugin JetBrains. O mesmo arquivo de cenário dá os mesmos bytes em cada uma.
+
+# attr:alt
+seg-df61f795a36a = Arquitetura do Kshana: um motor aberto no centro, kshana { $version } sob a AGPL-3.0, com api::run_toml, um despacho tipado sobre todos os tipos e o registro de verificação de { "413" } capacidades ({ "176" } VALIDATED, { "233" } MODELLED, { "4" } PARTNER). Ao redor dele, todas as superfícies executam o mesmo motor: linha de comando (cargo install kshana); biblioteca Rust (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); servidor MCP (cargo install kshana-mcp); imagem Docker (ghcr.io/ashfordeou/kshana-mcp); plugin JetBrains (Marketplace: "Kshana").
+
+# text
+seg-a737b83f958c = Todo o motor é gratuito: todos os { "93" } tipos de cenário, sem restrição de recursos, sob a AGPL-3.0. Quando um programa precisa de mais do que o motor aberto, há dois caminhos, e cada um começa com uma mensagem. Não há preços aqui.
+
+# text
+seg-4915d6a4e775 = Parceria
+
+# text
+seg-8b8054c08f6a = todo o motor aberto
+
+# text
+seg-a05d2ffc4a85 = um estudo MODELLED da resiliência PNT do seu sistema, feito para você com o motor aberto
+
+# text
+seg-9c53e754810a = trabalho conjunto sobre dados, hardware ou pesquisa que o motor aberto pode verificar
+
+# text
+seg-1cff11aa6e61 = AGPL-3.0 ou uma licença comercial
+
+# text
+seg-372221e32df3 = acordo
+
+# text
+seg-70febf54e532 = propor uma parceria
+
+# text
+seg-317a027b18e6 = <b>Estudos sob medida.</b> Modelamos o seu sistema, a ameaça e a missão com o motor aberto e entregamos os arquivos de cenário, os resultados e um relatório escrito. Todo valor pode ser reexecutado a partir dos arquivos que você recebe. Um estudo é uma análise MODELLED; não é uma certificação.
+
+# text
+# c1: kshana partner check
+# c2: docs/PARTNER-DATA.md
+seg-e26a0b92fa20 = <b>Parceiros de dados</b> compartilham gravações ou medições; <c1/> verifica o formato de uma submissão e não pontua nada (<a1><c2/></a1>).
+
+# text
+seg-7a45cbe96fd7 = <b>Parceiros de hardware</b> são donos das capacidades rotuladas PARTNER na matriz de verificação; o Kshana não tem referência independente para essas linhas.
+
+# text
+seg-c43e7c27ee78 = <b>Parceiros de pesquisa</b> trazem uma referência independente que pode levar uma linha MODELLED em direção a VALIDATED, ou um cenário que o motor deveria cobrir.
+
+# text
+# c1: LICENSING.md
+seg-1041f2e9220b = <b>É gratuito para uso comercial?</b> Sim — sob a AGPL-3.0, inclusive em contextos comerciais, desde que você respeite o copyleft da AGPL (em particular: se você modificar o Kshana e oferecê-lo por uma rede, deve oferecer a esses usuários o seu código-fonte modificado). Se isso não lhe convier — por exemplo, se você precisar incorporar o Kshana a um produto proprietário ou operar um serviço de rede fechado —, uma licença comercial está disponível na Ashforde® OÜ; veja <a1><c1/></a1> e <a2>Trabalhe conosco</a2>.

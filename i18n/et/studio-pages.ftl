@@ -141,9 +141,6 @@ seg-26c2c51a2409 = Kaherealised orbiidielemendid, siia kleebitud: loetakse selle
 # geometry/index.html
 seg-277e0df0547c = Seaded
 
-# advanced/index.html
-seg-280926ba03ec = Vajad oma seadmele kalibreeritud kella digitaalset kaksikut, kompromissanalüüsi auditikvaliteediga tõendipaketiga või suletud lähtekoodiga integreerimist? See on Kshana Pro, saadaval lepingu alusel. <a1>Telli hindamine</a1> · <a2>Räägi meiega kaubanduslikust litsentsist</a2> · <a3>Telli uuring</a3>
-
 # index.html
 seg-2a56e1f52830 = Tööriistad
 
@@ -789,9 +786,6 @@ seg-bbdd5511b2d4 = Vali marsruut…
 seg-bd17501804af = Sünteetiline näide
 
 # advanced/index.html
-seg-bdb4733dec65 = Väljaanded
-
-# advanced/index.html
 seg-bdf48a0aa8ee = Filtri seisund <s1>Kalmani enesekooskõla</s1>
 
 # training/index.html
@@ -818,9 +812,6 @@ seg-c7d4820fefdf = vaatlemata
 
 # trust/index.html
 seg-c822f981cfcf = Värav
-
-# index.html
-seg-ca95c1e1237a = Vajad oma seadme kalibreeritud digitaalset kaksikut, auditikvaliteediga tõendipaketti või suletud lähtekoodiga integreerimist? See on <a1>Kshana Pro</a1>, lepingu alusel.
 
 # training/index.html
 seg-cae10fb9bff8 = Stsenaarium
@@ -1040,9 +1031,6 @@ seg-fd4e582c272e = Vali üks või mitu <c1/> või <c2/> faili. ADS-B ja AIS fail
 # geometry/index.html
 seg-fd600e95e731 = <b>Taevakaart</b> on koha pealt nähtav taevas: iga märk on satelliit oma asimuudil (kompassisuund) ja kõrgusel (nurk horisondi kohal). Värv ja kuju ütlevad mõlemad, millisesse konstellatsiooni see kuulub.
 
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: sinu seadmele kalibreeritud kella digitaalne kaksik, auditikvaliteediga tõendipaketiga kompromissanalüüs või suletud lähtekoodiga integreerimine, saadaval lepingu alusel. <a2>Telli hindamine</a2> · <a3>Räägi meiega kaubanduslikust litsentsist</a3> · <a4>Telli uuring</a4>
-
 # advanced/index.html
 seg-fdb067cc01c0 = Ava valideerimisregister
 
@@ -1053,3 +1041,15 @@ seg-ff19c890942d = Iga arv on MODELLED: puudub tõeandmestik ja väline oraakel.
 # trust/index.html
 # c1: kshana receiver-trust
 seg-a96454c73df8 = Ava laeva <c1/> käivitus. Kshana hindab iga asukohamäärangut skaalal { "0" } kuni { "100" } selle põhjal, mida vastuvõtja juba siinile paneb, ning ütleb, millised kontrollid seda vähendasid. Siin avatud faile loetakse selles lehes ning neid ei laadita kunagi üles.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Tee meiega koostööd</a1>: teie enda süsteemi MODELLED uuring, tehtud avatud mootoriga, või partnerlus andmete, riistvara või uurimistöö alal. <a2>Telli uuring</a2> · <a3>Paku partnerlust</a3> · <a4>Räägi meiega ärilitsentsist</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Kas vajate oma süsteemi MODELLED uuringut või partnerlust andmete, riistvara või uurimistöö alal? <a1>Tee meiega koostööd</a1>. <a2>Telli uuring</a2> · <a3>Paku partnerlust</a3> · <a4>Räägi meiega ärilitsentsist</a4>
+
+# index.html
+seg-b3ff5760ecfb = Kas vajate oma süsteemi MODELLED uuringut või partnerlust andmete, riistvara või uurimistöö alal? <a1>Tee meiega koostööd</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Tee meiega koostööd

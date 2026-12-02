@@ -886,8 +886,6 @@ seg-1688bf9f0fec = <b>Acht float-literals anders gegroepeerd</b> in <c1/> en <c2
 
 seg-81fd160937db = Twaalf nieuwe scenariosoorten en drie nieuwe manieren om een run te lezen. De engine bestrijkt nu het radiospectrum, het hele zonnestelsel, constellaties rond elk lichaam, campagnes die scenario's tot één missie aaneenschakelen, en positiebepaling, navigatie en tijdsynchronisatie (PNT) vanuit een lage baan om de aarde (LEO), van het signaal tot de positiebepaling. Elke run kan ook worden weggeschreven als animatie, als volledig rapport en als set interoperabiliteitsbestanden voor andere hulpmiddelen.
 
-seg-118be64d7cb2 = Rond de engine: een herontworpen kshana.dev (een site met meerdere pagina's en een nieuw Kshana Studio-dashboard dat elke mogelijkheid in de browser uitvoert), een herschreven README, veertien hulpmiddelen op de Model Context Protocol-server (MCP), een browserbuild die dezelfde getallen geeft als de native build, en een openbare pagina voor Kshana Pro.
-
 seg-ea31356bc17d = Scenariobestanden (plus één suitemanifest)
 
 seg-26654cd81de1 = { "138" }, waarvan { "132" } meegeleverd voor <c1/>
@@ -1394,15 +1392,9 @@ seg-9fa1c542332b = <b>Kshana Studio, een dashboard voor elke mogelijkheid.</b> D
 
 seg-dcf2788bb430 = <b>Onderzoek en citeren.</b> De pagina Bewijs noemt de vijf papers over Kshana op arXiv ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } en { "2607.06212" }), elk met een samenvatting, een door deze engine berekende figuur, de opdracht die ze reproduceert, een Studio-link en BibTeX, naast hoe de software te citeren. De README krijgt dezelfde sectie Onderzoek.
 
-seg-fab395bab130 = Een openbare pagina voor Kshana Pro.
-
-seg-167a59e94101 = <c1/> en de pagina Edities van de site zeggen wat de propriëtaire Pro-laag toevoegt aan dezelfde engine (ontwerpoptimalisator, onzekerheid en gevoeligheid, missiedossier, campagnebewaking, spectrumcoëxistentie, lokale jobservice, traceerbaarheid van eisen), wat elk voortbrengt en wat het niet doet. Elk Pro-cijfer dat de site toont, staat vermeld op die openbare pagina. Pro voegt geen fysisch model toe, en de open engine blijft heel en gratis.
-
 seg-f57f0a610943 = <b>Een herschreven README.</b> Korte secties, één afbeelding per sectie, het Kshana-merkteken, twee rijen badges, gegenereerde afbeeldingen van architectuur, scenarioverloop, keten voor een lage baan om de aarde en verificatie (<c1/>, dat faalt bij een verouderde afbeelding), en Studio-screenshots die door <c2/> uit de draaiende Studio zijn genomen. De README's van crates.io, PyPI, npm en de MCP-server volgen hetzelfde ontwerp. Lang referentiemateriaal is ingeklapt of verplaatst naar <c3/>.
 
 seg-e06522ca762e = <b><c1/> is nu het geavanceerde runrapport</b> dat onder Toegevoegd wordt beschreven, en de regel <c2/> van de CLI noemt ook <c3/>. De scorekaart van één pagina die het verving blijft ongewijzigd als <c4/>, die de Python- en WebAssembly-bindings nog steeds teruggeven. <c5/> maakt de zin beschikbaar die <c6/> afdrukt voor elke rij MODELLED; dat document is ongewijzigd.
-
-seg-77a6f35c5c9a = <b>De README zegt waarop Kshana Pro voortbouwt.</b> De sectie Edities en de regel Kshana Pro onder "Support & professional services" vermelden nu wat de gereedschappen van Pro voor modelgebaseerd systeemontwerp (MBSE) en programmabeheer doen en welke gepubliceerde uitvoer van de open engine ze lezen (de <c1/> en <c2/> van elke run, het scenariobestand, het schema van veldeenheden en de labels van de verificatiematrix), en waarop de digitale klokweergaven (digital twins), afwegingsstudies en bewijspakketten in de open engine berusten. Alleen formulering: er verandert geen engine-uitvoer en geen gepubliceerd getal.
 
 seg-1a19675ffa3b = <b>Compatibiliteit.</b> De publieke enum <c1/> krijgt een variant <c2/>, wat een brekende wijziging is voor een aanroeper die hem uitputtend matcht. De kolommen <c4/> en <c5/> van de soort <c3/> veranderen (zie "Herzieningen van gepubliceerde cijfers"). Een run wordt nog steeds gereproduceerd door de engineversie die haar maakte.
 
@@ -3171,3 +3163,6 @@ seg-39ea22780266 = <b>Wat het kostte.</b> De naam van een commit is een hash ove
 seg-946f34f3aeca = <c1/> { "0.26.0" } op crates.io — <c2/> legt <c3/> vast
 
 seg-dd0c2acd6a93 = Er is geen herstel waardoor <c1/> de herschreven commit noemt: die string <em>is</em> de oude voorgeschiedenis, en de enige manier waarop ze wordt opgelost is de geschiedenis van vóór de herschrijving gepubliceerd te houden, wat het auteurschap zou herstellen dat de herschrijving verwijderde. De herkomst van { "0.26.0" } loopt daarom via de tag in plaats van via de vastgelegde sha1 — en de tag levert dezelfde bytes waaruit de crate is gebouwd. De volgende release legt een geldige commit vast zonder dat actie nodig is.
+
+# text
+seg-34ecd1c99c52 = Rond de engine: een vernieuwd kshana.dev (een site met meerdere pagina's, en een nieuw Kshana Studio-dashboard dat elke mogelijkheid in de browser draait), een herschreven README, veertien tools op de Model Context Protocol-server (MCP), een browserbuild die dezelfde getallen geeft als de native build.

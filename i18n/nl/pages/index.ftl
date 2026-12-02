@@ -274,24 +274,6 @@ seg-b366150de755 = Een studie aanvragen
 
 seg-12f050093898 = Waarom iedereen het nodig heeft
 
-seg-d997b6a5a416 = Waarom Pro, nog meer
-
-seg-4ff013b472ff = Welk ontwerp moeten we vliegen?
-
-seg-f4eb65b9b27a = Lunaire navigatieconstellatie: minste satellieten tegenover beschikbaarheid, hele Maan: { "608" } ontwerpen uitgevoerd, een Pareto-front van { "12" } ontwerpen
-
-seg-c8ce2e4a6687 = Hoe zeker zijn we, en wat bepaalt het resultaat?
-
-seg-049c503c23db = Klok-holdover met een onzeker ruisniveau: het 5e tot 95e percentiel van { "2,000" } runs tegenover de limiet van { "20" } ns
-
-seg-3dd37275b448 = Haalt de missie haar eisen, en kunnen we dat overdragen?
-
-seg-7fbde256debf = niet gehaald
-
-seg-f6ccb7a322b3 = openstaande punten
-
-seg-6d3d0f8c9b7c = Een Pro-evaluatie aanvragen
-
 seg-813d6d41b891 = Kopieer de opdracht die het reproduceert
 
 seg-a0ef302e2458 = Opdracht kopiëren
@@ -329,8 +311,6 @@ seg-8b095f7254ed = Installatieopdracht kopiëren: cargo install kshana
 seg-f0e9de10d9ef = cargo install kshana<s1>Kopiëren</s1>
 
 seg-ec3957c0f5f1 = Druk op <c1/> om pagina's, scenario's en documentatie te doorzoeken
-
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>Dezelfde engine, versterkt: { "608" } ontwerpen, één Pareto-front</s2>
 
 seg-b807a8887172 = Telemetrie afgespeeld uit de geketende campagnerun
 
@@ -642,12 +622,6 @@ seg-548449af47a8 = bewaking { "50" } ns
 
 seg-21e942dadf02 = Legenda van de constellatie
 
-seg-09d18cf767a7 = Open kern, Kshana Pro, maatwerkstudie
-
-seg-302606971c35 = Gratis voor iedereen. Pro wanneer het antwoord een beoordeling moet doorstaan.
-
-seg-27c12083529b = Kshana Pro is een propriëtaire laag die op de open kern steunt en die nooit forkt, beschikbaar onder contract. Geen prijzen op een webpagina: elke betaalde route begint met een bericht aan <a1>contact@ashforde.org</a1>.
-
 seg-43ceda17e71c = Open kern · gratis · AGPL-3.0
 
 seg-0230217b1110 = Iedereen die positie of tijd aan GNSS ontleent, is kwetsbaar: jamming, spoofing en signaalverlies treffen voertuigen, netwerken, elektriciteitsnetten en ruimtevaartuigen even goed.
@@ -656,43 +630,9 @@ seg-0af87a1caff4 = Dezelfde kern onder een commerciële licentie, voor gesloten 
 
 seg-f6406933eb77 = De engine installeren
 
-seg-6a74a165bfd0 = Kshana Pro · onder contract
-
-seg-298532756f74 = Het Pareto-front van een ontwerpruimte, waarbij elk ontwerp op het front een scenario is dat de gratis engine opnieuw uitvoert.
-
-seg-a699256db841 = Onzekerheid en gevoeligheid over duizenden runs.
-
-seg-665005551d84 = Een missiedossier met één opdracht, met een verificatiematrix en een pdf-bestand (Portable Document Format).
-
-seg-455cb5040f80 = Reproduceerbare bewijspakketten van auditkwaliteit; digitale kloktweelingen gekalibreerd op het gepubliceerde Allan-budget van uw apparaat; architectuurafwegingen gerangschikt op een kwaliteitsmaat; model-based systems engineering (MBSE) en programmatooling.
-
-seg-3e30593288a1 = Wat Pro omvat
-
 seg-be42106ce1bc = Maatwerkstudie · voor u gedaan
 
 seg-254836cd23af = Maatwerkstudie: het antwoord, niet het hulpmiddel
-
-seg-fb87be7dc462 = Een studie naar de PNT-veerkracht van uw systeem, berekend uit een model, bijvoorbeeld een audit van de optimismekloof. Geen certificering.
-
-seg-b9d62e7772a7 = Sensor- en veerkrachtmodellen gekalibreerd op uw hardware.
-
-seg-57320238c0f4 = Werk onder exportbeperkingen onder de passende vrijwaring en geheimhoudingsovereenkomst (NDA, non-disclosure agreement).
-
-seg-e36049d768ce = Integratie, training en advies.
-
-seg-3303866fbf99 = Dezelfde engine, versterkt: echte uitvoer van Kshana Pro
-
-seg-f5513a1750f1 = <a1><s1><c1/>Ontwerpoptimalisatie</s1></a1>
-
-seg-2bbc6243b4b1 = <b>{ "608" } ontwerpen</b>, allemaal doorgerekend: het Pareto-front en zijn knik
-
-seg-56e344605a3d = <a1><s1><c1/>Onzekerheid en gevoeligheid</s1></a1>
-
-seg-a0b3c138f981 = <b>{ "2,000" } runs</b>: een betrouwbaarheidsband tegenover een grens
-
-seg-6de95aaa8ba4 = <a1><s1><c1/>Missiedossier</s1></a1>
-
-seg-905e5eef45e5 = <b>{ "12" } eisen</b> gecontroleerd aan de hand van echte runs, pdf van 21 pagina's (Portable Document Format)
 
 seg-7d9ee2bfbb90 = Ontdek waar uw tijdsynchronisatie het begeeft, voordat het gebeurt.
 
@@ -725,3 +665,40 @@ seg-98ebce268546 = <b>Banen:</b> Engine v{ $version }, build <c1/> · <c2/> · d
 seg-bb2975f5a7dd = Engine v{ $version }, build <c1/> · <c2/> · seed { "20260928" }
 
 seg-ee04b167d80a = { "176" } van { "412" } mogelijkheden komen overeen met onafhankelijke externe referenties; de rest is hardop als gemodelleerd gelabeld.
+
+# text
+seg-44895841a3fe = Een partnerschap voorstellen
+
+# text
+seg-e1095e1f9918 = Een MODELLED studie van de PNT-weerbaarheid van uw systeem, dreiging en missie, uitgevoerd met de open engine. Geen certificering.
+
+# text
+seg-f8a37c41d75f = Gratis, studie op maat, partnerschap
+
+# text
+seg-7a7e3df52706 = Gratis voor iedereen. Eén bericht verwijderd wanneer u meer nodig hebt.
+
+# text
+seg-a3411a9e70ca = De hele engine is gratis. Wanneer een programma meer nodig heeft dan de open engine, zijn er twee routes, en elk begint met een bericht aan <a1>contact@ashforde.org</a1>. Er staan hier geen prijzen.
+
+# text
+seg-3af50393650c = De scenariobestanden, de resultaten en een geschreven rapport.
+
+# text
+seg-47adcc97837f = Elk cijfer kan opnieuw worden gedraaid vanuit de bestanden die u ontvangt.
+
+# text
+seg-50f3ab917561 = Partnerschap · overeenkomst
+
+# text
+seg-5fe89852f384 = Partnerschap: werk dat de open engine kan controleren
+
+# text
+# c1: kshana partner check
+seg-f49cc9fd3345 = Datapartners delen opnamen of metingen; <c1/> controleert het formaat en scoort niets.
+
+# text
+seg-de4600015bea = Hardwarepartners zijn eigenaar van de mogelijkheden met het label PARTNER in de verificatiematrix.
+
+# text
+seg-2ab85829a00f = Onderzoekspartners brengen een onafhankelijke referentie in die een MODELLED rij richting VALIDATED kan brengen, of een scenario dat de engine zou moeten dekken.

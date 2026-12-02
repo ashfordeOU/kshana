@@ -29,7 +29,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-3F4B67?style=flat-square&labelColor=0A1226" height="18" alt="Litsents: AGPL-3.0-only"></a>
   <br>
   <a href="https://doi.org/10.5281/zenodo.20528627"><img src="https://img.shields.io/badge/DOI-zenodo.20528627-7E4B00?style=flat-square&labelColor=0A1226" height="18" alt="DOI 10.5281/zenodo.20528627, iga väljalaske Zenodo kontseptsioonikirje"></a>
-  <a href="#editions"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="Kommertslitsents on saadaval ettevõttelt Ashforde® OÜ, vt Väljaanded"></a>
+  <a href="#work-with-us"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="Kommertslitsents on saadaval ettevõttelt Ashforde® OÜ, vt Tee meiega koostööd"></a>
   <a href="https://crates.io/crates/kshana"><img src="https://img.shields.io/crates/v/kshana?label=crates.io&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana crates.io-s, praegune avaldatud versioon"></a>
   <a href="https://pypi.org/project/kshana/"><img src="https://img.shields.io/pypi/v/kshana?label=PyPI&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana PyPI-s, praegune avaldatud versioon"></a>
   <a href="https://www.npmjs.com/package/kshana"><img src="https://img.shields.io/npm/v/kshana?label=npm&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana npm-is, praegune avaldatud versioon"></a>
@@ -86,7 +86,7 @@
 - [Kuidas käivitus toimib](#how-a-run-works), [Missioonid](#missions)
 - [Tõendid](#evidence): register (ledger), [võimekuse valdkonnad](#capability-domains)
 - [Paigaldamine](#install), [Arhitektuur](#architecture) (ja [diagrammid](#diagrams)), [AI-assistent](#ai-assistant)
-- [Väljaanded](#editions), [Uurimistöö](#research), [Viitamine](#cite), [Litsents](#licence)
+- [Tee meiega koostööd](#work-with-us), [Uurimistöö](#research), [Viitamine](#cite), [Litsents](#licence)
 - [Teatmik](#reference): kasutamine, stsenaariumi vorming, väljund, hoidla ülesehitus, KKK, tõrkeotsing, versioonimine, teekaart, kaasaaitamine, dokumentatsioon
 
 </details>
@@ -603,13 +603,7 @@ Studio lähtekood ja selle ehitusmärkmed on failis [`web/README.md`](web/README
 
 Ülejäänud [kshana.dev](https://kshana.dev) on ehitatud selle hoidla enda failidest ja
 mootori käivitustest: missioonid, võimekused, tõendiregister, avaldatud uurimistöö ja
-väljaanded.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/site/site-strip-dark.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/site/site-strip-light.jpg">
-  <img src="docs/assets/readme/site/site-strip-light.jpg" alt="Kolm kshana.dev lehte kõrvuti. Avalehe päis: nimerida Kshana · क्षण · täpne hetk pealkirja Harjuta minutit, mil GNSS kustub, kohal, koos mootori v0.40.0 tegeliku käivituse missioonikonsooliga (gloobus ja kolm reaalajas graafikut: kella ajaviga, kandja ja müra tiheduse suhe ning kaitsetase). Tõendid, Avaldatud uurimistöö: kuus avatud mootorile tuginevat arXivi artiklit, uusim mootori joonisega. Väljaanded, Kshana Pro, sama mootor, võimendatud: Free käivitab ühe stsenaariumi, Pro vastab programmi küsimusele." width="100%">
-</picture>
+see, kuidas meiega koostööd teha.
 
 <a id="capabilities"></a>
 ## Võimekused
@@ -887,7 +881,7 @@ manöövri / orbiidi määramise ehitusplokid, kuid see on jõudlussimulatsiooni
 GMAT-i (General Mission Analysis Tool)/Oreki *kohal*, mitte asendus). Selle ulatuse omamine on teadlik. Kui vajad esimestest põhimõtetest lähtuvaid külma aatomi
 interferomeetri veaeelarveid (nt CARIOQA-PMP-taseme — Cold Atom Rubidium Interferometry
 in Orbit for Quantum Accelerometry, Pathfinder Mission Preparation — või X-37B-stiilis valideerimist), vt
-P2 teekaarti ja [võta ühendust](#support--professional-services), et koostööd teha.
+P2 teekaarti ja [võta ühendust](#work-with-us), et koostööd teha.
 
 </details>
 
@@ -1255,13 +1249,12 @@ console.log(summary(toml));
 
 Keskel asub üks avatud mootor ja iga liides käitab seda: käsurida, Rusti
 teek, Python, WebAssembly ja Kshana Studio, MCP server, Docker-tõmmis ja
-JetBrainsi pistikprogramm. Sama stsenaariumifail annab igaühel samad baidid. Kshana Pro asub
-peal eraldi kihina, mis sõltub mootorist ega hargne sellest kunagi.
+JetBrainsi pistikprogramm. Sama stsenaariumifail annab igaühel samad baidid.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/architecture-light.svg">
-  <img src="docs/assets/readme/architecture-light.svg" alt="Kshana arhitektuur: keskel üks avatud mootor, kshana 0.40.0 litsentsi AGPL-3.0 all, koos api::run_toml-iga, tüübitud jaotusega iga liigi üle, ja 413 võimekuse kontrolliregistriga (176 VALIDATED, 233 MODELLED, 4 PARTNER). Selle ümber käitab iga liides sama mootorit: Käsurida (cargo install kshana); Rusti teek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker-tõmmis (ghcr.io/ashfordeou/kshana-mcp); JetBrainsi pistikprogramm (Marketplace: &quot;Kshana&quot;). Selle all Kshana Pro, omandkiht, mis sõltub avatud mootorist teegina ega hargne sellest kunagi ning ei lisa ühtegi füüsikalist mudelit." width="100%">
+  <img src="docs/assets/readme/architecture-light.svg" alt="Kshana arhitektuur: keskel üks avatud mootor, kshana 0.40.0 litsentsi AGPL-3.0 all, koos api::run_toml-iga, tüübitud jaotusega iga liigi üle, ja 413 võimekuse kontrolliregistriga (176 VALIDATED, 233 MODELLED, 4 PARTNER). Selle ümber käitab iga liides sama mootorit: Käsurida (cargo install kshana); Rusti teek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker-tõmmis (ghcr.io/ashfordeou/kshana-mcp); JetBrainsi pistikprogramm (Marketplace: &quot;Kshana&quot;)." width="100%">
 </picture>
 
 <details>
@@ -1494,112 +1487,30 @@ ametlikus MCP registris kui `io.github.ashfordeOU/kshana-mcp`.
 
 </details>
 
-<a id="editions"></a>
-## Väljaanded
+<a id="work-with-us"></a>
+## Tee meiega koostööd
 
-Kogu mootor on tasuta. Kshana Pro ja eritellimusel uuringud on programmidele, mis vajavad rohkem,
-ja iga tasuline tee algab sõnumiga: siin hindu ei ole.
+Kogu mootor on tasuta: kõik 93 stsenaariumiliiki, ilma funktsioonipiiranguteta, AGPL-3.0 litsentsi all.
+Kui programm vajab rohkemat kui avatud mootor, on kaks teed ja kumbki algab
+sõnumiga. Hindu siin ei ole.
 
-| | Tasuta | Kshana Pro | Eritellimusel uuring |
+| | Tasuta | Tellimusuuring | Partnerlus |
 |---|---|---|---|
-| Mis see on | kogu avatud mootor, kõik 92 stsenaariumiliiki, ilma funktsioonipiiranguteta | omandkiht sama mootori peal, lepingu alusel | sinu süsteemi MODELLED PNT vastupidavuse uuring, sinu eest tehtud |
-| Litsents | AGPL-3.0 (GNU Affero General Public License, versioon 3) või kommertslitsents | omandlitsents | leping |
-| Kuidas alustada | [paigalda](#install) või ava [kshana.dev](https://kshana.dev) | [taotle Pro hindamisversiooni](mailto:contact@ashforde.org?subject=Kshana%20Pro%20evaluation) | [taotle uuringut](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) |
+| Mis see on | kogu avatud mootor | teie süsteemi MODELLED PNT-vastupidavuse uuring, tehtud teie eest avatud mootoriga | ühine töö andmete, riistvara või uurimistööga, mida avatud mootor saab kontrollida |
+| Litsents | AGPL-3.0 või kommertslitsents | leping | kokkulepe |
+| Kuidas alustada | [paigalda](#install) või ava [kshana.dev](https://kshana.dev) | [telli uuring](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) | [paku partnerlust](mailto:contact@ashforde.org?subject=Kshana%20partnership) |
 
-Mis on Pro, faili [`docs/PRO.md`](docs/PRO.md) sõnadega:
+**Tellimusuuringud.** Modelleerime teie süsteemi, ohu ja missiooni avatud mootoriga ning
+tarnime stsenaariumifailid, tulemused ja kirjaliku aruande. Iga arvu saab uuesti käitada
+teie saadud failidest. Uuring on MODELLED analüüs; see ei ole sertifitseerimine.
 
-> **Avatud Kshana range ülemhulk.** Pro sõltub avatud mootorist kui teegist ega
-> hargne sellest kunagi. Iga avatud stsenaariumiliik töötab Pros muutmata kujul ning avatud stsenaarium töötab
-> Pros üldse ilma litsentsita.
->
-> **Uut füüsikat ei ole.** Pro ei lisa ühtegi füüsikalist mudelit ega muuda ühtegi. Iga Pro arv pärineb
-> avatud mootori käivitustest, nii et Pro arv on täpselt sama usaldusväärne kui avatud stsenaariumiliik,
-> millest see pärineb, ja mitte kunagi rohkem.
-
-Pro vastab programmi järgmistele küsimustele: millise disainiga lennata (disainioptimeerija ja selle
-Pareto front), kui kindel on vastus (määramatus ja tundlikkus) ning kas missioon
-täidab oma nõudeid (missiooni toimik, nõuete jälgitavus, kompromissuuringud,
-stsenaariumide regressioonikontroll, kellade digitaalsed kaksikud, uuringu toimik ja kohapealne
-teenus). See jälgib ka arvude kampaaniat ja nurjab konveieri, kui mõni neist halveneb,
-testib kandidaatsignaaliplaane avatud satelliitnavigatsiooni signaalide vastu mõlemas
-suunas (spektri kooseksisteerimine) ning paneb uuringud järjekorda kohapealses tööteenuses
-räsiahelaga tarneregistriga. Igaüht on kirjeldatud koos sellega, mida see toodab ja mida see ei tee, failis
-[`docs/PRO.md`](docs/PRO.md). Miski, mida Pro toodab, ei ole sertifitseerimine, ja eritellimusel uuring ei ole
-samuti sertifitseerimine.
-
-<details>
-<summary>Mida Kshana Pro avatud mootorist loeb ja tugi ettevõttelt Ashforde® OÜ</summary>
-
-<br>
-
-**Millele Kshana Pro tugineb.** Iga Pro osa töötab avatud mootorist ja jätab
-selle muutmata:
-
-- **Disainioptimeerija, määramatuse uuring ja missiooni toimik** käivitavad avatud mootori
-  stsenaariume mootori avaliku liidese kaudu ja arvutavad iga arvu käivituste
-  tulemustest. Iga väljund säilitab VALIDATED, MODELLED või PARTNER tõendustaseme, mille avatud mootor
-  igale arvule andis, mitte kunagi kõrgemat.
-- **Kellade digitaalsed kaksikud** kasutavad avatud mootori kellamudelit ja selle Allani hälbe
-  hindajat: kaksik kalibreeritakse seadme avaldatud Allani eelarvele ja seejärel kontrollitakse,
-  hinnates kaksiku Allani hälvet avatud hindajaga.
-- **Kompromissuuringud** käivitavad iga arhitektuurivaliku avatud mootori stsenaariumina, muutmata kujul,
-  ja järjestavad valikud kvaliteedinäitaja järgi, mis loetakse iga käivituse tulemusest.
-- **Kampaania jälgimine** loeb oma arvud paketi stsenaariumide avatud mootori käivituste tulemustest
-  ja võrdleb neid eelmise läbinud käivitusega.
-- **Spektri kooseksisteerimine** loeb iga füüsikalise arvu avatud mootori käivitustest
-  liikidega `leo-signal` ja `constellation-design` ning lisab ainult summa nähtavate satelliitide
-  üle ja plaanide järjestuse.
-- **Kohapealne tööteenus** käivitab avatud ja Pro stsenaariumid läbi sama mootori ja
-  salvestab iga tulemuse nii, nagu käivitus selle tagastas.
-- **Tõendipaketid** registreerivad iga käivituse kohta stsenaariumi räsi, mille avatud mootor
-  oma tulemusele templiks lööb, nii et paketis olevat arvu saab reprodutseerida selle stsenaariumi uuesti käivitamisega.
-- **Süsteemitehnika ja programmi tööriistad.** Kshana Pro mudelipõhise
-  süsteemitehnika (MBSE) ja programmi tööriistad kontrollivad programmi nõudeid
-  avatud mootori käivituste vastu: need impordivad nõuded komaga eraldatud väärtustena
-  (CSV) või Requirements Interchange Formati (ReqIF) või
-  Systems Modeling Language versioon 2 (SysML v2) teksti dokumenteeritud alamhulgana, hindavad iga
-  vastuvõtukriteeriumi koos selle ühikuga väärtuste vastu, mille käivitus kirjutas, ning toodavad kontrolli
-  ristviidete maatriksi (VCRM), SysML v2 mudeli, muudatuse mõju aruande ja võrguühenduseta
-  tõendipaketi. Need ei käivita ega arvuta midagi uuesti ning loevad ainult seda, mida avatud mootor
-  avaldab: iga käivituse `result.json` (väljad, mida kriteerium nimetab, nende ühikud,
-  stsenaariumi räsi, seemne, mootori versiooni ja skeemi versiooni reprodutseeritavuse tempel ning
-  käivituse silt ja arvude tõendustasemed), selle `report.json` (liik, reprodutseeritavuse kirje ja
-  võimekuste sildid), stsenaariumifail (selle räsi, liik, seeme ja parameetrid),
-  väljade ühikute skeem (iga välja ühik, päritolu ja tõendustase) ning
-  kontrollimaatriks (iga võimekuse VALIDATED, MODELLED või PARTNER silt).
-
-<a id="support--professional-services"></a>
-### Tugi ja professionaalsed teenused
-
-Kshana on tasuta ja avatud lähtekoodiga litsentsi AGPL-3.0 all ning **professionaalselt arendatud ja
-hooldatud ettevõtte Ashforde® OÜ** (Eesti) poolt. Avatud mootor on täielik ja iseseisvalt
-kasutatav. Organisatsioonidele, kes vajavad rohkem, pakub Ashforde® OÜ:
-
-- **Kommertstugi ja integreerimine** — Kshana põimimine sinu tööriistaahelasse, eritellimusel
-  stsenaariumid ja prioriteetsed parandused.
-- **Eritellimusel andurimudelid** — kalibreeritud sinu riistvarale, sealhulgas ekspordi suhtes tundlikud
-  vastupidavusmudelid, mida hoitakse privaatses kihis.
-- **Kshana Pro** — omandlikud mudelipõhise süsteemitehnika (MBSE) ja programmi
-  tööriistad, mis kontrollivad programmi nõudeid avatud mootori käivituste vastu ning
-  toodavad kontrolli ristviidete maatriksi (VCRM), Systems Modeling Language
-  versioon 2 (SysML v2) mudeli, muudatuse mõju aruande ja võrguühenduseta tõendipaketi. Need
-  ei käivita midagi uuesti ja loevad ainult mootori avaldatud väljundeid: iga käivituse `result.json`
-  ja `report.json`, stsenaariumifaili, väljade ühikute skeemi ja kontrollimaatriksi
-  silte (täielik loend on jaotises [Väljaanded](#editions)).
-- **Kshana Pro disaini-, määramatuse- ja missioonitööriistad** — disainiruumi Pareto front,
-  määramatus ja tundlikkus tuhandete käivituste üle ning ühe käsuga missiooni
-  toimik koos kontrollimaatriksi ja PDF-iga; vt [`docs/PRO.md`](docs/PRO.md).
-- **Kshana Pro kampaania jälgimine, spektri kooseksisteerimine ja tööteenus** — konveier, mis
-  nurjub, kui jälgitav arv halveneb, signaaliplaanid, mida testitakse avatud
-  satelliitnavigatsiooni signaalide vastu mõlemas suunas, ning kohapealne tööjärjekord
-  räsiahelaga tarneregistriga; vt [`docs/PRO.md`](docs/PRO.md).
-- **Koolitus ja nõustamine** kvant-/klassikalise PNT jõudlusanalüüsi alal.
-
-See on avatud tuuma mudel: mootor on avatud litsentsiga ja jääb selleks; äri
-toetavad asjatundlikkus, tugi ja omandlikud laiendused — mitte litsentsitasud.
-Kontakt **contact@ashforde.org** · [ashforde.org](https://ashforde.org).
-
-</details>
+**Partnerlused.**
+- **Andmepartnerid** jagavad salvestisi või mõõtmisi; `kshana partner check` kontrollib
+  esitatud andmete vormingut ega hinda midagi ([`docs/PARTNER-DATA.md`](docs/PARTNER-DATA.md)).
+- **Riistvarapartnerid** omavad võimekusi, mis on kontrollimaatriksis märgitud PARTNER;
+  Kshanal pole nende ridade jaoks oraaklit.
+- **Uurimispartnerid** toovad sõltumatu oraakli, mis võib viia MODELLED rea VALIDATED
+  suunas, või stsenaariumi, mida mootor peaks katma.
 
 <a id="research"></a>
 ## Uurimistöö
@@ -2266,7 +2177,7 @@ AGPL-i copylefti (eelkõige: kui muudad Kshanat ja pakud seda võrgu kaudu, pead
 pakkuma neile kasutajatele oma muudetud lähtekoodi). Kui see sulle ei sobi — nt pead
 põimima Kshana omandtootesse või käitama suletud võrguteenust —, on
 ettevõttelt Ashforde® OÜ saadaval kommertslitsents; vt [`LICENSING.md`](LICENSING.md) ja
-[Tugi](#support--professional-services).
+[Tee meiega koostööd](#work-with-us).
 
 </details>
 
@@ -2407,7 +2318,6 @@ kirje iga kasutajale nähtava muudatuse kohta. Osalemist reguleerib meie
 | [Reprodutseeritavus ja päritolu](docs/REPRODUCIBILITY.md) | ülevaatajad / pakendajad | determinismi garantiid, võrdlusväärtuste kinnitamine, SBOM (tarkvara komponentide loend), ehituse päritolu |
 | [Wheel'i platvormisildid](docs/WHEEL_TAGS.md) | pakendajad | abi3 Pythoni wheel'ide maatriks — milline platvormisilt `pip install kshana` lahendab |
 | [Positsioneerimine](docs/POSITIONING.md) | hindajad | kus Kshana asub RTKLIB-i/gLAB-i suhtes (täiendav) ja paigalduseta brauseritase |
-| [Kshana Pro](docs/PRO.md) | hindajad / programmijuhid | mida omandlik Pro kiht sama mootori peale lisab: disainioptimeerija, määramatus ja tundlikkus, missiooni toimik, kampaania jälgimine, spektri kooseksisteerimine, kohapealne tööteenus, nõuete jälgitavus; mida igaüks toodab ja mida see ei tee |
 | [Tehniline aruanne](paper/kshana-technical-report.md) · [JOSS-i artikkel](paper/paper.md) | ülevaatajad / viitajad / hindajad | täielik laiendatud uurimisartikkel — arhitektuur, valdkonnapõhised mudelid, valideerimine, juhtumiuuringud ja piirangud — pluss lühike JOSS (Journal of Open Source Software) esitus |
 | [SGP4 valideerimine](docs/SGP4-VALIDATION.md) | ülevaatajad / viitajad | kokkulangevus AIAA 2006-6753 etaloniga (666 olekut, ~4 mm) **ja** otsevõrdlus sõltumatu `sgp4` crate'iga (ühtivad alla mikroni / 4.12 mm) |
 | [Jõumudeli valideerimine](docs/AGENCY-ORBIT-VALIDATION.md) | ülevaatajad / viitajad | täisjõudude mootori (`src/precise_od.rs`) sobitus agentuuride efemeriididele — metoodika ja valideeritud jäägid |

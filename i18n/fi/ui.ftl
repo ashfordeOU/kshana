@@ -24,7 +24,6 @@ site-footer-benchmark = Benchmark
 site-footer-install = Asennus
 site-footer-mcp = MCP-palvelin
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · Ashforde® OÜ · AGPL-3.0, kaupallinen lisenssi mahdollinen
 site-footer-provenance = Jokainen kaavio on piirretty moottorin v{ $version } tallennetusta ajosta, ja siinä mainitaan sen skenaario, siemenluku ja toistamisen reitti.
 
@@ -823,11 +822,7 @@ studio-main-every-panel-and-field = Jokainen paneeli ja kenttä
 
 studio-main-the-advanced-view-is-the = Laaja näkymä on koko hallintanäkymä: tämän ajon jokainen paneeli rinnakkain, skenaarion jokainen kenttä, pyyhkäisyt, vertailut ja moottorin oma raportti. Se avautuu tähän skenaarioon asetuksinesi.
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = Pyydä arviointia
 
 studio-main-talk-to-us-about-a = Keskustele kanssamme kaupallisesta lisenssistä
 

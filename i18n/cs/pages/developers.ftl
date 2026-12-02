@@ -786,8 +786,6 @@ seg-65bab13d3eb4 = Otevřít v JetBrains Marketplace
 
 seg-8b49f6477e8f = Otevřené jádro
 
-seg-3a199156b86e = Každý povrch na této stránce je bezplatné otevřené jádro, pod licencí AGPL-3.0 nebo komerční licencí pro uzavřenou integraci. Potřebujete ho integrovat do svého řetězce nástrojů, nebo studii udělat za vás? <a1>Studie na míru</a1>. Balíčky důkazů a kalibrované modely: <a2>Kshana Pro</a2>.
-
 seg-c9844e6afd41 = Spustit benchmark
 
 seg-bd7b70852d88 = Spusťte benchmark.
@@ -803,3 +801,6 @@ seg-56bf1281e330 = Zaznamenaná relace se serverem kshana-mcp (Model Context Pro
 seg-19751efb1461 = <b>{ "53" } nástrojů</b> nad veřejným API (rozhraní pro programování aplikací) Kshana, v oficiálním registru MCP jako <c1/>. Exporty drah: SP3 (Standard Product { "3" }) a CCSDS (Poradní výbor pro vesmírné datové systémy) OMM a OEM (zprávy o středních elementech a efemeridách dráhy, TEME: soustava True Equator, Mean Equinox). Zaregistrujte jej v části <b>Asistent s AI (server MCP)</b> nebo <b>Image Dockeru</b>. <a1>Dokumentace serveru MCP</a1>
 
 seg-1b9e5d8ce426 = { "53" } nástrojů, které může asistent AI volat, každý je tenký obal nad veřejným API
+
+# text
+seg-df11763708b5 = Každé rozhraní na této stránce je bezplatné otevřené jádro, pod licencí AGPL-3.0 nebo pod komerční licencí pro uzavřenou integraci. Potřebujete ho začlenit do svého řetězce nástrojů, nebo chcete, abychom studii udělali za vás? <a1>Studie na zakázku</a1>. Máte data, hardware nebo výzkum, které chcete ověřit společně? <a2>Partnerství</a2>.

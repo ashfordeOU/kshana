@@ -1438,8 +1438,6 @@ seg-1688bf9f0fec = <b>Kahdeksan liukulukuvakiota ryhmitelty uudelleen</b> tiedos
 
 seg-81fd160937db = Kaksitoista uutta skenaariolajia ja kolme uutta tapaa lukea ajo. Moottori kattaa nyt radiospektrin, koko aurinkokunnan, tähdistöt minkä tahansa kappaleen ympärillä, kampanjat, jotka ketjuttavat skenaariot yhdeksi tehtäväksi, sekä paikannuksen, navigoinnin ja ajanmäärityksen (PNT) matalalta Maan kiertoradalta (LEO) signaalista paikkaratkaisuun. Jokainen ajo voidaan myös kirjoittaa animaationa, täytenä raporttina ja joukkona yhteentoimivuustiedostoja muille työkaluille.
 
-seg-118be64d7cb2 = Moottorin ympärillä: uudistettu kshana.dev (monisivuinen sivusto ja uusi Kshana Studio -hallintapaneeli, joka ajaa jokaisen ominaisuuden selaimessa), uudelleenkirjoitettu README, neljätoista työkalua Model Context Protocol (MCP) -palvelimella, selainbuild, joka antaa samat luvut kuin natiivi, ja julkinen sivu Kshana Prolle.
-
 seg-ea31356bc17d = Skenaariotiedostot (plus yksi sarjamanifesti)
 
 seg-26654cd81de1 = { "138" }, joista { "132" } on toimitettu mukana komennolle <c1/>
@@ -1946,15 +1944,9 @@ seg-9fa1c542332b = <b>Kshana Studio, kojelauta jokaiselle ominaisuudelle.</b> St
 
 seg-dcf2788bb430 = <b>Tutkimus ja viittaaminen.</b> Todisteet-sivu luettelee viisi Kshana-artikkelia arXivissa ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } ja { "2607.06212" }), kustakin yhteenvedon, tämän moottorin laskeman kuvion, sen toistavan komennon, Studio-linkin ja BibTeXin, sekä ohjeen ohjelmiston viittaamiseen. README saa saman Tutkimus-osion.
 
-seg-fab395bab130 = Julkinen sivu tuotteelle Kshana Pro.
-
-seg-167a59e94101 = Tiedosto <c1/> ja sivuston Versiot-sivu kertovat, mitä suljettu Pro-kerros lisää samaan moottoriin (suunnitteluoptimoija, epävarmuus ja herkkyys, tehtäväkansio, kampanjan seuranta, spektrin rinnakkaiselo, paikallisesti ajettava työpalvelu, vaatimusten jäljitettävyys), mitä kukin tuottaa ja mitä se ei tee. Jokainen sivuston näyttämä Pro-luku on ilmoitettu tuossa julkisessa sivussa. Pro ei lisää fysikaalista mallia, ja avoin moottori pysyy kokonaisena ja ilmaisena.
-
 seg-f57f0a610943 = <b>Uudistettu README.</b> Lyhyet osiot, yksi kuva osiota kohti, Kshana-tunnus, kaksi merkkiriviä, generoidut arkkitehtuuri-, skenaariovirta-, matalan Maan kiertoradan ketju- ja verifiointikuvat (<c1/>, joka epäonnistuu vanhentuneen kuvan tapauksessa) sekä Studio-kuvakaappaukset, jotka <c2/> on ottanut käynnissä olevasta Studiosta. crates.io-, PyPI-, npm- ja MCP-palvelimen README:t noudattavat samaa rakennetta. Pitkä viiteaineisto on taitettu tai siirretty hakemistoon <c3/>.
 
 seg-e06522ca762e = <b>Tiedosto <c1/> on nyt laajennettu ajoraportti</b>, joka on kuvattu kohdassa Lisätty, ja komentorivin rivi <c2/> nimeää myös tiedoston <c3/>. Sen korvaama yksisivuinen tuloskortti on ennallaan nimellä <c4/>, jonka Python- ja WebAssembly-sidokset edelleen palauttavat. Funktio <c5/> paljastaa lauseen, jonka <c6/> tulostaa jokaiselle riville, jonka tunnus on MODELLED; kyseinen dokumentti on ennallaan.
-
-seg-77a6f35c5c9a = <b>README kertoo, mille Kshana Pro rakentuu.</b> Versiot-osio ja Kshana Pro -rivi kohdassa ”Support & professional services” kertovat nyt, mitä Pron mallipohjainen järjestelmäsuunnittelu (MBSE) ja ohjelmatyökalut tekevät ja mitä avoimen moottorin julkaistuja tulosteita ne lukevat (kunkin ajon <c1/> ja <c2/>, skenaariotiedosto, kenttäyksikköskeema ja varmennusmatriisin tunnisteet) sekä minkä varaan kellojen digitaaliset kaksoset, vaihtoehtotutkimukset ja todistepaketit avoimessa moottorissa nojaavat. Vain sanamuoto: mikään moottorin tuloste tai julkaistu luku ei muutu.
 
 seg-1a19675ffa3b = <b>Yhteensopivuus.</b> Julkinen enum <c1/> saa variantin <c2/>, mikä on rikkova muutos kutsujalle, joka täsmäyttää sen tyhjentävästi. Tyypin <c3/> sarakkeet <c4/> ja <c5/> muuttuvat (katso ”Julkaistujen lukujen tarkistukset”). Ajo toistetaan edelleen sillä moottoriversiolla, joka sen teki.
 
@@ -3172,3 +3164,6 @@ seg-39ea22780266 = <b>Mitä se maksoi.</b> Kommitin nimi on tiiviste sen puusta,
 seg-946f34f3aeca = Paketti <c1/> { "0.26.0" } crates.io:ssa — <c2/> tallentaa arvon <c3/>
 
 seg-dd0c2acd6a93 = Ei ole korjausta, joka saisi merkkijonon <c1/> nimeämään uudelleenkirjoitetun kommitin: tuo merkkijono <em>on</em> vanha esivanhempihistoria, ja ainoa tapa, jolla se ratkeaa, on pitää uudelleenkirjoitusta edeltävä historia julkaistuna, mikä palauttaisi tekijyyden, jonka uudelleenkirjoitus poisti. Version { "0.26.0" } alkuperä kulkee siksi tagin kautta eikä tallennetun sha1:n kautta — ja tagi toimittaa identtiset tavut, joista crate rakennettiin. Seuraava julkaisu tallentaa kelvollisen kommitin ilman toimenpiteitä.
+
+# text
+seg-34ecd1c99c52 = Moottorin ympärillä: uudistettu kshana.dev (monisivuinen sivusto ja uusi Kshana Studio -kojelauta, joka ajaa jokaista kyvykkyyttä selaimessa), uudelleenkirjoitettu README, neljätoista työkalua Model Context Protocol (MCP) -palvelimella ja selainversio, joka antaa samat luvut kuin natiiviversio.

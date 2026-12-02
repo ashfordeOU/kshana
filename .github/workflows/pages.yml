@@ -96,7 +96,7 @@ jobs:
           TAG: ${{ steps.t.outputs.tag }}
         run: |
           set -euo pipefail
-          changed="$(git diff --name-only "$TAG" HEAD -- . ':(exclude)web' ':(exclude).github' ':(exclude)docs' ':(exclude)tools' ':(exclude)tests' ':(exclude)xval' ':(exclude)README*.md' ':(exclude)CHANGELOG.md')"
+          changed="$(git diff --name-only "$TAG" HEAD -- . ':(exclude)web' ':(exclude).github' ':(exclude)docs' ':(exclude)tools' ':(exclude)tests' ':(exclude)xval' ':(exclude)README*.md' ':(exclude)CHANGELOG.md' ':(exclude)i18n/README.md' ':(exclude)i18n/data-spec.json' ':(exclude)i18n/*/pages/*' ':(exclude)i18n/*/REVIEW.md' ':(exclude)i18n/*/_orphans.txt' ':(exclude)i18n/*/data.ftl' ':(exclude)i18n/*/glossary.ftl' ':(exclude)i18n/*/site-js.ftl' ':(exclude)i18n/*/studio-js.ftl' ':(exclude)i18n/*/studio-pages.ftl' ':(exclude)i18n/*/ui.ftl' ':(exclude)i18n/en/engine-*.txt')"
           if [ -n "$changed" ]; then
             echo "::error::main differs from $TAG in files that build or define the engine; release it instead of deploying main:"
             printf '%s\n' "$changed"

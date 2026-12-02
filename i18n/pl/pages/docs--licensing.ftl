@@ -24,8 +24,6 @@ seg-32b1d38914fe = Co <b>nie</b> jest objęte tym podwójnym licencjonowaniem
 
 seg-27636d757dba = <b>Natywna wtyczka OpenCPN</b> (<c1/>) jest licencjonowana na <b>GPL-3.0-or-later</b> (zob. plik <c2/> w tym katalogu), a nie AGPL-3.0, i <b>nie</b> jest oferowana na licencji komercyjnej. Jest ładowana do OpenCPN i zbudowana względem nagłówka API wtyczek na licencji GPL-2.0-or-later, co jest zwykłą podstawą wtyczek OpenCPN. Reszta <c3/> (wtyczka Signal K i przekaźnik TCP dla OpenCPN) pozostaje wyłącznie na AGPL-3.0.
 
-seg-f90c983e0ee3 = <b>Kshana Pro</b> i inne zastrzeżone nakładki są <b>odrębnymi produktami o zamkniętym kodzie</b> na własnych warunkach komercyjnych. Nie należą do tego repozytorium i nie są oferowane na licencji AGPL.
-
 seg-e340445b7f17 = <b>Zależności</b> zachowują własne (permisywne) licencje. Celowo utrzymujemy drzewo zależności permisywnym (Apache-2.0 / MIT / BSD / ISC / …) właśnie po to, aby wydanie komercyjne można było oferować bez przeszkód; zależność copyleft by je skażała. Zob. <a1><c1/></a1>.
 
 seg-810191f19d4d = <b>Kody pamięci podstawowej Galileo E1</b> (<c1/>, <c2/>; <b>niedołączane od { "0.36" }</b>: każdy użytkownik dostarcza własną kopię, <c3/> lub <c4/> / <c5/>, odczytywaną przez <c6/>). Są to kody podstawowe E1-B i E1-C z załączników C.7 i C.8 do dokumentu kontroli interfejsu sygnału w przestrzeni kosmicznej Usługi Otwartej Galileo (OS SIS ICD), wydanie { "2.0" }, styczeń { "2021" }, © Unia Europejska { "2021" }, wyodrębnione bez zmian z załączników do pliku PDF (adres źródłowy, SHA-256 i porównanie z wydaniem { "1.3" } znajdują się w <a1><c7/></a1>). <b>Nie</b> są objęte licencją AGPL-3.0 ani licencją komercyjną i żadna z tych licencji nie przyznaje do nich żadnych praw. Co mówi sam ICD, cytat z wydania { "2.0" }:

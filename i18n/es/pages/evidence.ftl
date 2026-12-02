@@ -3475,12 +3475,6 @@ seg-1d45f4717196 = Desde el repositorio
 seg-b366150de755 = Solicitar un estudio
 
 # text
-seg-ac7e1a5e344a = Pro
-
-# text
-seg-6d3d0f8c9b7c = Solicitar una evaluación de Pro
-
-# text
 seg-8f101c803442 = Cada capacidad lleva <s1>su evidencia.</s1>
 
 # text
@@ -3503,9 +3497,6 @@ seg-d5c32303297d = Leer el registro
 
 # text
 seg-f6112ab2dfdf = El registro, los resultados, el sello de reproducibilidad y las pruebas que los respaldan están todos en el motor abierto.
-
-# text
-seg-69df15091cab = Empaqueta la evidencia en un paquete de evidencias reproducible y apto para auditoría, destinado a un comité de revisión. <a1>Véase más abajo</a1>
 
 # text
 seg-9906d9824f3e = Responde a su propia pregunta con las mismas etiquetas, no es una certificación. <a1>Véase más abajo</a1>
@@ -4883,9 +4874,6 @@ seg-7091847e1c77 = Un modelo publicado o una decisión de modelado documentada, 
 seg-1d17589ad647 = Ingeniería de plataformas de nave espacial, carga útil de navegación y hardware de antena, hardware de carga útil cuántica y aseguramiento del producto de hardware de vuelo. Kshana no afirma nada de ello; lo posee un socio.
 
 # text
-seg-5af3d58e83fa = <b>Con Pro:</b> un <b>dosier de misión</b> comprueba cada requisito frente a ejecuciones reales y conserva estas etiquetas en su matriz de verificación: se señala un requisito satisfecho sobre una base MODELLED o PARTNER. <a1>Ver un dosier real</a1>
-
-# text
 seg-400016e22379 = Registro de validación
 
 # text
@@ -5627,9 +5615,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 seg-17ab1aee875b = Generado a partir de la matriz de verificación del motor y fijado por una prueba. Desplácese por la lista o abra una fila para ver su capacidad, su referencia independiente y sus pruebas. La tabla completa, con todas las columnas a la vez, está en la documentación: <a1>Referencia de capacidades</a1>.
 
 # text
-seg-41da0459d87a = ¿Necesita este registro como un paquete de evidencias reproducible y apto para auditoría, destinado a un comité de revisión? <a1>Kshana Pro lo empaqueta</a1>.
-
-# text
 seg-72a49f4a8a52 = Reproducible por defecto
 
 # text
@@ -5706,21 +5691,6 @@ seg-4f2bf101ab05 = { "18" } normas y formatos que implementa el motor. Una marca
 
 # attr:aria-label, text
 seg-4dbf9694677e = Cuando una revisión necesita más
-
-# text
-seg-481e625b04be = La misma evidencia, empaquetada o hecha por nosotros.
-
-# text
-seg-d2c76b1353a9 = El motor y todo lo anterior siguen siendo gratuitos. Dos vías de pago se apoyan en ellos, bajo contrato.
-
-# text
-seg-1e1e6d431868 = Kshana Pro: un dosier de misión y un paquete de evidencias
-
-# text
-seg-20582558a93f = Kshana Pro empaqueta, de forma reproducible, la evidencia que pide un comité de revisión o de adquisiciones. Sobre qué se apoya: este registro, donde cada capacidad nombra su referencia independiente y su prueba, y el sello que lleva cada resultado. Con un solo comando, un dosier de misión comprueba cada requisito frente a ejecuciones reales y escribe una matriz de verificación con sus asuntos pendientes y un PDF (Portable Document Format).
-
-# text
-seg-1c8effb9400a = Ver un dosier real
 
 # text
 seg-c24f4ecd4d42 = Un estudio a medida: su pregunta, respondida
@@ -6294,3 +6264,21 @@ seg-c321a2dafd3e = Todas { "412" }
 seg-bc4726a0baf1 = Modeladas { "232" }
 
 seg-40e80b22723c = Registro de validación, { "412" } filas, con desplazamiento
+
+# text
+seg-4915d6a4e775 = Colaboración
+
+# text
+seg-44895841a3fe = Proponer una colaboración
+
+# text
+seg-d1397785f2cd = Las mismas evidencias, hechas por nosotros o impulsadas juntos.
+
+# text
+seg-d054810dd301 = El motor y todo lo anterior siguen siendo gratuitos. Dos vías se construyen sobre ellos, y cada una empieza con un mensaje.
+
+# text
+seg-8f03d481b909 = Una colaboración: una referencia que el registro no tiene
+
+# text
+seg-fb7eb4fc290a = Los socios de investigación aportan una referencia independiente que puede llevar una fila MODELLED hacia VALIDATED, o un escenario que el motor debería cubrir. Los socios de hardware son responsables de las filas etiquetadas PARTNER; Kshana no tiene ninguna referencia para ellas.

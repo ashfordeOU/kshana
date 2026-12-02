@@ -194,16 +194,16 @@ svg.chart{font-family:var(--f-mono);font-size:10.5px}
 .prov-open{display:inline-flex;align-items:center;gap:5px;min-height:24px;color:var(--tim);text-decoration:none;font-weight:600}
 .prov-open:hover{text-decoration:underline;text-underline-offset:3px}
 .prov-open svg{width:12px;height:12px}
-.pro-band .prov,.journey .prov{color:var(--space-ink-3)}
-.pro-band .prov code,.journey .prov code{color:var(--space-ink-2)}
-.pro-band .prov-open,.journey .prov-open{color:var(--s-tim)}
+.work-band .prov,.journey .prov{color:var(--space-ink-3)}
+.work-band .prov code,.journey .prov code{color:var(--space-ink-2)}
+.work-band .prov-open,.journey .prov-open{color:var(--s-tim)}
 .real-tag{display:inline-flex;align-items:center;gap:6px;font:600 10.5px/1 var(--f-mono);letter-spacing:.07em;text-transform:uppercase;color:var(--itg)}
 .real-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
 .m-chart-l{font:500 11.5px/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
 .viz-plot{position:relative}
 
-/* ================= Pro band ================= */
-.pro-band{background:radial-gradient(120% 80% at 10% 0%,var(--space-3) 0%,var(--space) 60%);color:var(--space-ink);padding:clamp(72px,9vw,128px) 0}
+/* ================= work-with-us band ================= */
+.work-band{background:radial-gradient(120% 80% at 10% 0%,var(--space-3) 0%,var(--space) 60%);color:var(--space-ink);padding:clamp(72px,9vw,128px) 0}
 .pro-head{display:grid;gap:16px;max-width:900px;margin-bottom:clamp(32px,4vw,52px)}
 .deliv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 @media (max-width:860px){.deliv{grid-template-columns:minmax(0,1fr)}}
@@ -271,7 +271,7 @@ table.mini small{color:var(--ink-3);font-size:12px}
 .chat table.mini th,.chat table.mini td{border-color:var(--space-line);color:var(--space-ink-2)}
 .chat table.mini small{color:var(--space-ink-2)}
 
-.journey .file-chip,.pro-band .file-chip{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.14)}
+.journey .file-chip,.work-band .file-chip{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.14)}
 .journey .file-chip code{color:var(--space-ink)}
 
 /* ================= Footer ================= */
@@ -324,7 +324,7 @@ table.mini small{color:var(--ink-3);font-size:12px}
 /* nav pill: "Launch" drops at narrow widths so the name always fits */
 @media (max-width:1280px){.pill-l{display:none}}
 
-/* status pills (used on Evidence, Capabilities and in the Pro band) */
+/* status pills (used on Evidence, Capabilities and in the work-with-us band) */
 .st{display:inline-block;padding:3px 8px;border-radius:999px;font:600 11px/1.3 var(--f-mono);white-space:nowrap}
 .st-v{background:color-mix(in srgb,var(--itg) 6%,transparent);color:color-mix(in srgb,var(--itg) 82%,var(--ink))}
 .st-m{background:var(--bg-2);color:var(--ink-2)}
@@ -339,7 +339,7 @@ table.mini small{color:var(--ink-3);font-size:12px}
 .prov-x{display:inline-flex;align-items:center;min-height:24px;padding:2px 8px;border-radius:7px;border:1px solid var(--line-2);font:600 11px/1.2 var(--f-mono);color:var(--ink-2);text-decoration:none;background:transparent}
 .prov-x:hover{color:var(--ink);border-color:var(--tim)}
 .prov-x abbr{text-decoration:none}
-.pro-band .prov-x,.journey .prov-x,.repro .prov-x{border-color:rgba(255,255,255,.2);color:var(--space-ink-2)}
+.work-band .prov-x,.journey .prov-x,.repro .prov-x{border-color:rgba(255,255,255,.2);color:var(--space-ink-2)}
 
 /* filter-list toolbar */
 .fl-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:12px}
@@ -443,8 +443,8 @@ details.lg-row:not([open])>.lg-body,details.cx-row:not([open])>.cx-body{display:
 .km-kind i{width:7px;height:7px;border-radius:50%;border:0!important}
 .km-f{font-size:13.5px;color:var(--ink-2);text-decoration:none;border-bottom:1px dotted var(--line-2)}
 .km-f:hover{color:var(--tim);border-bottom-color:var(--tim)}
-.km-pro{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;font-size:13.5px;color:var(--ink-2)}
-.km-pro a{color:var(--spf)}
+.km-ext{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;font-size:13.5px;color:var(--ink-2)}
+.km-ext a{color:var(--spf)}
 .km-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:12.5px;color:var(--ink-3)}
 
 /* standards (#26) */
@@ -520,11 +520,11 @@ svg.spark .c-tick,svg.spark .c-legend text{font-size:10px}
 .eb-fig b{font:720 22px/1.1 var(--f-display);color:var(--ink);font-variation-settings:"wdth" 88}
 .eb-t{font-size:13.5px;color:var(--ink-3)}
 
-/* the shared Pro band: three symmetric columns, then what Pro includes */
+/* the shared work-with-us band: three symmetric columns */
 .pb-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:clamp(36px,5vw,56px)}
 @media (max-width:960px){.pb-cols{grid-template-columns:minmax(0,1fr)}}
 .pb-col{display:grid;grid-template-rows:auto auto 1fr auto;gap:12px;padding:22px;border-radius:22px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.1);border-top:3px solid var(--c);min-width:0}
-.pb-pro{background:linear-gradient(180deg,rgba(165,139,255,.1),rgba(255,255,255,.03));border-color:rgba(165,139,255,.35);border-top-color:var(--c)}
+.pb-part{background:linear-gradient(180deg,rgba(165,139,255,.1),rgba(255,255,255,.03));border-color:rgba(165,139,255,.35);border-top-color:var(--c)}
 .pb-tag{display:inline-flex;align-items:center;gap:8px;font:600 11.5px/1.2 var(--f-mono);letter-spacing:.07em;text-transform:uppercase;color:var(--c)}
 .pb-tag i{width:9px;height:9px;border-radius:3px;background:var(--c)}
 .pb-col h3{font:700 clamp(21px,2vw,26px)/1.15 var(--f-display);font-variation-settings:"wdth" 88;letter-spacing:-.015em;color:var(--space-ink)}
@@ -535,7 +535,7 @@ svg.spark .c-tick,svg.spark .c-legend text{font-size:10px}
 .pb-go .btn{max-width:100%;white-space:normal}
 .pb-more{font-size:14px;color:var(--space-ink-2);text-decoration:underline;text-underline-offset:3px}
 .pb-dh{font:680 clamp(18px,1.6vw,22px)/1.2 var(--f-display);color:var(--space-ink);margin-bottom:16px}
-.pro-band .lede a{color:var(--s-tim)}
+.work-band .lede a{color:var(--s-tim)}
 .pb-plug{display:grid;gap:12px;padding:18px;border-radius:14px;background:var(--space);box-shadow:0 0 0 1px var(--space-line);align-content:start}
 .pb-plug-h{font:500 11.5px/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--space-ink-3)}
 .pb-plug .tags code,.pb-reads code{padding:5px 8px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:var(--space-ink);font-size:12.5px}

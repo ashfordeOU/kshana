@@ -54,13 +54,9 @@ seg-e21e9bb02d00 = <b>Campagnes</b>: een geketende missie, een sweep of een Mont
 
 seg-ba5057da54e4 = <b>Rapporten, animatie en exports</b>: elk cijfer met zijn eenheid en label; een geanimeerde tekening van een run; SP3- (Standard Product { "3" }), CCSDS- (Consultative Committee for Space Data Systems) baanberichten, CZML- (Cesium Language), KML- (Keyhole Markup Language), GeoJSON-, STK- (Systems Tool Kit) en SigMF-bestanden (Signal Metadata Format).
 
-seg-6b43a8c3031e = Eén open engine in het midden, kshana { $version }, met een getypeerde dispatch over { "75" } soorten; eromheen de opdrachtregel, de Rust-bibliotheek, Python, WebAssembly en Kshana Studio, de MCP-server, het Docker-image en de JetBrains-plug-in; eronder Kshana Pro, een propriëtaire laag die van de open engine afhangt en hem nooit forkt
-
 seg-ea6f46d62e7b = Hetzelfde scenariobestand geeft op elk vlak dezelfde bytes. MCP is het Model Context Protocol: <a1><c1/></a1> laat een AI-assistent (kunstmatige intelligentie) de engine uitvoeren.
 
 seg-f51b0a8cd30e = Zes artikelen op arXiv zijn gebouwd op de open engine, elk met de opdracht erachter: <a1>arXiv:{ "2606.22054" }</a1> (de optimismekloof van interferentiedetectoren), <a2>arXiv:{ "2606.24210" }</a2> (een voorwaardelijk beschermingsniveau voor tijdsynchronisatie), <a3>arXiv:{ "2607.05415" }</a3> (hoe stabiel een veerkrachtscore voor PNT is), <a4>arXiv:{ "2607.02566" }</a4> (waarneembaarheid van maanoppervlaktestations met very-long-baseline interferometrie), <a5>arXiv:{ "2607.06212" }</a5> (geometrie van het zuidpoolgebied van de maan en oppervlaktebakens) en <a6>arXiv:{ "2610.23871" }</a6> (cislunaire navigatie als waarneembaarheidsprobleem: booglengte, Gramiaan-conditionering en de Doppler-hefboom). Zie <a7>Onderzoek</a7>.
-
-seg-dad7832bf2d2 = De hele engine is vrij onder de AGPL-3.0. Kshana Pro, een propriëtaire laag die van de open engine afhangt en hem nooit forkt, en studies op maat zijn onder contract beschikbaar bij Ashforde® OÜ: <a1>contact@ashforde.org</a1>. Er zijn geen prijzen; zie <a2>docs/PRO.md</a2>.
 
 seg-d217f23af0c2 = Meer informatie
 
@@ -89,3 +85,9 @@ seg-fd6daa52df11 = { "176" } van { "412" } mogelijkheden gevalideerd tegen onafh
 seg-4a3ebec6d011 = <b>{ "176" } van { "412" }</b> mogelijkheden gevalideerd tegen onafhankelijke externe referenties; { "232" } eerlijk gelabeld als gemodelleerd, { "4" } in handen van een partner. Elke mogelijkheid draagt één label in een machinaal gecontroleerd register: VALIDATED (een onafhankelijke externe referentie komt overeen: echte data, een onafhankelijke implementatie of gepubliceerde referentievectoren), MODELLED (intern consistent, en hardop gezegd) of PARTNER (een hardwarepartner is eigenaar). Onder de controles: alle { "666" } SGP4-vectoren (Simplified General Perturbations { "4" }) van AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 tot { "4.12" } mm, en het Cowell-krachtenmodel tot { "0.08" } m tegen Orekit { "12.2" }.
 
 seg-d69651a71fbe = Hoe een mogelijkheid haar label verdient: mogelijkheid, onafhankelijke referentie, test, registerlabel. De verificatiestatus over alle { "412" } mogelijkheden: { "176" } gevalideerd, { "232" } gemodelleerd, { "4" } in handen van een partner
+
+# attr:alt
+seg-297f274cff37 = Eén open engine in het midden, kshana { $version }, met een getypeerde dispatch over { "75" } soorten; eromheen de opdrachtregel, de Rust-bibliotheek, Python, WebAssembly en Kshana Studio, de MCP-server, de Docker-image en de JetBrains-plug-in
+
+# text
+seg-2a0c0ee20fdb = De hele engine is gratis onder de AGPL-3.0. Wanneer een programma meer nodig heeft dan de open engine, zijn er twee routes, en elk begint met een bericht aan Ashforde® OÜ (<a1>contact@ashforde.org</a1>): een studie op maat, een MODELLED studie van de PNT-weerbaarheid van uw systeem, voor u uitgevoerd met de open engine, of een partnerschap, gezamenlijk werk aan data, hardware of onderzoek dat de open engine kan controleren. Er zijn geen prijzen; zie <a2>Werk met ons samen</a2>.

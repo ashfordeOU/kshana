@@ -96,8 +96,6 @@ seg-ea7fba14ee58 = Gratis kärna
 
 seg-b3f3fc0fd6ff = Allt som visas på den här sidan: varje scenariotyp, scenariofil, band, klocka och kropp körs i den öppna motorn under AGPL-3.0 (GNU Affero General Public License, version { "3" }), utan funktionsspärr.
 
-seg-311e7a7d55dc = Markerat där det bygger på en förmåga: utformningsoptimeraren, osäkerhet och känslighet, uppdragsdossiern, kalibrerade klocktvillingar och rangordnade avvägningsstudier. <a1>Vad Pro tillför</a1>
-
 seg-a613a7447e3f = Skräddarsydd studie
 
 seg-3e6b00d51b99 = När det måste göras åt dig: sensormodeller kalibrerade mot din hårdvara, eller en resiliensstudie som är Modelled. <a1>Beställ en studie</a1>
@@ -466,8 +464,6 @@ seg-982938fe53bc = Ultrastabil/optisk oscillatorklass ombord, white-FM sigma_y({
 
 seg-2adc3374e996 = Varje modell-id och dess ursprung läses från scenariofilerna.
 
-seg-0aa1e4562dac = Kshana Pro kalibrerar en <b>digital tvilling av klockan</b> mot din enhets publicerade Allan-budget, byggd på typen <c1/> och klasserna ovan. <a1>Vad Pro tillför</a1>
-
 seg-0d9353d25bc6 = GNSS förlorat. Var är varje klocka efter <s1>{ "10" } min</s1>?
 
 seg-55768eaf7218 = Tid sedan GNSS gick förlorat
@@ -554,8 +550,6 @@ seg-91e8a9dca129 = Förbättrad klocka för synkron Ethernet-utrustning (eEEC), 
 
 seg-f6f1b242019f = Båda tabellerna läses från <c1/>; typen <c2/> kontrollerar en klocka mot vilken mask som helst.
 
-seg-b291c1ae1f5c = Kshana Pro kalibrerar en digital tvilling av klockan mot en enhets publicerade Allan-budget och kontrollerar den med den öppna motorns skattare för Allan-avvikelse; en tvilling av din egen enhet byggs på uppdrag. <a1>Vad Pro tillför</a1>
-
 seg-f65bf4f57e2f = Telekom-holdover: MTIE och TDEV för en Microchip 8040C, standardprestanda <c1/>
 
 seg-a13eab564243 = MTIE
@@ -629,8 +623,6 @@ seg-1e21e701259e = Konstellationsdesigner
 seg-aa924d59476b = Kartmått
 
 seg-59a109b36eea = T+{ "00" }:{ "00" }
-
-seg-e5f00e27b617 = <b>Med Pro:</b> utformningsoptimeraren ger <b>Pareto-fronten</b> för ett helt konstellationsdesignutrymme runt jorden, månen eller Mars, varje frontdesign utskriven som en vanlig scenariofil, och en <b>rangordnad avvägningsstudie</b> jämför arkitekturer på ett kvalitetsmått. <a1>Se en verklig front</a1>
 
 seg-2d6cfb3452e3 = Solsystemet · typen solar-system
 
@@ -825,8 +817,6 @@ seg-19706b999108 = en orsak, många medlemmar
 seg-ff2823b929b3 = Händelser i den kedjade körningen
 
 seg-17c200a01fea = Kshana Studio spelar upp varje kampanj i din webbläsare; kommandot och scenariofilen reproducerar varje körning, och den kedjade körningens egen rapport är publicerad.
-
-seg-dd2809ea9a6a = <b>Med Pro:</b> angivna indataosäkerheter ger <b>konfidensband</b>, sannolikheten att klara en gräns och en rangordning av de indata som driver resultatet, över tusentals körningar som kan stoppas och återupptas. <a1>Se ett verkligt band</a1>
 
 seg-2b2aa3298f26 = Gör det till ditt eget · Kshana Studio
 
@@ -1536,21 +1526,7 @@ seg-16cf26093bf0 = <c1/><a1>quantum-pnt-demonstrator.suite</a1>
 
 seg-6cb4a75cb2f0 = Ingenting matchar det filtret.
 
-seg-ec1a22002e13 = <b>Pro: kalibrerad klocktvilling</b> bygger på <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>, <c7/>. <a1>Se vad den tillför</a1>
-
-seg-cc88295c3e2e = <b>Pro: rangordnad avvägningsstudie</b> bygger på <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>. <a1>Se vad den tillför</a1>
-
 seg-62942b0a2127 = <b>Skräddarsydd studie</b> bygger på <c1/>. <a1>Se vad den tillför</a1>
-
-seg-8cec53de04c5 = <b>Pro: utformningsoptimerare</b> bygger på <c1/>. <a1>Se vad den tillför</a1>
-
-seg-4bdca619acb5 = <b>Pro: osäkerhet och känslighet</b> bygger på <c1/>, <c2/>. <a1>Se vad den tillför</a1>
-
-seg-35d8381e7605 = <b>Pro: uppdragsdossier</b> bygger på <c1/>, <c2/>, <c3/>, <c4/>, <c5/>. <a1>Se vad den tillför</a1>
-
-seg-08d3c155a74d = <b>Pro: kampanjbevakning</b> bygger på <c1/>. <a1>Se vad den tillför</a1>
-
-seg-ff9c1f190eb6 = <b>Pro: spektrumsamexistens</b> bygger på <c1/>, <c2/>. <a1>Se vad den tillför</a1>
 
 seg-219302489147 = Typen har rader i registret som är Validated
 

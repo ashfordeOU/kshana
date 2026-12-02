@@ -190,7 +190,7 @@ seg-e21e9bb02d00 = <b>Campaigns</b>: a chained mission, a sweep or a Monte Carlo
 seg-ba5057da54e4 = <b>Reports, animation and exports</b>: every figure with its unit and label; an animated drawing of a run; SP3 (Standard Product { "3" }), CCSDS (Consultative Committee for Space Data Systems) orbit messages, CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) and SigMF (Signal Metadata Format) files.
 
 # attr:alt
-seg-6b43a8c3031e = One open engine at the centre, kshana { $version }, with a typed dispatch over { "75" } kinds; around it the command line, the Rust library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the JetBrains plugin; below it Kshana Pro, a proprietary overlay that depends on the open engine and never forks it
+seg-297f274cff37 = One open engine at the centre, kshana { $version }, with a typed dispatch over { "75" } kinds; around it the command line, the Rust library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the JetBrains plugin
 
 # text
 # c1: kshana-mcp
@@ -200,7 +200,7 @@ seg-ea6f46d62e7b = The same scenario file gives the same bytes on every surface.
 seg-f51b0a8cd30e = Six papers on arXiv are built on the open engine, each with the command behind it: <a1>arXiv:{ "2606.22054" }</a1> (the optimism gap of interference detectors), <a2>arXiv:{ "2606.24210" }</a2> (a conditional timing protection level), <a3>arXiv:{ "2607.05415" }</a3> (how stable a PNT resilience score is), <a4>arXiv:{ "2607.02566" }</a4> (lunar surface station observability with very-long-baseline interferometry), <a5>arXiv:{ "2607.06212" }</a5> (lunar south-polar geometry and surface beacons) and <a6>arXiv:{ "2610.23871" }</a6> (cislunar navigation as an observability problem: arc length, Gramian conditioning and the Doppler lever). See <a7>Research</a7>.
 
 # text
-seg-dad7832bf2d2 = The whole engine is free under the AGPL-3.0. Kshana Pro, a proprietary overlay that depends on the open engine and never forks it, and custom studies are available under contract from Ashforde® OÜ: <a1>contact@ashforde.org</a1>. There are no prices; see <a2>docs/PRO.md</a2>.
+seg-2a0c0ee20fdb = The whole engine is free under the AGPL-3.0. When a programme needs more than the open engine, there are two routes, and each starts with a message to Ashforde® OÜ (<a1>contact@ashforde.org</a1>): a custom study, a MODELLED PNT-resilience study of your system done for you with the open engine, or a partnership, joint work on data, hardware or research that the open engine can check. There are no prices; see <a2>Work with us</a2>.
 
 # text
 seg-d217f23af0c2 = Learn more

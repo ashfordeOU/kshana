@@ -14,8 +14,6 @@ js-site-action-launch = Käivita { $name }
 
 js-site-action-licence = Võta meiega ühendust ärilitsentsi asjus
 
-js-site-action-pro-eval = Taotle Kshana Pro hindamisversiooni
-
 js-site-action-study = Telli uuring
 
 js-site-action-theme = Vaheta hele ja tume kujundus
@@ -491,8 +489,6 @@ js-site-editions-kind-validated = { $v } / { $tot } registrireast valideeritud
 js-site-editions-pause = Peata rõngad
 
 js-site-editions-play = Esita rõngad
-
-js-site-editions-ring-pro = Kshana Pro
 
 js-site-editions-ring-study = Kohandatud uuring
 
@@ -1198,32 +1194,6 @@ js-site-palette-none = Tulemusi pole
 
 js-site-palette-results = { $count } tulemust
 
-js-site-pro-band-at = { $minutes } minuti juures: 5. kuni 95. protsentiil
-
-js-site-pro-band-range = { $lo } kuni { $hi } { $unit }
-
-js-site-pro-band-runs-within = { $n } käigust piirides ±{ $limit } { $unit }
-
-js-site-pro-design-readout = { $sat } satelliiti, { $av } % kättesaadavus · { $planes } tasandit kõrgusel { $alt } km, { $incl }°
-
-js-site-pro-front-design = Rindelahendus { $id }
-
-js-site-pro-front-design-knee = Rindelahendus { $id } · põlv
-
-js-site-pro-more-designs =
-    { $n ->
-        [one] (+{ $n } veel rindelahendus selles punktis)
-       *[other] (+{ $n } veel rindelahendust selles punktis)
-    }
-
-js-site-pro-not-rerun = pole uuesti käivitatud
-
-js-site-pro-rerun-free = uuesti käivitatud vabas mootoris:
-
-js-site-pro-same-sha = sama SHA-256 { $sha }…
-
-js-site-pro-same-sha-index = sama tulemuse SHA-256 mis indeksis
-
 js-site-toast-copied = Kopeeritud: { $text }
 
 js-site-toast-data-failed = Andmefaili ei saanud laadida
@@ -1347,3 +1317,6 @@ js-site-waterfall-who-cursor = Kursori all olev sagedusriba
 js-site-waterfall-who-selected = Valitud sagedusriba
 
 js-site-waterfall-who-worst = Halvim sagedusriba
+
+# src/site.js:375
+js-site-action-partnership = Paku partnerlust

@@ -146,12 +146,6 @@ J/S and every spectrum result are unchanged: no scenario jams these two victims.
 No table in `docs/` quotes an E5b or AltBOC received power or a degradation on them. The
 `gnss_received_power_dbw` values appear only in the scenario results above.
 
-**Not updated here:** the worked example of the GNSS compatibility study in `docs/PRO.md` quotes
-a worst loss of 0.00544 dB on the Galileo E5 AltBOC signal (and 0.00288 dB for the 144-satellite
-plan). It is a Pro study output, computed in the Pro repository from the open `leo-signal` kind.
-If it scales as the per-signal degradations above (10^(−0.024)), it becomes about 0.0051 dB. It is to be re-run there,
-not edited here.
-
 ### 5.4 How to check
 
 As in §4, with the binaries of 82478e57 (before) and of this commit (after), on the 3 scenarios

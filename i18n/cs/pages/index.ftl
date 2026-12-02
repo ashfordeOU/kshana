@@ -274,24 +274,6 @@ seg-b366150de755 = Požádat o studii
 
 seg-12f050093898 = Proč ho potřebuje každý
 
-seg-d997b6a5a416 = Proč Pro, ještě víc
-
-seg-4ff013b472ff = Jaký návrh bychom měli vypustit?
-
-seg-f4eb65b9b27a = Lunární navigační konstelace: nejmenší počet družic oproti dostupnosti, celý Měsíc: spuštěno { "608" } návrhů, Paretova fronta o { "12" } návrzích
-
-seg-c8ce2e4a6687 = Jak jsme si jistí a co výsledek ovlivňuje?
-
-seg-049c503c23db = Holdover hodin s nejistou úrovní šumu: 5. až 95. percentil z { "2,000" } běhů oproti limitu { "20" } ns
-
-seg-3dd37275b448 = Splňuje mise své požadavky a můžeme to předat?
-
-seg-7fbde256debf = nesplněno
-
-seg-f6ccb7a322b3 = otevřené položky
-
-seg-6d3d0f8c9b7c = Požádat o vyhodnocení Pro
-
 seg-813d6d41b891 = Zkopírovat příkaz, který to reprodukuje
 
 seg-a0ef302e2458 = Zkopírovat příkaz
@@ -329,8 +311,6 @@ seg-8b095f7254ed = Kopírovat instalační příkaz: cargo install kshana
 seg-f0e9de10d9ef = cargo install kshana<s1>Kopírovat</s1>
 
 seg-ec3957c0f5f1 = Stisknutím <c1/> prohledáte stránky, scénáře a dokumentaci
-
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>Stejný engine, zesílený: { "608" } návrhů, jedna Paretova fronta</s2>
 
 seg-b807a8887172 = Telemetrie přehraná ze zřetězeného běhu kampaně
 
@@ -642,12 +622,6 @@ seg-548449af47a8 = ochranná mez { "50" } ns
 
 seg-21e942dadf02 = Legenda konstelací
 
-seg-09d18cf767a7 = Otevřené jádro, Kshana Pro, studie na míru
-
-seg-302606971c35 = Pro všechny zdarma. Pro, když musí odpověď obstát při revizi.
-
-seg-27c12083529b = Kshana Pro je proprietární nadstavba, která závisí na otevřeném jádru a nikdy je nevětví, dostupná na základě smlouvy. Žádné ceny na webové stránce: každá placená cesta začíná zprávou na <a1>contact@ashforde.org</a1>.
-
 seg-43ceda17e71c = Otevřené jádro · zdarma · AGPL-3.0
 
 seg-0230217b1110 = Každý, kdo bere polohu nebo čas z GNSS, je vystaven: rušení, spoofing a ztráta signálu dopadají stejně na vozidla, sítě, rozvodné soustavy i kosmické lodě.
@@ -656,43 +630,9 @@ seg-0af87a1caff4 = Totéž jádro pod komerční licencí, pro uzavřenou integr
 
 seg-f6406933eb77 = Nainstalujte engine
 
-seg-6a74a165bfd0 = Kshana Pro · na základě smlouvy
-
-seg-298532756f74 = Paretova fronta návrhového prostoru, kde každý návrh na frontě je scénář, který bezplatný engine znovu spustí.
-
-seg-a699256db841 = Nejistota a citlivost přes tisíce běhů.
-
-seg-665005551d84 = Dosier mise jediným příkazem s verifikační maticí a souborem PDF (Portable Document Format).
-
-seg-455cb5040f80 = Reprodukovatelné balíčky důkazů auditní kvality; digitální dvojčata hodin kalibrovaná podle zveřejněného Allanova rozpočtu vašeho zařízení; obchodní studie architektur seřazené podle ukazatele kvality; nástroje pro systémové inženýrství založené na modelech (MBSE) a pro programy.
-
-seg-3e30593288a1 = Co Pro zahrnuje
-
 seg-be42106ce1bc = Studie na míru · hotová za vás
 
 seg-254836cd23af = Studie na míru: odpověď, ne nástroj
-
-seg-fb87be7dc462 = Modelovaná studie odolnosti PNT vašeho systému, například audit mezery optimismu. Nejde o certifikaci.
-
-seg-b9d62e7772a7 = Modely senzorů a odolnosti kalibrované na váš hardware.
-
-seg-57320238c0f4 = Práce podléhající exportní kontrole s příslušnou prověrkou a NDA (dohoda o mlčenlivosti).
-
-seg-e36049d768ce = Integrace, školení a poradenství.
-
-seg-3303866fbf99 = Stejný engine, zesílený: skutečný výstup Kshana Pro
-
-seg-f5513a1750f1 = <a1><s1><c1/>Optimalizátor návrhu</s1></a1>
-
-seg-2bbc6243b4b1 = <b>{ "608" } návrhů</b>, všechny spuštěny: Paretova fronta a její koleno
-
-seg-56e344605a3d = <a1><s1><c1/>Nejistota a citlivost</s1></a1>
-
-seg-a0b3c138f981 = <b>{ "2,000" } běhů</b>: pás spolehlivosti vůči limitu
-
-seg-6de95aaa8ba4 = <a1><s1><c1/>Dosier mise</s1></a1>
-
-seg-905e5eef45e5 = <b>{ "12" } požadavků</b> ověřeno proti skutečným během, 21stránkové PDF (Portable Document Format)
 
 seg-7d9ee2bfbb90 = Najděte, kde se váš čas rozbije, dřív než se rozbije.
 
@@ -725,3 +665,40 @@ seg-98ebce268546 = <b>Oběžné dráhy:</b> Engine v{ $version }, sestavení <c1
 seg-bb2975f5a7dd = Engine v{ $version }, sestavení <c1/> · <c2/> · seed { "20260928" }
 
 seg-ee04b167d80a = { "176" } z { "412" } schopností souhlasí s nezávislými vnějšími orákuly; ostatní jsou otevřeně označeny jako modelované.
+
+# text
+seg-44895841a3fe = Navrhnout partnerství
+
+# text
+seg-e1095e1f9918 = MODELLED studie odolnosti PNT vašeho systému, hrozby a mise, provedená s otevřeným enginem. Není to certifikace.
+
+# text
+seg-f8a37c41d75f = Zdarma, studie na zakázku, partnerství
+
+# text
+seg-7a7e3df52706 = Zdarma pro každého. Když potřebujete víc, stačí napsat.
+
+# text
+seg-a3411a9e70ca = Celý engine je zdarma. Když program potřebuje víc, než nabízí otevřený engine, jsou dvě cesty a každá začíná zprávou na <a1>contact@ashforde.org</a1>. Ceny zde nejsou uvedeny.
+
+# text
+seg-3af50393650c = Soubory scénářů, výsledky a písemná zpráva.
+
+# text
+seg-47adcc97837f = Každou hodnotu lze znovu spočítat ze souborů, které obdržíte.
+
+# text
+seg-50f3ab917561 = Partnerství · dohoda
+
+# text
+seg-5fe89852f384 = Partnerství: práce, kterou otevřený engine dokáže ověřit
+
+# text
+# c1: kshana partner check
+seg-f49cc9fd3345 = Datoví partneři sdílejí záznamy nebo měření; <c1/> kontroluje formát a nic nehodnotí.
+
+# text
+seg-de4600015bea = Hardwaroví partneři vlastní schopnosti označené ve verifikační matici jako PARTNER.
+
+# text
+seg-2ab85829a00f = Výzkumní partneři přinášejí nezávislé orákulum, které může posunout řádek MODELLED směrem k VALIDATED, nebo scénář, který by engine měl pokrýt.

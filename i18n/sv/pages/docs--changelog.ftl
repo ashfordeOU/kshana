@@ -1438,8 +1438,6 @@ seg-1688bf9f0fec = <b>Åtta flyttalsliteraler omgrupperade</b> i <c1/> och <c2/>
 
 seg-81fd160937db = Tolv nya scenarioslag och tre nya sätt att läsa en körning. Motorn täcker nu radiospektrumet, hela solsystemet, konstellationer kring vilken kropp som helst, kampanjer som kopplar ihop scenarier till ett enda uppdrag, samt positionering, navigering och tidssynkronisering (PNT) från låg jordbana (LEO) från signalen till positionsbestämningen. Varje körning kan också skrivas som en animation, en fullständig rapport och en uppsättning interoperabilitetsfiler för andra verktyg.
 
-seg-118be64d7cb2 = Kring motorn: en omgjord kshana.dev (en webbplats med flera sidor och en ny instrumentpanel, Kshana Studio, som kör varje förmåga i webbläsaren), en omskriven README, fjorton verktyg i Model Context Protocol-servern (MCP), ett webbläsarbygge som ger samma siffror som det inbyggda och en publik sida för Kshana Pro.
-
 seg-ea31356bc17d = Scenariofiler (plus ett svitmanifest)
 
 seg-26654cd81de1 = { "138" }, varav { "132" } medföljer för <c1/>
@@ -1946,15 +1944,9 @@ seg-9fa1c542332b = <b>Kshana Studio, en instrumentpanel för varje förmåga.</b
 
 seg-dcf2788bb430 = <b>Forskning och citering.</b> Sidan Evidence listar de fem Kshana-artiklarna på arXiv ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } och { "2607.06212" }), var och en med en sammanfattning, en figur beräknad av den här motorn, kommandot som återger den, en Studio-länk och BibTeX, bredvid hur man citerar programvaran. README får samma avsnitt Research.
 
-seg-fab395bab130 = En publik sida för Kshana Pro.
-
-seg-167a59e94101 = <c1/> och webbplatsens sida Editions säger vad det proprietära Pro-lagret tillför över samma motor (utformningsoptimerare, osäkerhet och känslighet, uppdragsdossier, kampanjbevakning, spektrumsamexistens, jobbtjänst på plats, kravspårbarhet), vad var och en ger och vad den inte gör. Varje Pro-siffra som webbplatsen visar anges på den publika sidan. Pro lägger inte till någon fysikalisk modell, och den öppna motorn förblir hel och fri.
-
 seg-f57f0a610943 = <b>En omskriven README.</b> Korta avsnitt, en bild per avsnitt, Kshana-märket, två rader märken, genererade bilder av arkitekturen, scenarioflödet, kedjan för låg jordbana och verifieringen (<c1/>, som misslyckas på en inaktuell bild), och Studio-skärmbilder tagna från den körande Studion av <c2/>. README-filerna för crates.io, PyPI, npm och MCP-servern följer samma utformning. Långt referensmaterial viks ihop eller flyttas till <c3/>.
 
 seg-e06522ca762e = <b><c1/> är nu den avancerade körrapporten</b> som beskrivs under Added, och CLI:ets rad <c2/> nämner även <c3/>. Det enkelsidiga resultatkort som den ersatte är oförändrat som <c4/>, som Python- och WebAssembly-bindningarna fortfarande returnerar. <c5/> exponerar meningen som <c6/> skriver ut för varje MODELLED-rad; det dokumentet är oförändrat.
-
-seg-77a6f35c5c9a = <b>README beskriver vad Kshana Pro bygger på.</b> Avsnittet Editions och raden om Kshana Pro under "Support & professional services" anger nu vad Pros modellbaserade systemteknik (MBSE) och programverktyg gör och vilka av den öppna motorns publicerade utdata den läser (varje körnings <c1/> och <c2/>, scenariofilen, fältenhetsschemat och verifieringsmatrisens etiketter), samt vad klockornas digitala tvillingar, avvägningsstudier och bevispaket vilar på i den öppna motorn. Endast formuleringar: ingen motorutdata och inget publicerat tal ändras.
 
 seg-1a19675ffa3b = <b>Kompatibilitet.</b> Den publika enumen <c1/> får varianten <c2/>, vilket är en brytande ändring för en anropare som matchar den uttömmande. Kindens kolumner <c4/> och <c5/> för <c3/> ändras (se "Revisions to published numbers"). En körning reproduceras fortfarande av den motorversion som gjorde den.
 
@@ -3171,3 +3163,6 @@ seg-39ea22780266 = <b>Vad det kostade.</b> En commits namn är en hash över des
 seg-946f34f3aeca = <c1/> { "0.26.0" } på crates.io — <c2/> registrerar <c3/>
 
 seg-dd0c2acd6a93 = Det finns ingen reparation som får <c1/> att namnge den omskrivna committen: den strängen <em>är</em> den gamla släktlinjen, och det enda sättet den löses upp är att behålla den gamla historiken publicerad, vilket skulle återställa det författarskap som omskrivningen tog bort. Proveniensen för { "0.26.0" } går därför genom taggen och inte genom den registrerade sha1 — och taggen levererar identiska bytes som craten byggdes från. Nästa release registrerar en giltig commit utan att något behöver göras.
+
+# text
+seg-34ecd1c99c52 = Runt motorn: ett omgjort kshana.dev (en webbplats med flera sidor och en ny Kshana Studio-instrumentpanel som kör varje förmåga i webbläsaren), en omskriven README, fjorton verktyg på servern för Model Context Protocol (MCP) och en webbläsarversion som ger samma siffror som den nativa.

@@ -141,9 +141,6 @@ seg-ef90bf1e0b51 = <c1/> on <a1>Model Context Protocol</a1> (MCP) server projekt
 # text
 seg-1fddef4e9a49 = Matemaatika, milleks Kshana on valideeritud, on täpselt see, kus keelemudel arvab halvasti: SGP4 (Simplified General Perturbations { "4" }) orbiidi levitamine, IAU (Rahvusvaheline Astronoomia Liit) tugisüsteemid, Alani hälbed, GNSS (ülemaailmne satelliitnavigatsioonisüsteem) kättesaadavus ja DOP (täpsuse halvenemise tegur), ARAIM (täiustatud vastuvõtja autonoomne terviklikkuse seire) kaitsetasemed, GNSS-i ja INS-i (inertsiaalnavigatsioonisüsteem) liitmine ning kvantsensorite mudelid. Esitage küsimus; assistent käivitab päris stsenaariumi ja saab kvaliteedinäitajad koos nende päritolu ning nende VALIDATED või MODELLED märgisega.
 
-# attr:alt
-seg-d51681f30e8f = Üks avatud mootor keskel, MCP server ühe selle pinnana käsurea, Rusti teegi, Pythoni, WebAssembly ja Kshana Studio, Dockeri kujutise ja JetBrains plugina kõrval; iga pind käitab sama mootorit ja Kshana Pro sõltub sellest, seda hargnemata
-
 # text
 seg-2a56e1f52830 = Tööriistad
 
@@ -646,3 +643,6 @@ seg-a4a0e399a31e = <c1/> paneb <c2/> teie teele <c3/> (tavaliselt <c4/>). Server
 seg-0757e15070d4 = Server on <b>eraldiseisev, tööruumist välja jäetud crate</b> oma failiga <c1/>, nii et ametlik Rusti MCP SDK (tarkvaraarenduskomplekt) <c2/> ja selle asünkroonne käituskeskkond ei satu kunagi avaldatud <c3/> crate'i sõltuvusgraafi: teegi või Pythoni kasutaja ei kompileeri serverit, mida ta ei käita. (See eraldati esmalt seetõttu, et <c4/> on <b>edition { "2024" }</b>, mis vajab rustc ≥ { "1.85" }, samas kui põhicrate lubas siis { "1.75" }. Teek ja see server deklareerivad nüüd mõlemad { "1.88" }, mis on turvaparandusega <c5/> { "2" }.x ja uuendatud RustCrypto cratede alampiir.) Pidev integreerimine (CI) kontrollib seda crate'i eraldi — testid ja <c6/> selle lukufaili vastu. rmcp litsentsipuu on puhas (Apache-2.0/MIT/BSD), seega erinevalt ristvalideerimise crate'ist <c7/>, mida see muidu järgib, ei ole eraldamine litsentsimise pärast.
 
 seg-b873b39a4921 = { "93" } sisseehitatud stsenaariumi liiki kirjelduste ja nõutavate/valikuliste väljadega, et agent saaks koostada kehtiva stsenaariumi.
+
+# attr:alt
+seg-b41be8bf8792 = Üks avatud mootor keskel ja MCP-server ühe selle pinnana käsurea, Rusti teegi, Pythoni, WebAssembly ja Kshana Studio, Dockeri tõmmise ning JetBrainsi pistikprogrammi kõrval; iga pind käitab sama mootorit

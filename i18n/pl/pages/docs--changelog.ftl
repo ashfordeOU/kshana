@@ -1438,8 +1438,6 @@ seg-1688bf9f0fec = <b>Osiem literałów zmiennoprzecinkowych pogrupowano na nowo
 
 seg-81fd160937db = Dwanaście nowych rodzajów scenariuszy i trzy nowe sposoby czytania przebiegu. Silnik obejmuje teraz widmo radiowe, cały Układ Słoneczny, konstelacje wokół dowolnego ciała, kampanie łączące scenariusze w jedną misję oraz pozycjonowanie, nawigację i czas (PNT) z niskiej orbity okołoziemskiej (LEO), od sygnału do rozwiązania pozycji. Każdy przebieg można też zapisać jako animację, pełny raport i zestaw plików interoperacyjności dla innych narzędzi.
 
-seg-118be64d7cb2 = Wokół silnika: przeprojektowane kshana.dev (strona wielostronicowa i nowy panel Kshana Studio, który uruchamia każdą możliwość w przeglądarce), przepisane README, czternaście narzędzi na serwerze Model Context Protocol (MCP), kompilacja przeglądarkowa dająca te same liczby co natywna oraz publiczna strona Kshana Pro.
-
 seg-ea31356bc17d = Pliki scenariuszy (plus jeden manifest zestawu)
 
 seg-26654cd81de1 = { "138" }, z czego { "132" } dołączono do <c1/>
@@ -1946,15 +1944,9 @@ seg-9fa1c542332b = <b>Kshana Studio, panel dla każdej możliwości.</b> Studio 
 
 seg-dcf2788bb430 = <b>Badania i cytowanie.</b> Strona Evidence wymienia pięć artykułów Kshana na arXiv ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } i { "2607.06212" }), każdy z podsumowaniem, rysunkiem obliczonym przez ten silnik, poleceniem, które go odtwarza, odnośnikiem do Studio i BibTeX, obok informacji, jak cytować oprogramowanie. README zyskuje tę samą sekcję Research.
 
-seg-fab395bab130 = Publiczna strona dla Kshana Pro.
-
-seg-167a59e94101 = <c1/> i strona Editions witryny mówią, co dodaje własnościowa nakładka Pro do tego samego silnika (optymalizator projektu, niepewność i czułość, dossier misji, obserwacja kampanii, współistnienie widma, usługa zadań na miejscu, śledzenie wymagań), co każda z tych funkcji wytwarza i czego nie robi. Każda wartość Pro pokazana na stronie jest podana na tej publicznej stronie. Pro nie dodaje żadnego modelu fizycznego, a otwarty silnik pozostaje cały i bezpłatny.
-
 seg-f57f0a610943 = <b>Przepisane README.</b> Krótkie sekcje, jeden obraz na sekcję, znak Kshana, dwa rzędy plakietek, generowane obrazy architektury, przepływu scenariuszy, łańcucha niskiej orbity okołoziemskiej i weryfikacji (<c1/>, który zawodzi przy nieaktualnym obrazie) oraz zrzuty ekranu Studio wykonane z działającego Studio przez <c2/>. README dla crates.io, PyPI, npm i serwera MCP mają ten sam projekt. Długie materiały referencyjne są zwinięte lub przeniesione do <c3/>.
 
 seg-e06522ca762e = <b><c1/> jest teraz zaawansowanym raportem z przebiegu</b> opisanym w sekcji Added, a wiersz <c2/> w CLI nazywa także <c3/>. Jednostronicowa karta wyników, którą zastąpił, pozostaje bez zmian jako <c4/>, które wiązania Pythona i WebAssembly nadal zwracają. <c5/> udostępnia zdanie, które <c6/> drukuje dla każdego wiersza MODELLED; ten dokument jest bez zmian.
-
-seg-77a6f35c5c9a = <b>README mówi, na czym opiera się Kshana Pro.</b> Sekcja Editions i wiersz Kshana Pro w „Support & professional services” podają teraz, co robią narzędzia Pro do inżynierii systemów opartej na modelach (MBSE) i do programów oraz które opublikowane wyniki otwartego silnika odczytują (<c1/> i <c2/> każdego przebiegu, plik scenariusza, schemat jednostek pól i etykiety macierzy weryfikacji), a także na czym w otwartym silniku opierają się cyfrowe bliźniaki zegarów, studia kompromisów i pakiety dowodowe. Tylko sformułowania: żaden wynik silnika ani opublikowana liczba się nie zmienia.
 
 seg-1a19675ffa3b = <b>Zgodność wsteczna.</b> Publiczny enum <c1/> zyskuje wariant <c2/>, co jest zmianą łamiącą dla wywołującego, który dopasowuje go wyczerpująco. Kolumny <c4/> i <c5/> rodzaju <c3/> się zmieniają (zob. „Revisions to published numbers”). Przebieg nadal odtwarza wersja silnika, która go wykonała.
 
@@ -3171,3 +3163,6 @@ seg-39ea22780266 = <b>Ile to kosztowało.</b> Nazwa commitu jest skrótem drzewa
 seg-946f34f3aeca = <c1/> { "0.26.0" } w crates.io: <c2/> zapisuje <c3/>
 
 seg-dd0c2acd6a93 = Nie ma naprawy, po której <c1/> wskazywałoby przepisany commit: ten ciąg <em>jest</em> starym rodowodem, a jedyny sposób, w jaki da się go rozstrzygnąć, to pozostawienie opublikowanej historii sprzed przepisania, co przywróciłoby autorstwo, które przepisanie usunęło. Pochodzenie { "0.26.0" } biegnie więc przez tag, a nie przez zapisany sha1, a tag dostarcza identyczne bajty, z których crate zbudowano. Następne wydanie zapisuje prawidłowy commit bez żadnego działania.
+
+# text
+seg-34ecd1c99c52 = Wokół silnika: przeprojektowana kshana.dev (wielostronicowa witryna i nowy panel Kshana Studio, który uruchamia każdą funkcję w przeglądarce), przepisany README, czternaście narzędzi na serwerze Model Context Protocol (MCP), wersja przeglądarkowa, która daje te same liczby co natywna.

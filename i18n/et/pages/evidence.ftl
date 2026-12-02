@@ -3507,9 +3507,6 @@ seg-1d45f4717196 = Hoidlast
 # text
 seg-b366150de755 = Telli uuring
 
-# text
-seg-ac7e1a5e344a = Pro
-
 # attr:title
 seg-822cd40b49f9 = Maa pöörlemine kaheosalisest UT1 Juliuse kuupäevast orbiidi trajektooril, nii et Maaga seotud… · Kontrollitud
 
@@ -4527,9 +4524,6 @@ seg-7091847e1c77 = Avaldatud mudel või dokumenteeritud modelleerimisvalik, sise
 # text
 seg-1d17589ad647 = Kosmoselaeva platvormi inseneeria, navigatsiooni kasulik last ja antenniriistvara, kvant-kasuliku lasti riistvara ning lennuriistvara tootekvaliteedi tagamine. Kshana ei väida ühtegi neist; need kuuluvad partnerile.
 
-# text
-seg-5af3d58e83fa = <b>Pro-ga:</b> <b>missioonidossier</b> kontrollib iga nõuet tegelike jooksutuste vastu ja hoiab neid silte oma kontrollimaatriksis: nõue, mis on täidetud MODELLED või PARTNER alusel, märgitakse. <a1>Vaata tegelikku dossiee</a1>
-
 # attr:aria-label, text
 seg-400016e22379 = Valideerimise register (ledger)
 
@@ -5272,9 +5266,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 seg-17ab1aee875b = Genereeritud mootori kontrollimaatriksist ja kinnitatud testiga. Keri loendit või ava rida, et näha selle võimekust, sõltumatut etaloni ja teste. Täielik tabel, kõik veerud korraga, on dokumentatsioonis: <a1>Võimekuse viide</a1>.
 
 # text
-seg-41da0459d87a = Kas seda registrit (ledger) on vaja auditikvaliteediga reprodutseeritava tõendipaketina ülevaatuskomisjonile? <a1>Kshana Pro pakendab selle</a1>.
-
-# text
 seg-72a49f4a8a52 = Vaikimisi reprodutseeritav
 
 # text
@@ -5351,21 +5342,6 @@ seg-4f2bf101ab05 = { "18" } standardit ja vormingut, mida mootor teostab. Roheli
 
 # attr:aria-label, text
 seg-4dbf9694677e = Kui ülevaatus vajab rohkem
-
-# text
-seg-481e625b04be = Samad tõendid, pakendatud või teie eest tehtud.
-
-# text
-seg-d2c76b1353a9 = Mootor ja kõik ülaltoodu jäävad tasuta. Kaks tasulist teed toetuvad neile, lepingu alusel.
-
-# text
-seg-1e1e6d431868 = Kshana Pro: missioonidossier ja tõendipakett
-
-# text
-seg-20582558a93f = Kshana Pro pakendab tõendid, mida ülevaatus- või hankekomisjon küsib, reprodutseeritavalt. Millele see toetub: see register (ledger), kus iga võimekus nimetab oma sõltumatu etaloni ja testi, ning tempel, mida kannab iga tulemus. Ühe käsuga kontrollib missioonidossier iga nõuet tegelike jooksutuste vastu ning kirjutab kontrollimaatriksi koos lahtiste punktide ja PDF-iga (Portable Document Format).
-
-# text
-seg-1c8effb9400a = Vaata tegelikku dossiee
 
 # text
 seg-c24f4ecd4d42 = Kohandatud uuring: teie küsimus, vastatud
@@ -5755,9 +5731,6 @@ seg-c97e87cbcdd5 = Mootori BibTeX
 seg-24ff0a7466d6 = BibTeX
 
 # text
-seg-6d3d0f8c9b7c = Taotle Pro hindamist
-
-# text
 seg-8f101c803442 = Iga võimekus kannab <s1>oma tõendit.</s1>
 
 # text
@@ -5780,9 +5753,6 @@ seg-d5c32303297d = Loe registrit (ledger)
 
 # text
 seg-f6112ab2dfdf = Register (ledger), tulemused, reprodutseeritavuse tempel ja nende taga olevad testid on kõik avatud mootoris.
-
-# text
-seg-69df15091cab = Pakib tõendid auditikvaliteediga reprodutseeritavaks tõendipaketiks ülevaatuskomisjonile. <a1>Vt allpool</a1>
 
 # text
 seg-9906d9824f3e = Vastab teie enda küsimusele samade siltidega, mitte sertifitseerimine. <a1>Vt allpool</a1>
@@ -6294,3 +6264,21 @@ seg-c321a2dafd3e = Kõik { "412" }
 seg-bc4726a0baf1 = Modelleeritud { "232" }
 
 seg-40e80b22723c = Valideerimisregister, { "412" } rida, keritav
+
+# text
+seg-4915d6a4e775 = Partnerlus
+
+# text
+seg-44895841a3fe = Paku partnerlust
+
+# text
+seg-d1397785f2cd = Samad tõendid, tehtud teie eest või koos edasi viidud.
+
+# text
+seg-d054810dd301 = Mootor ja kõik ülaltoodu jäävad tasuta. Nende peale ehitavad kaks teed ja kumbki algab sõnumiga.
+
+# text
+seg-8f03d481b909 = Partnerlus: oraakel, mida registril ei ole
+
+# text
+seg-fb7eb4fc290a = Uurimispartnerid toovad sõltumatu oraakli, mis võib viia MODELLED rea VALIDATED suunas, või stsenaariumi, mida mootor peaks katma. Riistvarapartnerid omavad PARTNER märgisega ridu; Kshanal pole nende jaoks oraaklit.

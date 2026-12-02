@@ -468,33 +468,6 @@ seg-b366150de755 = Pedir um estudo
 # text
 seg-12f050093898 = Porque é que toda a gente precisa dele
 
-# text
-seg-d997b6a5a416 = Porque o Pro, ainda mais
-
-# text
-seg-4ff013b472ff = Que projeto devemos fazer voar?
-
-# attr:aria-label
-seg-f4eb65b9b27a = Constelação de navegação lunar: menor número de satélites face à disponibilidade, Lua inteira: { "608" } projetos executados, uma frente de Pareto de { "12" } projetos
-
-# text
-seg-c8ce2e4a6687 = Com que grau de certeza, e o que determina o resultado?
-
-# attr:aria-label
-seg-049c503c23db = Holdover do relógio com um nível de ruído incerto: percentil 5 a 95 de { "2,000" } execuções face ao limite de { "20" } ns
-
-# text
-seg-3dd37275b448 = A missão satisfaz os seus requisitos, e podemos entregá-lo?
-
-# text
-seg-7fbde256debf = não atingidos
-
-# text
-seg-f6ccb7a322b3 = itens em aberto
-
-# text
-seg-6d3d0f8c9b7c = Pedir uma avaliação do Pro
-
 # attr:title
 seg-813d6d41b891 = Copiar o comando que o reproduz
 
@@ -552,10 +525,6 @@ seg-f0e9de10d9ef = cargo install kshana<s1>Copiar</s1>
 # text
 # c1: ⌘K
 seg-ec3957c0f5f1 = Prima <c1/> para pesquisar páginas, cenários e documentação
-
-# text
-# c1:
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>O mesmo motor, ampliado: { "608" } projetos, uma só frente de Pareto</s2>
 
 # attr:aria-label
 seg-b807a8887172 = Telemetria reproduzida a partir da execução encadeada da campanha
@@ -1032,15 +1001,6 @@ seg-548449af47a8 = guarda { "50" } ns
 seg-21e942dadf02 = Legenda da constelação
 
 # text
-seg-09d18cf767a7 = Núcleo aberto, Kshana Pro, estudo à medida
-
-# text
-seg-302606971c35 = Gratuito para todos. Pro quando a resposta tem de resistir a uma revisão.
-
-# text
-seg-27c12083529b = O Kshana Pro é uma camada proprietária que depende do núcleo aberto e nunca o bifurca, disponível sob contrato. Sem preços numa página web: toda a via paga começa com uma mensagem para <a1>contact@ashforde.org</a1>.
-
-# text
 seg-43ceda17e71c = Núcleo aberto · gratuito · AGPL-3.0
 
 # text
@@ -1053,64 +1013,10 @@ seg-0af87a1caff4 = O mesmo núcleo sob uma licença comercial, para integração
 seg-f6406933eb77 = Instalar o motor
 
 # text
-seg-6a74a165bfd0 = Kshana Pro · sob contrato
-
-# text
-seg-298532756f74 = A frente de Pareto de um espaço de projeto, com cada projeto da frente como um cenário que o motor gratuito volta a executar.
-
-# text
-seg-a699256db841 = Incerteza e sensibilidade ao longo de milhares de execuções.
-
-# text
-seg-665005551d84 = Um dossiê de missão com um só comando, com matriz de verificação e um ficheiro PDF (Portable Document Format).
-
-# text
-seg-455cb5040f80 = Pacotes de evidências reprodutíveis e de qualidade de auditoria; gémeos digitais de relógios calibrados segundo o orçamento de Allan publicado do seu equipamento; estudos comparativos de arquiteturas ordenados por uma figura de mérito; ferramentas de engenharia de sistemas baseada em modelos (MBSE) e de gestão de programas.
-
-# text
-seg-3e30593288a1 = O que o Pro inclui
-
-# text
 seg-be42106ce1bc = Estudo à medida · tratado por nós
 
 # text
 seg-254836cd23af = Estudo à medida: a resposta, não a ferramenta
-
-# text
-seg-fb87be7dc462 = Um estudo modelado de resiliência PNT do seu sistema, por exemplo uma auditoria da lacuna de otimismo. Não é uma certificação.
-
-# text
-seg-b9d62e7772a7 = Modelos de sensores e de resiliência calibrados para o seu equipamento.
-
-# text
-seg-57320238c0f4 = Trabalho sujeito a controlo de exportação sob a credenciação de segurança e o NDA (acordo de confidencialidade) adequados.
-
-# text
-seg-e36049d768ce = Integração, formação e consultoria.
-
-# text
-seg-3303866fbf99 = O mesmo motor, ampliado: saída real do Kshana Pro
-
-# text
-# c1:
-seg-f5513a1750f1 = <a1><s1><c1/>Otimizador de projeto</s1></a1>
-
-# text
-seg-2bbc6243b4b1 = <b>{ "608" } projetos</b>, todos executados: a frente de Pareto e o seu ponto de inflexão
-
-# text
-# c1:
-seg-56e344605a3d = <a1><s1><c1/>Incerteza e sensibilidade</s1></a1>
-
-# text
-seg-a0b3c138f981 = <b>{ "2,000" } execuções</b>: uma banda de confiança face a um limite
-
-# text
-# c1:
-seg-6de95aaa8ba4 = <a1><s1><c1/>Dossiê de missão</s1></a1>
-
-# text
-seg-905e5eef45e5 = <b>{ "12" } requisitos</b> verificados com execuções reais, PDF (Portable Document Format) de 21 páginas
 
 # text
 seg-7d9ee2bfbb90 = Descubra onde a sua temporização falha, antes de falhar.
@@ -1153,3 +1059,40 @@ seg-98ebce268546 = <b>Órbitas:</b> Motor v{ $version }, compilação <c1/> · <
 seg-bb2975f5a7dd = Motor v{ $version }, compilação <c1/> · <c2/> · semente { "20260928" }
 
 seg-ee04b167d80a = { "176" } de { "412" } capacidades concordam com referências independentes externas; as demais são etiquetadas como modeladas, em voz alta.
+
+# text
+seg-44895841a3fe = Propor uma parceria
+
+# text
+seg-e1095e1f9918 = Um estudo MODELLED da resiliência PNT do seu sistema, da ameaça e da missão, feito com o motor aberto. Não é uma certificação.
+
+# text
+seg-f8a37c41d75f = Gratuito, estudo à medida, parceria
+
+# text
+seg-7a7e3df52706 = Gratuito para todos. A uma mensagem de distância quando precisar de mais.
+
+# text
+seg-a3411a9e70ca = Todo o motor é gratuito. Quando um programa precisa de mais do que o motor aberto, há dois caminhos, e cada um começa com uma mensagem para <a1>contact@ashforde.org</a1>. Não há preços aqui.
+
+# text
+seg-3af50393650c = Os ficheiros de cenário, os resultados e um relatório escrito.
+
+# text
+seg-47adcc97837f = Cada valor pode ser executado de novo a partir dos ficheiros que recebe.
+
+# text
+seg-50f3ab917561 = Parceria · acordo
+
+# text
+seg-5fe89852f384 = Parceria: trabalho que o motor aberto pode verificar
+
+# text
+# c1: kshana partner check
+seg-f49cc9fd3345 = Parceiros de dados partilham gravações ou medições; <c1/> verifica o formato e não pontua nada.
+
+# text
+seg-de4600015bea = Parceiros de hardware detêm as capacidades rotuladas PARTNER na matriz de verificação.
+
+# text
+seg-2ab85829a00f = Parceiros de investigação trazem uma referência independente que pode fazer avançar uma linha MODELLED para VALIDATED, ou um cenário que o motor deveria cobrir.

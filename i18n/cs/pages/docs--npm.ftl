@@ -148,14 +148,10 @@ seg-e21e9bb02d00 = <b>Kampaně</b>: zřetězená mise, průchod parametrem nebo 
 
 seg-ba5057da54e4 = <b>Zprávy, animace a exporty</b>: každý údaj s jednotkou a štítkem; animovaný záznam běhu; soubory SP3 (Standard Product { "3" }), orbitální zprávy CCSDS (Consultative Committee for Space Data Systems), CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) a SigMF (Signal Metadata Format).
 
-seg-6b43a8c3031e = Jeden otevřený engine uprostřed, kshana { $version }, s typovaným rozdělováním přes { "75" } druhů; kolem něj příkazová řádka, knihovna v Rustu, Python, WebAssembly a Kshana Studio, server MCP, obraz Docker a zásuvný modul JetBrains; pod ním Kshana Pro, proprietární nadstavba, která závisí na otevřeném enginu a nikdy jej nevětví
-
 # c1: kshana-mcp
 seg-ea6f46d62e7b = Tentýž soubor scénáře dává na každém rozhraní stejné bajty. MCP je Model Context Protocol: <a1><c1/></a1> umožňuje asistentovi s umělou inteligencí (AI) spouštět engine.
 
 seg-f51b0a8cd30e = Na otevřeném enginu je postaveno šest článků na arXiv, každý s příkazem, který za ním stojí: <a1>arXiv:{ "2606.22054" }</a1> (optimismus detektorů interference), <a2>arXiv:{ "2606.24210" }</a2> (podmíněná ochranná úroveň pro časování), <a3>arXiv:{ "2607.05415" }</a3> (jak stabilní je skóre odolnosti PNT), <a4>arXiv:{ "2607.02566" }</a4> (pozorovatelnost lunárních povrchových stanic pomocí interferometrie s velmi dlouhou základnou), <a5>arXiv:{ "2607.06212" }</a5> (geometrie jižního pólu Měsíce a povrchové majáky) a <a6>arXiv:{ "2610.23871" }</a6> (cislunární navigace jako problém pozorovatelnosti: délka oblouku, podmíněnost Gramiánu a Dopplerova páka). Viz <a7>Výzkum</a7>.
-
-seg-dad7832bf2d2 = Celý engine je zdarma pod AGPL-3.0. Kshana Pro, proprietární nadstavba, která závisí na otevřeném enginu a nikdy jej nevětví, a studie na zakázku jsou dostupné na smlouvu od Ashforde® OÜ: <a1>contact@ashforde.org</a1>. Žádné ceny se neuvádějí; viz <a2>docs/PRO.md</a2>.
 
 seg-d217f23af0c2 = Další informace
 
@@ -184,3 +180,9 @@ seg-fd6daa52df11 = { "176" } z { "412" } schopností ověřeno proti nezávislý
 seg-4a3ebec6d011 = <b>{ "176" } z { "412" }</b> schopností ověřeno proti nezávislým vnějším orákulům; { "232" } poctivě označeno jako modelované, { "4" } ve vlastnictví partnera. Každá schopnost nese jedno označení ve strojově kontrolovaném registru: VALIDATED (souhlasí nezávislé vnější orákulum: skutečná data, nezávislá implementace nebo zveřejněné referenční vektory), MODELLED (vnitřně konzistentní, a řečeno otevřeně) nebo PARTNER (vlastní ho hardwarový partner). Mezi kontrolami: všech { "666" } vektorů SGP4 (Simplified General Perturbations { "4" }) podle AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 na { "4.12" } mm a model sil Cowell na { "0.08" } m proti Orekit { "12.2" }.
 
 seg-d69651a71fbe = Jak schopnost získává své označení: schopnost, orákulum, test, označení v registru. Stav ověření napříč všemi { "412" } schopnostmi: { "176" } ověřeno, { "232" } modelováno, { "4" } ve vlastnictví partnera
+
+# attr:alt
+seg-297f274cff37 = Jeden otevřený engine uprostřed, kshana { $version }, s typovaným rozcestníkem nad { "75" } druhy; kolem něj příkazový řádek, knihovna Rust, Python, WebAssembly a Kshana Studio, server MCP, obraz Docker a plugin pro JetBrains
+
+# text
+seg-2a0c0ee20fdb = Celý engine je zdarma pod licencí AGPL-3.0. Když program potřebuje víc, než nabízí otevřený engine, jsou dvě cesty a každá začíná zprávou pro Ashforde® OÜ (<a1>contact@ashforde.org</a1>): studie na zakázku, tedy MODELLED studie odolnosti PNT vašeho systému, kterou za vás uděláme s otevřeným enginem, nebo partnerství, tedy společná práce na datech, hardwaru nebo výzkumu, které otevřený engine dokáže ověřit. Ceny nejsou uvedeny; viz <a2>Spolupráce s námi</a2>.

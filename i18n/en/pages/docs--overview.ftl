@@ -33,7 +33,7 @@ seg-ff5f0e0f4dab = English and { "17" } more languages, machine translated
 seg-ca94ec23de8d = <a1><s1>Licence: AGPL-3.0-only</s1></a1> <br/> <a2><s2>DOI 10.5281/zenodo.20528627, the Zenodo concept record of every release</s2></a2>
 
 # text
-seg-51c45cd1350f = A commercial licence is available from Ashforde® OÜ, see Editions
+seg-c9f6ad7893ab = A commercial licence is available from Ashforde® OÜ, see Work with us
 
 # text
 seg-a3d12dac7f28 = kshana on crates.io, the current published version
@@ -80,7 +80,7 @@ seg-c2064e375612 = <a1>Evidence</a1>: the ledger, <a2>capability domains</a2>
 seg-23e2c8d83f87 = <a1>Install</a1>, <a2>Architecture</a2> (and the <a3>diagrams</a3>), <a4>AI assistant</a4>
 
 # text
-seg-aef054bb3ad9 = <a1>Editions</a1>, <a2>Research</a2>, <a3>Cite</a3>, <a4>Licence</a4>
+seg-07d354d49399 = <a1>Work with us</a1>, <a2>Research</a2>, <a3>Cite</a3>, <a4>Licence</a4>
 
 # text
 seg-371775dc255d = <a1>Reference</a1>: usage, scenario format, output, repository layout, FAQ, troubleshooting, versioning, roadmap, contributing, documentation
@@ -523,10 +523,7 @@ seg-6d955a8881fd = The Studio's source and its build notes are in <a1><c1/></a1>
 seg-655d43f8ee92 = The site
 
 # text
-seg-8a4b804467d2 = The rest of <a1>kshana.dev</a1> is built from this repository's own files and engine runs: missions, capabilities, the evidence ledger, the published research and the editions.
-
-# attr:alt
-seg-b8f6321e9e0d = Three pages of kshana.dev side by side. The Home hero: the name line Kshana · क्षण · the precise instant above the headline Rehearse the minute GNSS goes dark, with the mission console of a real run of engine v{ $version } (a globe and three live charts: clock time error, carrier-to-noise density and protection level). Evidence, Published research: the six arXiv papers built on the open engine, the newest with an engine figure. Editions, Kshana Pro, the same engine, amplified: Free runs one scenario, Pro answers the programme's question.
+seg-478a2748c9fc = The rest of <a1>kshana.dev</a1> is built from this repository's own files and engine runs: missions, capabilities, the evidence ledger, the published research and how to work with us.
 
 # text
 # c1: kshana kinds
@@ -2147,10 +2144,10 @@ seg-58ea673e61fc = Beyond <c1/>, the module exposes <c2/> (JSON, SVG and the one
 seg-f589eb87e902 = The npm package is the whole engine compiled to WebAssembly. In Node.js, hand the binary to <c1/>; in a browser, <c2/> fetches it (see <a1><c3/></a1>).
 
 # text
-seg-7488a0b0a215 = One open engine sits at the centre, and every surface runs it: the command line, the Rust library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the JetBrains plugin. The same scenario file gives the same bytes on each. Kshana Pro sits on top as a separate overlay that depends on the engine and never forks it.
+seg-8ea5b070d2dc = One open engine sits at the centre, and every surface runs it: the command line, the Rust library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the JetBrains plugin. The same scenario file gives the same bytes on each.
 
 # attr:alt
-seg-74c21b004d86 = Kshana's architecture: one open engine at the centre, kshana { $version } under the AGPL-3.0, with api::run_toml, a typed dispatch over every kind, and the verification ledger of { "412" } capabilities ({ "176" } VALIDATED, { "232" } MODELLED, { "4" } PARTNER). Around it, every surface runs the same engine: Command line (cargo install kshana); Rust library (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker image (ghcr.io/ashfordeou/kshana-mcp); JetBrains plugin (Marketplace: "Kshana"). Below it, Kshana Pro, a proprietary overlay that depends on the open engine as a library and never forks it, and adds no physical model.
+seg-df61f795a36a = Kshana's architecture: one open engine at the centre, kshana { $version } under the AGPL-3.0, with api::run_toml, a typed dispatch over every kind, and the verification ledger of { "413" } capabilities ({ "176" } VALIDATED, { "233" } MODELLED, { "4" } PARTNER). Around it, every surface runs the same engine: Command line (cargo install kshana); Rust library (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker image (ghcr.io/ashfordeou/kshana-mcp); JetBrains plugin (Marketplace: "Kshana").
 
 # text
 seg-9ac1f9e2d1b1 = Inside the engine: the domain layers and the verification ledger
@@ -2590,7 +2587,7 @@ seg-b6abad1f2c9d = A kshana-bench submission scored against a truth file, both J
 seg-c7a0d7981bfd = kshana-bench result files rendered as the static leaderboard page (HTML text), each validated first.
 
 # text
-seg-22377c58ecb2 = The whole engine is free. Kshana Pro and custom studies are for programmes that need more, and every paid route starts with a message: there are no prices here.
+seg-a737b83f958c = The whole engine is free: all { "93" } scenario kinds, no feature gate, under the AGPL-3.0. When a programme needs more than the open engine, there are two routes, and each starts with a message. There are no prices here.
 
 # text
 seg-a91762c0aabe = Free
@@ -2599,28 +2596,31 @@ seg-a91762c0aabe = Free
 seg-a613a7447e3f = Custom study
 
 # text
+seg-4915d6a4e775 = Partnership
+
+# text
 seg-f917e7fcac09 = What it is
 
 # text
-seg-2f38fc515db6 = the whole open engine, all { "93" } scenario kinds, no feature gate
+seg-8b8054c08f6a = the whole open engine
 
 # text
-seg-af56c940e13a = a proprietary overlay on the same engine, under contract
+seg-a05d2ffc4a85 = a MODELLED PNT-resilience study of your system, done for you with the open engine
 
 # text
-seg-cd381d248ffb = a MODELLED PNT-resilience study of your system, done for you
+seg-9c53e754810a = joint work on data, hardware or research that the open engine can check
 
 # text
 seg-d4a762001549 = Licence
 
 # text
-seg-c25a3f546887 = AGPL-3.0 (GNU Affero General Public License, version { "3" }), or a commercial licence
-
-# text
-seg-985c916fc71f = proprietary
+seg-1cff11aa6e61 = AGPL-3.0, or a commercial licence
 
 # text
 seg-3efb1ab7f428 = contract
+
+# text
+seg-372221e32df3 = agreement
 
 # text
 seg-dddd771482a1 = How to start
@@ -2629,89 +2629,24 @@ seg-dddd771482a1 = How to start
 seg-27546f4004b9 = <a1>install</a1> or open <a2>kshana.dev</a2>
 
 # text
-seg-ed09a7073af5 = request a Pro evaluation
-
-# text
 seg-68340a1233ff = request a study
 
 # text
-# c1: docs/PRO.md
-seg-fedf4c64c70b = What Pro is, in the words of <a1><c1/></a1>:
+seg-70febf54e532 = propose a partnership
 
 # text
-seg-8e45f6fbb075 = <b>A strict superset of open Kshana.</b> Pro depends on the open engine as a library and never forks it. Every open scenario kind runs in Pro unchanged, and an open scenario runs in Pro with no licence at all.
+seg-317a027b18e6 = <b>Custom studies.</b> We model your system, threat and mission with the open engine and deliver the scenario files, the results and a written report. Every figure can be re-run from the files you receive. A study is MODELLED analysis; it is not a certification.
 
 # text
-seg-feece95f1d76 = <b>No new physics.</b> Pro adds no physical model and changes none. Every Pro number comes from runs of the open engine, so a Pro figure is as trustworthy as the open scenario kind it came from, and never more.
+# c1: kshana partner check
+# c2: docs/PARTNER-DATA.md
+seg-e26a0b92fa20 = <b>Data partners</b> share recordings or measurements; <c1/> checks the format of a submission and scores nothing (<a1><c2/></a1>).
 
 # text
-# c1: docs/PRO.md
-seg-0aca4bbd4ed5 = Pro answers a programme's next questions: which design to fly (a design optimiser and its Pareto front), how sure the answer is (uncertainty and sensitivity), and whether the mission meets its requirements (a mission dossier, requirements traceability, trade studies, a scenario regression check, clock digital twins, a study dossier and an on-premises service). It also watches a campaign of figures and fails a pipeline when one gets worse, tests candidate signal plans against the open satellite-navigation signals in both directions (spectrum coexistence), and queues studies in an on-premises job service with a hash-chained delivery ledger. Each is described, with what it produces and what it does not do, in <a1><c1/></a1>. Nothing Pro produces is a certification, and a custom study is not a certification either.
+seg-7a45cbe96fd7 = <b>Hardware partners</b> own the capabilities labelled PARTNER in the verification matrix; Kshana holds no oracle for those rows.
 
 # text
-seg-bc8a7901a490 = What Kshana Pro reads from the open engine, and support from Ashforde® OÜ
-
-# text
-seg-9a0afa43f0ea = <b>What Kshana Pro builds on.</b> Every part of Pro works from the open engine and leaves it unchanged:
-
-# text
-seg-d128e5855929 = <b>The design optimiser, the uncertainty study and the mission dossier</b> run open-engine scenarios through the engine's public interface and compute every number from the runs' results. Each output keeps the VALIDATED, MODELLED or PARTNER tier the open engine gave each figure, never a higher one.
-
-# text
-seg-8f709ba56eba = <b>Clock digital twins</b> use the open engine's clock model and its Allan-deviation estimator: a twin is calibrated to the device's published Allan budget, then checked by estimating the twin's Allan deviation with the open estimator.
-
-# text
-seg-8e962b95a07a = <b>Trade studies</b> run every architecture option as an open-engine scenario, unchanged, and rank the options on a figure of merit read from each run's result.
-
-# text
-seg-26cb2b80149d = <b>Campaign watch</b> reads its figures from the results of open-engine runs of the scenarios in a pack, and compares them with the previous passing run.
-
-# text
-# c1: leo-signal
-# c2: constellation-design
-seg-0d3fceebd2fa = <b>Spectrum coexistence</b> reads every physical number from open-engine runs of the <c1/> and <c2/> kinds, and adds only the sum over the satellites in view and the ranking of the plans.
-
-# text
-seg-3f5774536077 = <b>The on-premises job service</b> runs open and Pro scenarios through the same engine and stores each result as the run returned it.
-
-# text
-seg-2ffc21f8dbf3 = <b>Evidence packs</b> record, for each run, the scenario hash the open engine stamps on its result, so a figure in a pack can be reproduced by re-running its scenario.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-8c7245384d50 = <b>Systems-engineering and programme tooling.</b> Kshana Pro's model-based systems-engineering (MBSE) and programme tooling checks a programme's requirements against runs of the open engine: it imports requirements as comma-separated values (CSV), or as a documented subset of the Requirements Interchange Format (ReqIF) or of Systems Modeling Language version { "2" } (SysML v2) text, evaluates each acceptance criterion, with its unit, against the values a run wrote, and produces a verification cross-reference matrix (VCRM), a SysML v2 model, a change-impact report and an offline evidence pack. It re-runs and recomputes nothing, and reads only what the open engine publishes: each run's <c1/> (the fields a criterion names, their units, the reproducibility stamp of scenario hash, seed, engine version and schema version, and the run's label and figure tiers), its <c2/> (kind, reproducibility record and capability labels), the scenario file (its hash, kind, seed and parameters), the field-units schema (each field's unit, provenance and evidence tier) and the verification matrix (each capability's VALIDATED, MODELLED or PARTNER label).
-
-# text
-seg-93911f432aa2 = Support & professional services
-
-# text
-seg-5a793f457442 = Kshana is free and open source under the AGPL-3.0 and <b>professionally developed and maintained by Ashforde® OÜ</b> (Estonia). The open engine is complete and usable on its own. For organisations that need more, Ashforde® OÜ offers:
-
-# text
-seg-6e169de76fc6 = <b>Commercial support & integration</b> — embedding Kshana in your toolchain, custom scenarios, and priority fixes.
-
-# text
-seg-e41af701def5 = <b>Custom sensor models</b> — calibrated to your hardware, including export-sensitive resilience models maintained in a private overlay.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-c90aa9512c01 = <b>Kshana Pro</b> — proprietary model-based systems-engineering (MBSE) and programme tooling that checks a programme's requirements against runs of the open engine and produces a verification cross-reference matrix (VCRM), a Systems Modeling Language version { "2" } (SysML v2) model, a change-impact report and an offline evidence pack. It re-runs nothing and reads only the engine's published outputs: each run's <c1/> and <c2/>, the scenario file, the field-units schema and the verification matrix's labels (the full list is under <a1>Editions</a1>).
-
-# text
-# c1: docs/PRO.md
-seg-3ad44fe86fcf = <b>Kshana Pro design, uncertainty and mission tooling</b> — the Pareto front of a design space, uncertainty and sensitivity over thousands of runs, and a one-command mission dossier with a verification matrix and a PDF; see <a1><c1/></a1>.
-
-# text
-# c1: docs/PRO.md
-seg-956b1bda368c = <b>Kshana Pro campaign watch, spectrum coexistence and job service</b> — a pipeline that fails when a watched figure gets worse, signal plans tested against the open satellite-navigation signals in both directions, and an on-premises job queue with a hash-chained delivery ledger; see <a1><c1/></a1>.
-
-# text
-seg-5745e72ae8f2 = <b>Training & consulting</b> on quantum/classical PNT performance analysis.
-
-# text
-seg-821dee6c4114 = This is the open-core model: the engine is, and stays, openly licensed; the sustaining business is expertise, support, and the proprietary extensions — not license fees. Contact <b><a1>contact@ashforde.org</a1></b> · <a2>ashforde.org</a2>.
+seg-c43e7c27ee78 = <b>Research partners</b> bring an independent oracle that can move a MODELLED row toward VALIDATED, or a scenario the engine should cover.
 
 # text
 seg-7b708eaa9ed7 = Studies built on the open engine are published on arXiv. Each names the engine command behind it, so its numbers can be regenerated from a committed scenario or study example.
@@ -3258,7 +3193,7 @@ seg-ed251e142b29 = <b>How do I model my own sensor?</b> Write a scenario <c1/> w
 
 # text
 # c1: LICENSING.md
-seg-f40679da402e = <b>Is it free for commercial use?</b> Yes — under the AGPL-3.0, including in commercial settings, as long as you honour the AGPL's copyleft (notably: if you modify Kshana and offer it over a network, you must offer those users your modified source). If that does not suit you — e.g. you need to embed Kshana in a proprietary product or run a closed network service — a commercial licence is available from Ashforde® OÜ; see <a1><c1/></a1> and <a2>Support</a2>.
+seg-1041f2e9220b = <b>Is it free for commercial use?</b> Yes — under the AGPL-3.0, including in commercial settings, as long as you honour the AGPL's copyleft (notably: if you modify Kshana and offer it over a network, you must offer those users your modified source). If that does not suit you — e.g. you need to embed Kshana in a proprietary product or run a closed network service — a commercial licence is available from Ashforde® OÜ; see <a1><c1/></a1> and <a2>Work with us</a2>.
 
 # text
 seg-47e61b61094b = Troubleshooting
@@ -3502,12 +3437,6 @@ seg-90a7258f4d22 = evaluators
 
 # text
 seg-b34c84423464 = where Kshana sits vs RTKLIB/gLAB (complementary), and the zero-install browser tier
-
-# text
-seg-b2296ef28d12 = evaluators / programme managers
-
-# text
-seg-5a701a5ccf6a = what the proprietary Pro overlay adds over the same engine: design optimiser, uncertainty and sensitivity, mission dossier, campaign watch, spectrum coexistence, on-premises job service, requirements traceability; what each produces and what it does not do
 
 # text
 seg-13b35332debb = <a1>Technical report</a1> · <a2>JOSS paper</a2>

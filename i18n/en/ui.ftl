@@ -33,7 +33,6 @@ site-footer-benchmark = Benchmark
 site-footer-install = Install
 site-footer-mcp = MCP server
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · by Ashforde® OÜ · AGPL-3.0, with a commercial licence option
 site-footer-provenance = Every chart is drawn from a recorded run of engine v{ $version } and names its scenario, seed and route to reproduce it.
 
@@ -836,11 +835,7 @@ studio-main-every-panel-and-field = Every panel and field
 # main
 studio-main-the-advanced-view-is-the = The Advanced view is the full dashboard: every panel of this run side by side, every field of the scenario, sweeps, comparisons and the engine's own report. It opens on this scenario, with your settings.
 # main
-studio-main-kshana-pro = Kshana Pro
-# main
 studio-main-kshana-studio = Kshana Studio
-# main
-studio-main-request-an-evaluation = Request an evaluation
 # main
 studio-main-talk-to-us-about-a = Talk to us about a commercial licence
 # main

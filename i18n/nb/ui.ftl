@@ -24,7 +24,6 @@ site-footer-benchmark = Benchmark
 site-footer-install = Installasjon
 site-footer-mcp = MCP-server
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · av Ashforde® OÜ · AGPL-3.0, med mulighet for kommersiell lisens
 site-footer-provenance = Hvert diagram er tegnet fra en registrert kjøring av motoren v{ $version } og oppgir scenarioet, seedet og fremgangsmåten for å gjengi det.
 
@@ -823,11 +822,7 @@ studio-main-every-panel-and-field = Hvert panel og felt
 
 studio-main-the-advanced-view-is-the = Den avanserte visningen er hele dashbordet: hvert panel fra denne kjøringen side ved side, hvert felt i scenarioet, sveip, sammenligninger og motorens egen rapport. Den åpnes på dette scenarioet, med innstillingene dine.
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = Be om en evaluering
 
 studio-main-talk-to-us-about-a = Snakk med oss om en kommersiell lisens
 

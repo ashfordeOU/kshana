@@ -462,30 +462,6 @@ seg-785218a0ea66 = Was Kshana nicht ist
 # text
 seg-12f050093898 = Warum jeder sie braucht
 
-# text
-seg-d997b6a5a416 = Warum Pro, noch mehr
-
-# text
-seg-4ff013b472ff = Welches Design sollen wir fliegen?
-
-# attr:aria-label
-seg-f4eb65b9b27a = Mondnavigations-Konstellation: wenigste Satelliten gegen Verfügbarkeit, gesamter Mond: { "608" } Designs ausgeführt, eine Pareto-Front aus { "12" } Designs
-
-# text
-seg-c8ce2e4a6687 = Wie sicher sind wir, und was bestimmt das Ergebnis?
-
-# attr:aria-label
-seg-049c503c23db = Uhr-Holdover mit unsicherem Rauschpegel: das 5. bis 95. Perzentil von { "2,000" } Läufen gegen die Grenze von { "20" } ns
-
-# text
-seg-3dd37275b448 = Erfüllt die Mission ihre Anforderungen, und können wir das übergeben?
-
-# text
-seg-7fbde256debf = nicht erreicht
-
-# text
-seg-f6ccb7a322b3 = offene Punkte
-
 # attr:title
 seg-813d6d41b891 = Den Befehl kopieren, der es reproduziert
 
@@ -1016,15 +992,6 @@ seg-548449af47a8 = Schutzgrenze { "50" } ns
 seg-21e942dadf02 = Konstellationslegende
 
 # text
-seg-09d18cf767a7 = Offener Kern, Kshana Pro, individuelle Studie
-
-# text
-seg-302606971c35 = Kostenlos für alle. Pro, wenn die Antwort in einer Prüfung bestehen muss.
-
-# text
-seg-27c12083529b = Kshana Pro ist ein proprietäres Overlay, das vom offenen Kern abhängt und ihn nie forkt, erhältlich unter Vertrag. Keine Preise auf einer Webseite: Jeder kostenpflichtige Weg beginnt mit einer Nachricht an <a1>contact@ashforde.org</a1>.
-
-# text
 seg-43ceda17e71c = Offener Kern · kostenlos · AGPL-3.0
 
 # text
@@ -1037,64 +1004,10 @@ seg-0af87a1caff4 = Derselbe Kern unter einer kommerziellen Lizenz, für geschlos
 seg-f6406933eb77 = Die Engine installieren
 
 # text
-seg-6a74a165bfd0 = Kshana Pro · unter Vertrag
-
-# text
-seg-298532756f74 = Die Pareto-Front eines Entwurfsraums, wobei jeder Entwurf auf der Front ein Szenario ist, das die freie Engine erneut ausführt.
-
-# text
-seg-a699256db841 = Unsicherheit und Sensitivität über Tausende von Läufen.
-
-# text
-seg-665005551d84 = Ein Missionsdossier mit einem Befehl, mit einer Verifikationsmatrix und einer PDF-Datei (Portable Document Format).
-
-# text
-seg-455cb5040f80 = Revisionsfeste, reproduzierbare Nachweispakete; digitale Zwillinge von Uhren, kalibriert auf das veröffentlichte Allan-Budget Ihres Geräts; Architektur-Trade-Studien, gereiht nach einer Gütezahl; modellbasiertes Systems Engineering (MBSE) und Programmwerkzeuge.
-
-# text
-seg-3e30593288a1 = Was Pro enthält
-
-# text
 seg-be42106ce1bc = Individuelle Studie · für Sie erledigt
 
 # text
 seg-254836cd23af = Individuelle Studie: die Antwort, nicht das Werkzeug
-
-# text
-seg-fb87be7dc462 = Eine modellierte Studie zur PNT-Resilienz Ihres Systems, zum Beispiel ein Audit der Optimismuslücke. Keine Zertifizierung.
-
-# text
-seg-b9d62e7772a7 = Sensor- und Resilienzmodelle, kalibriert auf Ihre Hardware.
-
-# text
-seg-57320238c0f4 = Exportkontrollierte Arbeiten unter der passenden Sicherheitsfreigabe und NDA (Geheimhaltungsvereinbarung).
-
-# text
-seg-e36049d768ce = Integration, Schulung und Beratung.
-
-# text
-seg-3303866fbf99 = Dieselbe Engine, verstärkt: reale Ausgabe von Kshana Pro
-
-# text
-# c1:
-seg-f5513a1750f1 = <a1><s1><c1/>Entwurfsoptimierer</s1></a1>
-
-# text
-seg-2bbc6243b4b1 = <b>{ "608" } Entwürfe</b>, alle ausgeführt: die Pareto-Front und ihr Knick
-
-# text
-# c1:
-seg-56e344605a3d = <a1><s1><c1/>Unsicherheit und Sensitivität</s1></a1>
-
-# text
-seg-a0b3c138f981 = <b>{ "2,000" } Läufe</b>: ein Konfidenzband gegen eine Grenze
-
-# text
-# c1:
-seg-6de95aaa8ba4 = <a1><s1><c1/>Missionsdossier</s1></a1>
-
-# text
-seg-905e5eef45e5 = <b>{ "12" } Anforderungen</b> gegen reale Läufe geprüft, PDF (Portable Document Format) mit 21 Seiten
 
 # text
 seg-7d9ee2bfbb90 = Finden Sie heraus, wo Ihre Zeitgebung bricht, bevor sie es tut.
@@ -1106,13 +1019,6 @@ seg-9a86ef058d27 = In Kshana Studio öffnen
 
 # text
 seg-b366150de755 = Studie anfragen
-
-# text
-seg-6d3d0f8c9b7c = Pro-Evaluierung anfragen
-
-# text
-# c1: 
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>Dieselbe Engine, verstärkt: { "608" } Entwürfe, eine Pareto-Front</s2>
 
 seg-070972f642de = Ein Missionsstrang im Stil von Artemis: das Fehlerbudget für Navigation und Zeitgebung vom Start bis zum Wiedereintritt
 
@@ -1143,3 +1049,40 @@ seg-98ebce268546 = <b>Bahnen:</b> Engine v{ $version }, Build <c1/> · <c2/> · 
 seg-bb2975f5a7dd = Engine v{ $version }, Build <c1/> · <c2/> · Startwert { "20260928" }
 
 seg-ee04b167d80a = { "176" } von { "412" } Fähigkeiten stimmen mit unabhängigen externen Referenzen überein; die übrigen sind offen als modelliert gekennzeichnet.
+
+# text
+seg-44895841a3fe = Partnerschaft vorschlagen
+
+# text
+seg-e1095e1f9918 = Eine MODELLED-Studie zur PNT-Resilienz Ihres Systems, Ihrer Bedrohung und Ihrer Mission, erstellt mit der offenen Engine. Keine Zertifizierung.
+
+# text
+seg-f8a37c41d75f = Kostenlos, individuelle Studie, Partnerschaft
+
+# text
+seg-7a7e3df52706 = Kostenlos für alle. Eine Nachricht entfernt, wenn Sie mehr brauchen.
+
+# text
+seg-a3411a9e70ca = Die ganze Engine ist kostenlos. Wenn ein Programm mehr braucht als die offene Engine, gibt es zwei Wege, und jeder beginnt mit einer Nachricht an <a1>contact@ashforde.org</a1>. Preise gibt es hier keine.
+
+# text
+seg-3af50393650c = Die Szenariodateien, die Ergebnisse und ein schriftlicher Bericht.
+
+# text
+seg-47adcc97837f = Jede Zahl lässt sich aus den erhaltenen Dateien erneut berechnen.
+
+# text
+seg-50f3ab917561 = Partnerschaft · Vereinbarung
+
+# text
+seg-5fe89852f384 = Partnerschaft: Arbeit, die die offene Engine prüfen kann
+
+# text
+# c1: kshana partner check
+seg-f49cc9fd3345 = Datenpartner teilen Aufzeichnungen oder Messungen; <c1/> prüft das Format und bewertet nichts.
+
+# text
+seg-de4600015bea = Hardwarepartner verantworten die Fähigkeiten, die in der Verifikationsmatrix als PARTNER gekennzeichnet sind.
+
+# text
+seg-2ab85829a00f = Forschungspartner bringen eine unabhängige Referenz ein, die eine MODELLED-Zeile in Richtung VALIDATED bringen kann, oder ein Szenario, das die Engine abdecken sollte.

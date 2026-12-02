@@ -88,8 +88,6 @@ seg-ef90bf1e0b51 = <c1/> je server <a1>Model Context Protocol</a1> (MCP) pro <b>
 
 seg-1fddef4e9a49 = Matematika, pro kterou je Kshana ověřena, je přesně tam, kde jazykový model odhaduje špatně: šíření oběžné dráhy podle SGP4 (Simplified General Perturbations { "4" }), referenční soustavy IAU (Mezinárodní astronomická unie), Allanovy odchylky, dostupnost GNSS (globální družicový navigační systém) a faktor DOP (zhoršení přesnosti), ochranné úrovně ARAIM (advanced receiver autonomous integrity monitoring), fúze GNSS a INS (inerciální navigační systém) a modely kvantových senzorů. Položíte otázku; asistent spustí skutečný scénář a získá ukazatele kvality s jejich původem a s označením VALIDATED nebo MODELLED.
 
-seg-d51681f30e8f = Jeden otevřený engine uprostřed, server MCP jako jedno z jeho rozhraní vedle příkazové řádky, knihovny v Rustu, Pythonu, WebAssembly a Kshana Studia, obrazu Dockeru a pluginu pro JetBrains; každé rozhraní spouští tentýž engine a Kshana Pro na něm závisí, aniž by jej forkovala
-
 seg-2a56e1f52830 = Nástroje
 
 seg-b847694d91b5 = Spustí scénář z definice v TOML (Tom's Obvious, Minimal Language); vrátí shrnutí a úplný výsledek ve formátu JSON (JavaScript Object Notation: ukazatele kvality, křivky). Volitelný <c1/> vrátí graf jako SVG (Scalable Vector Graphics).
@@ -297,3 +295,6 @@ seg-a4a0e399a31e = <c1/> umístí <c2/> do vaší <c3/> (typicky <c4/>). Server 
 seg-0757e15070d4 = Server je <b>samostatný crate vyňatý z workspace</b> s vlastním <c1/>, takže oficiální Rust MCP SDK (sada pro vývoj softwaru) <c2/> a jeho asynchronní runtime nikdy nevstoupí do grafu závislostí publikovaného crate <c3/>: uživatel knihovny nebo Pythonu nekompiluje server, který nespouští. (Původně byl oddělen proto, že <c4/> je <b>edice { "2024" }</b> a vyžaduje rustc ≥ { "1.85" }, zatímco hlavní crate tehdy slibovaly { "1.75" }. Knihovna i tento server nyní deklarují { "1.88" }, minimum bezpečnostně opraveného <c5/> { "2" }.x a aktualizovaných crate z RustCrypto.) Kontinuální integrace (CI) tento crate hlídá samostatně — testy a <c6/> proti jeho lockfile. Licenční strom rmcp je čistý (Apache-2.0/MIT/BSD), takže na rozdíl od křížově validačního crate <c7/>, který jinak kopíruje, oddělení nesouvisí s licencováním.
 
 seg-b873b39a4921 = { "93" } vestavěných druhů scénářů s popisy a povinnými/volitelnými poli, aby agent mohl sestavit platný scénář.
+
+# attr:alt
+seg-b41be8bf8792 = Jeden otevřený engine uprostřed a server MCP jako jedno z jeho rozhraní vedle příkazového řádku, knihovny Rust, Pythonu, WebAssembly a Kshana Studia, obrazu Docker a pluginu pro JetBrains; každé rozhraní spouští stejný engine

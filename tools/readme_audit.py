@@ -30,7 +30,7 @@ README = (ROOT / "README.md").read_text()
 # docs pages that are catalogues of everything: they mention every kind and prove nothing about a topic page.
 CATALOGUE_PAGES = {"SURFACES.md", "VERIFICATION-MATRIX.md", "MODELLED-RATIONALE.md", "SCENARIOS.md", "SCHEMA.md", "CAPABILITY.md",
                    "CLAIMS-VS-REALITY.md", "REPORTS.md", "ARCHITECTURE.md", "VALIDATION.md", "PYTHON_API.md", "INTEROP.md", "STANDARDS.md",
-                   "GLOSSARY.md", "CONCEPTS.md", "AGENTS.md", "DEPLOYMENT-TARGETS.md", "PRO.md", "KINDS.md", "COMMANDS.md", "ALL-SURFACES.md", "CAPABILITY-DOMAINS.md"}
+                   "GLOSSARY.md", "CONCEPTS.md", "AGENTS.md", "DEPLOYMENT-TARGETS.md", "KINDS.md", "COMMANDS.md", "ALL-SURFACES.md", "CAPABILITY-DOMAINS.md"}
 
 
 def find_engine(arg: str | None) -> str:

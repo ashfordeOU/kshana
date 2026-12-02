@@ -64,9 +64,6 @@ seg-32b1d38914fe = Mida see kahe litsentsiga skeem <b>ei</b> hõlma
 seg-27636d757dba = <b>Natiivne OpenCPN-i plugin</b> (<c1/>) on litsentseeritud <b>GPL-3.0-or-later</b> alusel (vt selle kataloogi faili <c2/>), mitte AGPL-3.0 alusel, ja seda <b>ei</b> pakuta kommertslitsentsi all. See laaditakse OpenCPN-i ja ehitatakse selle GPL-2.0-or-later plugina API päisefaili vastu, mis on OpenCPN-i pluginate tavapärane alus. Ülejäänud <c3/> (Signal K plugin ja OpenCPN TCP relee) jääb AGPL-3.0-only alla.
 
 # text
-seg-f90c983e0ee3 = <b>Kshana Pro</b> ja muud omandiõigusega katted on <b>eraldi, suletud lähtekoodiga</b> tooted oma kommertstingimustega. Need ei kuulu selle hoidla koosseisu ega ole AGPL-i all pakutavad.
-
-# text
 # c1: deny.toml
 seg-e340445b7f17 = <b>Sõltuvused</b> säilitavad oma (lubavad) litsentsid. Hoiame sõltuvuspuu meelega lubavana (Apache-2.0 / MIT / BSD / ISC / …) just selleks, et kommertsväljaannet saaks puhtalt pakkuda — copyleft-sõltuvus rikuks selle. Vt <a1><c1/></a1>.
 

@@ -226,7 +226,7 @@ The engine has 93 scenario kinds; `kshana kinds` lists them with their fields. N
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AshfordeOU/kshana/main/docs/assets/readme/architecture-dark.svg">
-  <img src="https://raw.githubusercontent.com/AshfordeOU/kshana/main/docs/assets/readme/architecture-light.svg" alt="One open engine at the centre, kshana 0.41.0, with a typed dispatch over 75 kinds; around it the command line, the Rust library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the JetBrains plugin; below it Kshana Pro, a proprietary overlay that depends on the open engine and never forks it" width="100%">
+  <img src="https://raw.githubusercontent.com/AshfordeOU/kshana/main/docs/assets/readme/architecture-light.svg" alt="One open engine at the centre, kshana 0.41.0, with a typed dispatch over 75 kinds; around it the command line, the Rust library, Python, WebAssembly and Kshana Studio, the MCP server, the Docker image and the JetBrains plugin" width="100%">
 </picture>
 
 The same scenario file gives the same bytes on every surface. MCP is the Model Context
@@ -245,12 +245,14 @@ station observability with very-long-baseline interferometry),
 beacons) and [arXiv:2610.23871](https://arxiv.org/abs/2610.23871) (cislunar navigation as an observability
 problem: arc length, Gramian conditioning and the Doppler lever). See [Research](https://github.com/AshfordeOU/kshana#research).
 
-## Editions
+## Work with us
 
-The whole engine is free under the AGPL-3.0. Kshana Pro, a proprietary overlay that depends
-on the open engine and never forks it, and custom studies are available under contract from
-Ashforde® OÜ: [contact@ashforde.org](mailto:contact@ashforde.org). There are no prices; see
-[docs/PRO.md](https://github.com/AshfordeOU/kshana/blob/main/docs/PRO.md).
+The whole engine is free under the AGPL-3.0. When a programme needs more than the open
+engine, there are two routes, and each starts with a message to Ashforde® OÜ
+([contact@ashforde.org](mailto:contact@ashforde.org)): a custom study, a MODELLED
+PNT-resilience study of your system done for you with the open engine, or a partnership,
+joint work on data, hardware or research that the open engine can check. There are no
+prices; see [Work with us](https://github.com/AshfordeOU/kshana#work-with-us).
 
 ## Learn more
 

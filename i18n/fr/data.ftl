@@ -1734,9 +1734,6 @@ dat-c369496b9023 = Cursor (un clic)
 # studio/channels.json
 dat-b8bdd8b894a0 = Utilisateurs de Cursor
 
-# data/search.json
-dat-6811a4880649 = Travaux et études sur mesure
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = Latence de détection de changement CUSUM et ARL
 
@@ -1979,9 +1976,6 @@ dat-b6fd1a171082 = Le Safety Information Bulletin de l'EASA est informatif, non 
 
 # data/search.json
 dat-4e0e57ddc8bb = Écosystème et maturité (suivis honnêtement, et non une capacité du code)
-
-# data/search.json
-dat-cfd58acc63bb = Éditions : gratuite et Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Diversité architecturale effective = nombre inverse de Simpson / de Hill d'ordre 2 1/Σpᵢ² sur les qualités de source par groupe d'indépendance (le terme de diversité du score de résilience)
@@ -3522,8 +3516,6 @@ dat-94631dd6553d = Scénario d'infrastructure lunaire de Kshana : cohérence de
 
 dat-d81c2d0b95b9 = Scénario d'infrastructure lunaire de Kshana : liaison spatiale. MODELLED ; la conception, les entrées et les seuils sont
 
-dat-b8fc6290e9b9 = Kshana Pro
-
 dat-c3cf36041fa0 = kshana receiver-trust peut évaluer, pour un navire en mouvement, un score de confiance en direct de 0 à 100 pour chaque position, à partir de…
 
 dat-355baa93b96b = kshana receiver-trust lit un journal d'un vrai récepteur de système mondial de navigation par satellite (GNSS), exécute les contrôles de confiance…
@@ -4667,8 +4659,6 @@ dat-082eb06535a4 = Bilan de liaison unidirectionnel (communications / conception
 dat-a679afae78ab = Démonstrateur de bilan de liaison unidirectionnel (communications et bilans de liaison, niveau étude de compromis).
 
 dat-54784c3151cf = Bilan de liaison unidirectionnel sur l'équation de liaison CCSDS { "401" } / DSN 810-005 : affaiblissement en espace libre, C/N₀, Eb/N₀…
-
-dat-8b2ea1b38760 = Cœur ouvert, Pro et étude sur mesure
 
 dat-b182bb36b35f = Ouvrir Kshana Studio
 
@@ -6438,9 +6428,6 @@ dat-550979cbd512 = Résume la part d'un itinéraire qui traverse des cellules d�
 
 # data/verification-matrix.json
 dat-bd135aadc5cf = Positions du Soleil, de la Lune, de Mercure et de Vénus à partir du noyau DE440 à des époques UTC (KernelEphemeris)
-
-# data/search.json
-dat-3f341bceaa0e = Assistance et services professionnels
 
 # data/search.json
 dat-aeb9d7cea04c = Versions prises en charge
@@ -8736,3 +8723,12 @@ dat-286487acb3db = Vérifications de géométrie au zénith et à l'antipode et 
 dat-b8b659cbbefa = Chaque fichier de scénario fourni ({ "193" }), regroupé par type, avec ses principaux réglages.
 
 dat-23cef21a3ad4 = Un court fil de mission qui s'exécute à partir d'un seul binaire : lancement et ascension, un rendez-vous en orbite basse terrestre, un jour de
+
+# data/search.json
+dat-393eed89bcea = Étude sur mesure
+
+# data/search.json
+dat-2f4b45374fa5 = Gratuit, étude sur mesure, partenariat
+
+# data/search.json
+dat-23b995a19c2b = Travailler avec nous

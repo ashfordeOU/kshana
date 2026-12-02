@@ -141,9 +141,6 @@ seg-26c2c51a2409 = 在此粘贴的两行轨道根数：仅在本页面中读取�
 # geometry/index.html
 seg-277e0df0547c = 设置
 
-# advanced/index.html
-seg-280926ba03ec = 需要按您的设备校准的时钟数字孪生、附带审计级证据包的权衡研究，或闭源集成？这属于 Kshana Pro，按合同提供。<a1>申请评估</a1> · <a2>洽谈商业许可</a2> · <a3>申请研究</a3>
-
 # index.html
 seg-2a56e1f52830 = 工具
 
@@ -793,9 +790,6 @@ seg-bbdd5511b2d4 = 选择航线…
 seg-bd17501804af = 合成示例
 
 # advanced/index.html
-seg-bdb4733dec65 = 版本
-
-# advanced/index.html
 seg-bdf48a0aa8ee = 滤波器健康度 <s1>卡尔曼自洽性</s1>
 
 # training/index.html
@@ -822,9 +816,6 @@ seg-c7d4820fefdf = 未观测
 
 # trust/index.html
 seg-c822f981cfcf = 门限
-
-# index.html
-seg-ca95c1e1237a = 需要按您自己设备校准的数字孪生、审计级证据包或闭源集成？这属于 <a1>Kshana Pro</a1>，按合同提供。
 
 # training/index.html
 seg-cae10fb9bff8 = 场景
@@ -1041,9 +1032,6 @@ seg-fd4e582c272e = 请选择一个或多个 <c1/> 或 <c2/> 文件。ADS-B 和 A
 # geometry/index.html
 seg-fd600e95e731 = <b>天空图</b>是从该地看到的天空：每个标记是一颗卫星，位于其方位角（罗盘方位）和高度角（地平线以上的角度）处。颜色和形状都表明它属于哪个星座。
 
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>：按您的设备校准的时钟数字孪生、附带审计级证据包的权衡研究，或闭源集成，按合同提供。<a2>申请评估</a2> · <a3>洽谈商业许可</a3> · <a4>申请研究</a4>
-
 # advanced/index.html
 seg-fdb067cc01c0 = 打开验证台账
 
@@ -1053,3 +1041,15 @@ seg-ff19c890942d = 每个数字都是 MODELLED：没有地面真值，也没有�
 
 # advanced/index.html
 seg-e00dede0cbb9 = 全部领域，以磁贴显示
+
+# index.html
+seg-10ad6ea2c729 = <a1>与我们合作</a1>：使用开源引擎对你自己的系统进行一项MODELLED研究，或在数据、硬件或研究上建立合作伙伴关系。<a2>申请研究</a2> · <a3>提议合作</a3> · <a4>咨询商业许可</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = 需要对你自己的系统进行一项MODELLED研究，或在数据、硬件或研究上建立合作伙伴关系？请看<a1>与我们合作</a1>。<a2>申请研究</a2> · <a3>提议合作</a3> · <a4>咨询商业许可</a4>
+
+# index.html
+seg-b3ff5760ecfb = 需要对你自己的系统进行一项MODELLED研究，或在数据、硬件或研究上建立合作伙伴关系？请看<a1>与我们合作</a1>。
+
+# advanced/index.html
+seg-f3a2a8f80c51 = 与我们合作

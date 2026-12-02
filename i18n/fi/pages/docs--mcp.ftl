@@ -88,8 +88,6 @@ seg-ef90bf1e0b51 = <c1/> on <a1>Model Context Protocol</a1> (MCP) -palvelin tuot
 
 seg-1fddef4e9a49 = Matematiikka, jolle Kshana on validoitu, on juuri se, missä kielimalli arvaa huonosti: SGP4 (Simplified General Perturbations { "4" }) -radanlaskenta, IAU:n (International Astronomical Union) koordinaatistot, Allanin poikkeamat, GNSS:n (maailmanlaajuinen satelliittinavigointijärjestelmä) saatavuus ja DOP (tarkkuuden heikkenemiskerroin), ARAIM:n (advanced receiver autonomous integrity monitoring) suojaustasot, GNSS:n ja INS:n (inertianavigointijärjestelmä) fuusio sekä kvanttisensorimallit. Kysy; avustaja ajaa oikean skenaarion ja saa laatumittarit lähteineen ja merkintöineen VALIDATED tai MODELLED.
 
-seg-d51681f30e8f = Yksi avoin moottori keskellä, ja MCP-palvelin yhtenä sen pinnoista komentorivin, Rust-kirjaston, Pythonin, WebAssemblyn ja Kshana Studion, Docker-imagen ja JetBrains-liitännäisen rinnalla; jokainen pinta ajaa samaa moottoria, ja Kshana Pro on riippuvainen siitä haarauttamatta sitä
-
 seg-2a56e1f52830 = Työkalut
 
 seg-b847694d91b5 = Aja skenaario TOML-määrityksestä (Tom's Obvious, Minimal Language); palauttaa yhteenvedon sekä koko tulos-JSONin (JavaScript Object Notation: laatumittarit, käyrät). Valinnainen <c1/> palauttaa kaavion SVG-muodossa (Scalable Vector Graphics).
@@ -297,3 +295,6 @@ seg-a4a0e399a31e = <c1/> asentaa binäärin <c2/> polkuun <c3/> (tyypillisesti <
 seg-0757e15070d4 = Palvelin on <b>itsenäinen, työtilan ulkopuolelle jätetty crate</b>, jolla on oma <c1/>, joten virallinen Rust MCP SDK (software development kit) <c2/> ja sen asynkroninen ajonaikainen ympäristö eivät koskaan päädy julkaistun craten <c3/> riippuvuuskuvaajaan: kirjasto- tai Python-käyttäjä ei käännä palvelinta, jota ei aja. (Se erotettiin ensin, koska <c4/> käyttää <b>editionia { "2024" }</b>, mikä vaatii rustc ≥ { "1.85" }, kun pääcrate lupasi silloin { "1.75" }. Kirjasto ja tämä palvelin ilmoittavat nyt molemmat { "1.88" }, tietoturvakorjatun version <c5/> { "2" }.x ja päivitettyjen RustCrypto-cratejen alarajan.) Jatkuva integrointi (CI) portittaa tämän craten erikseen — testit ja <c6/> sen omaa lukitustiedostoa vasten. rmcp:n lisenssipuu on puhdas (Apache-2.0/MIT/BSD), joten toisin kuin ristiinvalidointicrate <c7/>, jota se muuten peilaa, jako ei johdu lisensoinnista.
 
 seg-b873b39a4921 = { "93" } sisäänrakennettua skenaariolajia kuvauksineen sekä pakollisine ja valinnaisine kenttineen, jotta agentti voi muodostaa kelvollisen skenaarion.
+
+# attr:alt
+seg-b41be8bf8792 = Yksi avoin moottori keskellä, ja MCP-palvelin yhtenä sen pinnoista komentorivin, Rust-kirjaston, Pythonin, WebAssemblyn ja Kshana Studion, Docker-kuvan ja JetBrains-liitännäisen rinnalla; jokainen pinta ajaa samaa moottoria

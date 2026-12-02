@@ -279,13 +279,13 @@ body.has-max::after{content:"";position:fixed;inset:0;background:rgba(6,10,20,.6
 .rsr .src{margin-top:12px;padding:10px 12px}
 .rsr .src summary h3{margin:0;font-size:13px}
 .rsr .src .code{height:min(46vh,460px)}
-.pro-mini{margin:14px 0 0;padding:10px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);font-size:12.5px;line-height:1.45}
-.pro-mini a,.pro-line a{color:var(--tim);font-weight:600}
+.work-mini{margin:14px 0 0;padding:10px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);font-size:12.5px;line-height:1.45}
+.work-mini a,.work-line a{color:var(--tim);font-weight:600}
 
 /* ---------- footer ---------- */
 .foot{max-width:1392px;margin:8px auto 0;padding:16px 24px 32px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-2);line-height:1.5}
 .foot p{margin:0 0 8px;max-width:110ch}
-.foot .pro-line{max-width:110ch}
+.foot .work-line{max-width:110ch}
 
 /* ---------- tablets: settings under the result ---------- */
 @media (max-width:1100px){
@@ -386,7 +386,7 @@ body.has-max::after{content:"";position:fixed;inset:0;background:rgba(6,10,20,.6
   .crumbs .cr,.tab,.btn-quiet,.start-hit,.start-dom{min-height:44px}
   .start-hits{grid-template-columns:minmax(0,1fr)}
   .foot{padding:14px 16px 28px}
-  .pro-line a,.foot a{display:inline-block;min-height:44px;line-height:44px}
+  .work-line a,.foot a{display:inline-block;min-height:44px;line-height:44px}
   .install-line .cmd-chip{min-height:44px}
   .sweep-form select,.sweep-form input{height:44px}
   .sel{min-height:44px}
@@ -394,7 +394,7 @@ body.has-max::after{content:"";position:fixed;inset:0;background:rgba(6,10,20,.6
   .rsr .code-hl,.rsr .code textarea{white-space:pre-wrap;word-break:break-all;overflow-x:hidden}
   .more-notes summary{min-height:44px}
   .btn-run,.btn-run.small{min-height:44px}
-  .pro-mini a{display:inline-block;min-height:44px;line-height:44px}
+  .work-mini a{display:inline-block;min-height:44px;line-height:44px}
 }
 @media (max-width:370px){.brand-tag{display:none}}
 @media (pointer:coarse){

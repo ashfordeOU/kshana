@@ -92,8 +92,6 @@ seg-26c2c51a2409 = Zestawy elementów dwuliniowych, wklejone tutaj: odczytywane 
 
 seg-277e0df0547c = Ustawienia
 
-seg-280926ba03ec = Potrzebujesz cyfrowego bliźniaka zegara skalibrowanego do Twojego urządzenia, studium kompromisów z pakietem dowodowym klasy audytowej albo integracji z zamkniętym kodem? To Kshana Pro, dostępna na podstawie umowy. <a1>Poproś o ocenę</a1> · <a2>Porozmawiaj z nami o licencji komercyjnej</a2> · <a3>Zamów studium</a3>
-
 seg-2a56e1f52830 = Narzędzia
 
 seg-2a9012fd4d5f = Margines wokół szczeliny, s
@@ -500,8 +498,6 @@ seg-bbdd5511b2d4 = Wybierz trasę…
 
 seg-bd17501804af = Przykład syntetyczny
 
-seg-bdb4733dec65 = Edycje
-
 seg-bdf48a0aa8ee = Stan filtra <s1>samospójność Kalmana</s1>
 
 seg-bfb10aedf165 = Generuj
@@ -519,8 +515,6 @@ seg-c7c10225eaf2 = Nic jeszcze nie otwarto. Aby utworzyć pliki: <c1/>.
 seg-c7d4820fefdf = nieobserwowane
 
 seg-c822f981cfcf = Bramka
-
-seg-ca95c1e1237a = Potrzebujesz skalibrowanego cyfrowego bliźniaka własnego urządzenia, pakietu dowodowego klasy audytowej albo integracji z zamkniętym kodem? To <a1>Kshana Pro</a1>, na podstawie umowy.
 
 seg-cae10fb9bff8 = Scenariusz
 
@@ -660,8 +654,18 @@ seg-fd4e582c272e = Wybierz jeden lub więcej plików <c1/> lub <c2/>. Pliki ADS-
 
 seg-fd600e95e731 = <b>Skyplot</b> to niebo widziane z miejsca: każdy znacznik to satelita w swoim azymucie (kierunek kompasowy) i elewacji (kąt nad horyzontem). Kolor i kształt mówią, do której konstelacji należy.
 
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: cyfrowy bliźniak zegara skalibrowany do Twojego urządzenia, studium kompromisów z pakietem dowodowym klasy audytowej albo integracja z zamkniętym kodem, dostępne na podstawie umowy. <a2>Poproś o ocenę</a2> · <a3>Porozmawiaj z nami o licencji komercyjnej</a3> · <a4>Zamów studium</a4>
-
 seg-fdb067cc01c0 = Otwórz rejestr walidacji
 
 seg-ff19c890942d = Każda wartość jest MODELLED: nie ma prawdy terenowej ani zewnętrznej wyroczni. Opis metody to <c1/> w repozytorium.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Współpracuj z nami</a1>: studium MODELLED Twojego własnego systemu, wykonane otwartym silnikiem, albo partnerstwo w zakresie danych, sprzętu lub badań. <a2>Zamów studium</a2> · <a3>Zaproponuj partnerstwo</a3> · <a4>Porozmawiaj z nami o licencji komercyjnej</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Potrzebujesz studium MODELLED własnego systemu albo partnerstwa w zakresie danych, sprzętu lub badań? <a1>Współpracuj z nami</a1>. <a2>Zamów studium</a2> · <a3>Zaproponuj partnerstwo</a3> · <a4>Porozmawiaj z nami o licencji komercyjnej</a4>
+
+# index.html
+seg-b3ff5760ecfb = Potrzebujesz studium MODELLED własnego systemu albo partnerstwa w zakresie danych, sprzętu lub badań? <a1>Współpracuj z nami</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Współpracuj z nami

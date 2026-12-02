@@ -54,8 +54,6 @@ seg-69c587fb2ce0 = GitHub
 
 seg-95f55687acc0 = Företag
 
-seg-37fd98ea8b9c = Kshana Pro
-
 seg-cf742dee26e9 = contact@ashforde.org
 
 seg-9ddc420c2f24 = Kshana v{ $version } · av Ashforde® OÜ · AGPL-3.0, med möjlighet till kommersiell licens
@@ -433,3 +431,6 @@ seg-5fee8df421d2 = Uppdragsflöden
 seg-37d29d8303fe = km
 
 seg-a0d832aec3c8 = det stabila id:t för matrisraden (ID
+
+# text
+seg-f3a2a8f80c51 = Arbeta med oss

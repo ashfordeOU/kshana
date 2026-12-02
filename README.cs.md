@@ -29,7 +29,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-3F4B67?style=flat-square&labelColor=0A1226" height="18" alt="Licence: AGPL-3.0-only"></a>
   <br>
   <a href="https://doi.org/10.5281/zenodo.20528627"><img src="https://img.shields.io/badge/DOI-zenodo.20528627-7E4B00?style=flat-square&labelColor=0A1226" height="18" alt="DOI 10.5281/zenodo.20528627, koncepční záznam Zenodo pro všechna vydání"></a>
-  <a href="#editions"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="Komerční licence je k dispozici od Ashforde® OÜ, viz Edice"></a>
+  <a href="#work-with-us"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="Komerční licence je k dispozici od Ashforde® OÜ, viz Spolupráce s námi"></a>
   <a href="https://crates.io/crates/kshana"><img src="https://img.shields.io/crates/v/kshana?label=crates.io&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana na crates.io, aktuální zveřejněná verze"></a>
   <a href="https://pypi.org/project/kshana/"><img src="https://img.shields.io/pypi/v/kshana?label=PyPI&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana na PyPI, aktuální zveřejněná verze"></a>
   <a href="https://www.npmjs.com/package/kshana"><img src="https://img.shields.io/npm/v/kshana?label=npm&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana na npm, aktuální zveřejněná verze"></a>
@@ -86,7 +86,7 @@
 - [Jak probíhá běh](#how-a-run-works), [Mise](#missions)
 - [Důkazy](#evidence): registr (ledger), [domény schopností](#capability-domains)
 - [Instalace](#install), [Architektura](#architecture) (a [diagramy](#diagrams)), [AI asistent](#ai-assistant)
-- [Edice](#editions), [Výzkum](#research), [Citace](#cite), [Licence](#licence)
+- [Spolupráce s námi](#work-with-us), [Výzkum](#research), [Citace](#cite), [Licence](#licence)
 - [Reference](#reference): použití, formát scénáře, výstup, struktura repozitáře, FAQ, řešení potíží, verzování, plán vývoje, přispívání, dokumentace
 
 </details>
@@ -603,13 +603,7 @@ Zdrojový kód Studia a poznámky k jeho sestavení jsou v [`web/README.md`](web
 
 Zbytek [kshana.dev](https://kshana.dev) se sestavuje z vlastních souborů tohoto repozitáře a
 z běhů enginu: mise, schopnosti, registr důkazů, zveřejněný výzkum a
-edice.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/site/site-strip-dark.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/site/site-strip-light.jpg">
-  <img src="docs/assets/readme/site/site-strip-light.jpg" alt="Tři stránky kshana.dev vedle sebe. Úvodní část domovské stránky: řádek se jménem Kshana · क्षण · přesný okamžik nad titulkem Nacvičte minutu, kdy GNSS zhasne, s misijní konzolí skutečného běhu enginu v0.40.0 (glóbus a tři živé grafy: časová chyba hodin, hustota poměru nosné k šumu a ochranná úroveň). Důkazy, Zveřejněný výzkum: šest článků na arXiv postavených na otevřeném enginu, nejnovější s obrázkem z enginu. Edice, Kshana Pro, stejný engine, zesílený: Free spustí jeden scénář, Pro odpovídá na otázku programu." width="100%">
-</picture>
+jak s námi spolupracovat.
 
 <a id="capabilities"></a>
 ## Schopnosti
@@ -888,7 +882,7 @@ manévr / určování oběžné dráhy, ale je vrstvou výkonové simulace
 *nad* GMAT (General Mission Analysis Tool)/Orekit, nikoli jejich náhradou). Toto vymezení je záměrné. Pokud potřebujete rozpočty chyb
 interferometru se studenými atomy z prvních principů (např. na úrovni CARIOQA-PMP — Cold Atom Rubidium Interferometry
 in Orbit for Quantum Accelerometry, Pathfinder Mission Preparation — nebo validaci ve stylu X-37B), podívejte se na
-plán vývoje P2 a [ozvěte se](#support--professional-services) ke spolupráci.
+plán vývoje P2 a [ozvěte se](#work-with-us) ke spolupráci.
 
 </details>
 
@@ -1256,13 +1250,12 @@ console.log(summary(toml));
 
 Uprostřed stojí jeden otevřený engine a každé rozhraní jej spouští: příkazový řádek, knihovna
 Rust, Python, WebAssembly a Kshana Studio, server MCP, obraz Docker a
-plugin pro JetBrains. Stejný soubor scénáře dává na každém z nich stejné bajty. Kshana Pro stojí
-navrchu jako samostatná nadstavba, která na enginu závisí a nikdy jej neforkuje.
+plugin pro JetBrains. Stejný soubor scénáře dává na každém z nich stejné bajty.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/architecture-light.svg">
-  <img src="docs/assets/readme/architecture-light.svg" alt="Architektura Kshana: uprostřed jeden otevřený engine, kshana 0.40.0 pod AGPL-3.0, s api::run_toml, typovaným rozcestníkem nad každým druhem, a verifikačním registrem 413 schopností (176 VALIDATED, 233 MODELLED, 4 PARTNER). Kolem něj každé rozhraní spouští stejný engine: Příkazový řádek (cargo install kshana); Knihovna Rust (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); Server MCP (cargo install kshana-mcp); Obraz Docker (ghcr.io/ashfordeou/kshana-mcp); Plugin pro JetBrains (Marketplace: &quot;Kshana&quot;). Pod ním Kshana Pro, proprietární nadstavba, která na otevřeném enginu závisí jako na knihovně a nikdy jej neforkuje, a nepřidává žádný fyzikální model." width="100%">
+  <img src="docs/assets/readme/architecture-light.svg" alt="Architektura Kshana: uprostřed jeden otevřený engine, kshana 0.40.0 pod AGPL-3.0, s api::run_toml, typovaným rozcestníkem nad každým druhem, a verifikačním registrem 413 schopností (176 VALIDATED, 233 MODELLED, 4 PARTNER). Kolem něj každé rozhraní spouští stejný engine: Příkazový řádek (cargo install kshana); Knihovna Rust (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); Server MCP (cargo install kshana-mcp); Obraz Docker (ghcr.io/ashfordeou/kshana-mcp); Plugin pro JetBrains (Marketplace: &quot;Kshana&quot;)." width="100%">
 </picture>
 
 <details>
@@ -1495,112 +1488,30 @@ v oficiálním registru MCP jako `io.github.ashfordeOU/kshana-mcp`.
 
 </details>
 
-<a id="editions"></a>
-## Edice
+<a id="work-with-us"></a>
+## Spolupráce s námi
 
-Celý engine je zdarma. Kshana Pro a studie na zakázku jsou pro programy, které potřebují víc,
-a každá placená cesta začíná zprávou: žádné ceny zde nejsou.
+Celý engine je zdarma: všech 93 druhů scénářů, bez omezení funkcí, pod licencí AGPL-3.0.
+Když program potřebuje víc, než nabízí otevřený engine, jsou dvě cesty a každá začíná
+zprávou. Ceny zde nejsou uvedeny.
 
-| | Free | Kshana Pro | Studie na zakázku |
+| | Zdarma | Studie na zakázku | Partnerství |
 |---|---|---|---|
-| Co to je | celý otevřený engine, všech 92 druhů scénářů, žádné omezení funkcí | proprietární nadstavba nad stejným enginem, na základě smlouvy | studie odolnosti PNT vašeho systému na úrovni MODELLED, provedená za vás |
-| Licence | AGPL-3.0 (GNU Affero General Public License, verze 3) nebo komerční licence | proprietární | smlouva |
-| Jak začít | [instalace](#install) nebo otevřete [kshana.dev](https://kshana.dev) | [požádat o zkušební verzi Pro](mailto:contact@ashforde.org?subject=Kshana%20Pro%20evaluation) | [požádat o studii](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) |
+| Co to je | celý otevřený engine | MODELLED studie odolnosti PNT vašeho systému, kterou za vás uděláme s otevřeným enginem | společná práce na datech, hardwaru nebo výzkumu, které otevřený engine dokáže ověřit |
+| Licence | AGPL-3.0 nebo komerční licence | smlouva | dohoda |
+| Jak začít | [nainstalujte](#install) nebo otevřete [kshana.dev](https://kshana.dev) | [požádat o studii](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) | [navrhnout partnerství](mailto:contact@ashforde.org?subject=Kshana%20partnership) |
 
-Co je Pro, slovy [`docs/PRO.md`](docs/PRO.md):
+**Studie na zakázku.** S otevřeným enginem modelujeme váš systém, hrozbu a misi a
+dodáme soubory scénářů, výsledky a písemnou zprávu. Každou hodnotu lze znovu spočítat
+ze souborů, které obdržíte. Studie je MODELLED analýza; není to certifikace.
 
-> **Striktní nadmnožina otevřené Kshana.** Pro závisí na otevřeném enginu jako na knihovně a
-> nikdy jej neforkuje. Každý otevřený druh scénáře běží v Pro beze změny a otevřený scénář běží
-> v Pro zcela bez licence.
->
-> **Žádná nová fyzika.** Pro nepřidává žádný fyzikální model a žádný nemění. Každé číslo Pro pochází
-> z běhů otevřeného enginu, takže údaj Pro je stejně důvěryhodný jako otevřený druh scénáře,
-> ze kterého pochází, a nikdy víc.
-
-Pro odpovídá na další otázky programu: který návrh poslat do letu (optimalizátor návrhu a jeho
-Paretova fronta), jak jistá je odpověď (nejistota a citlivost) a zda mise
-splňuje své požadavky (misijní dokumentace, sledovatelnost požadavků, studie kompromisů, regresní
-kontrola scénářů, digitální dvojčata hodin, dokumentace studie a služba
-on-premises). Také hlídá kampaň údajů a nechá selhat pipeline, když se některý zhorší,
-testuje kandidátní plány signálů proti otevřeným signálům družicové navigace v obou
-směrech (koexistence ve spektru) a řadí studie do fronty ve službě úloh on-premises s
-registrem doručení řetězeným hašem. Každá část je popsána, včetně toho, co vytváří a co nedělá, v
-[`docs/PRO.md`](docs/PRO.md). Nic, co Pro vytvoří, není certifikací, a ani studie na zakázku
-není certifikací.
-
-<details>
-<summary>Co Kshana Pro čte z otevřeného enginu a podpora od Ashforde® OÜ</summary>
-
-<br>
-
-**Na čem Kshana Pro staví.** Každá část Pro pracuje z otevřeného enginu a ponechává
-jej beze změny:
-
-- **Optimalizátor návrhu, studie nejistoty a misijní dokumentace** spouštějí scénáře
-  otevřeného enginu přes veřejné rozhraní enginu a každé číslo počítají z výsledků
-  běhů. Každý výstup si ponechává úroveň VALIDATED, MODELLED nebo PARTNER, kterou otevřený engine dal
-  každému údaji, nikdy vyšší.
-- **Digitální dvojčata hodin** používají model hodin otevřeného enginu a jeho odhadovač
-  Allanovy deviace: dvojče je kalibrováno na zveřejněný Allanův rozpočet zařízení a pak zkontrolováno
-  odhadem Allanovy deviace dvojčete otevřeným odhadovačem.
-- **Studie kompromisů** spouštějí každou variantu architektury jako scénář otevřeného enginu, beze změny,
-  a řadí varianty podle ukazatele kvality načteného z výsledku každého běhu.
-- **Hlídání kampaně** čte své údaje z výsledků běhů otevřeného enginu nad
-  scénáři v balíčku a porovnává je s předchozím úspěšným během.
-- **Koexistence ve spektru** čte každé fyzikální číslo z běhů otevřeného enginu
-  druhů `leo-signal` a `constellation-design` a přidává jen součet přes viditelné družice
-  a pořadí plánů.
-- **Služba úloh on-premises** spouští otevřené scénáře i scénáře Pro stejným enginem a
-  ukládá každý výsledek tak, jak jej běh vrátil.
-- **Balíčky důkazů** zaznamenávají pro každý běh haš scénáře, který otevřený engine razí na
-  svůj výsledek, takže údaj v balíčku lze reprodukovat opětovným spuštěním jeho scénáře.
-- **Nástroje systémového inženýrství a řízení programu.** Nástroje Kshana Pro pro modelově
-  orientované systémové inženýrství (MBSE) a řízení programu kontrolují požadavky programu
-  proti běhům otevřeného enginu: importují požadavky jako hodnoty oddělené čárkami
-  (CSV) nebo jako zdokumentovanou podmnožinu Requirements Interchange Format (ReqIF) či
-  textu Systems Modeling Language verze 2 (SysML v2), vyhodnocují každé kritérium
-  přijetí, s jeho jednotkou, proti hodnotám, které běh zapsal, a vytvářejí verifikační
-  matici křížových odkazů (VCRM), model SysML v2, zprávu o dopadu změn a offline
-  balíček důkazů. Nic znovu nespouštějí ani nepřepočítávají a čtou jen to, co otevřený engine
-  zveřejňuje: `result.json` každého běhu (pole, která kritérium jmenuje, jejich jednotky,
-  razítko reprodukovatelnosti z haše scénáře, seedu, verze enginu a verze schématu a
-  označení běhu a úrovně údajů), jeho `report.json` (druh, záznam reprodukovatelnosti a
-  označení schopností), soubor scénáře (jeho haš, druh, seed a parametry),
-  schéma jednotek polí (jednotka, původ a úroveň důkazů každého pole) a
-  verifikační matici (označení VALIDATED, MODELLED nebo PARTNER každé schopnosti).
-
-<a id="support--professional-services"></a>
-### Podpora a profesionální služby
-
-Kshana je zdarma a open source pod AGPL-3.0 a je **profesionálně vyvíjena a
-udržována společností Ashforde® OÜ** (Estonsko). Otevřený engine je úplný a použitelný
-sám o sobě. Pro organizace, které potřebují víc, nabízí Ashforde® OÜ:
-
-- **Komerční podporu a integraci** — začlenění Kshana do vašeho řetězce nástrojů, scénáře
-  na zakázku a prioritní opravy.
-- **Modely senzorů na zakázku** — kalibrované na váš hardware, včetně modelů odolnosti
-  citlivých z hlediska exportu udržovaných v soukromé nadstavbě.
-- **Kshana Pro** — proprietární nástroje pro modelově orientované systémové inženýrství (MBSE) a řízení
-  programu, které kontrolují požadavky programu proti běhům otevřeného enginu a
-  vytvářejí verifikační matici křížových odkazů (VCRM), model Systems Modeling Language
-  verze 2 (SysML v2), zprávu o dopadu změn a offline balíček důkazů. Nic
-  znovu nespouštějí a čtou jen zveřejněné výstupy enginu: `result.json`
-  a `report.json` každého běhu, soubor scénáře, schéma jednotek polí a označení verifikační
-  matice (úplný seznam je v části [Edice](#editions)).
-- **Nástroje Kshana Pro pro návrh, nejistotu a mise** — Paretova fronta prostoru
-  návrhů, nejistota a citlivost přes tisíce běhů a misijní dokumentace jedním příkazem
-  s verifikační maticí a PDF; viz [`docs/PRO.md`](docs/PRO.md).
-- **Hlídání kampaně, koexistence ve spektru a služba úloh v Kshana Pro** — pipeline, která
-  selže, když se hlídaný údaj zhorší, plány signálů testované proti otevřeným
-  signálům družicové navigace v obou směrech a fronta úloh on-premises s
-  registrem doručení řetězeným hašem; viz [`docs/PRO.md`](docs/PRO.md).
-- **Školení a konzultace** k analýze výkonnosti kvantového/klasického PNT.
-
-Jde o model open-core: engine je a zůstane pod otevřenou licencí; udržitelným
-byznysem jsou odbornost, podpora a proprietární rozšíření — nikoli licenční poplatky.
-Kontakt **contact@ashforde.org** · [ashforde.org](https://ashforde.org).
-
-</details>
+**Partnerství.**
+- **Datoví partneři** sdílejí záznamy nebo měření; `kshana partner check` kontroluje
+  formát příspěvku a nic nehodnotí ([`docs/PARTNER-DATA.md`](docs/PARTNER-DATA.md)).
+- **Hardwaroví partneři** vlastní schopnosti označené ve verifikační matici jako PARTNER;
+  Kshana pro tyto řádky nemá žádné orákulum.
+- **Výzkumní partneři** přinášejí nezávislé orákulum, které může posunout řádek MODELLED
+  směrem k VALIDATED, nebo scénář, který by engine měl pokrýt.
 
 <a id="research"></a>
 ## Výzkum
@@ -2268,7 +2179,7 @@ copyleft AGPL (zejména: pokud Kshana upravíte a nabízíte ji přes síť, mus
 těmto uživatelům nabídnout svůj upravený zdrojový kód). Pokud vám to nevyhovuje — např. potřebujete
 začlenit Kshana do proprietárního produktu nebo provozovat uzavřenou síťovou službu — je k dispozici komerční
 licence od Ashforde® OÜ; viz [`LICENSING.md`](LICENSING.md) a
-[Podpora](#support--professional-services).
+[Spolupráce s námi](#work-with-us).
 
 </details>
 
@@ -2409,7 +2320,6 @@ pro každou změnu viditelnou uživateli. Účast se řídí naším
 | [Reprodukovatelnost a původ](docs/REPRODUCIBILITY.md) | recenzenti / balíčkovatelé | záruky determinismu, fixace zlatých vzorů, SBOM (softwarový kusovník), provenance sestavení |
 | [Platformní tagy wheelů](docs/WHEEL_TAGS.md) | balíčkovatelé | matice wheelů abi3 pro Python — který platformní tag `pip install kshana` rozřeší |
 | [Pozicování](docs/POSITIONING.md) | hodnotitelé | kde Kshana stojí vůči RTKLIB/gLAB (doplňkově) a úroveň v prohlížeči bez instalace |
-| [Kshana Pro](docs/PRO.md) | hodnotitelé / manažeři programů | co proprietární nadstavba Pro přidává nad stejným enginem: optimalizátor návrhu, nejistota a citlivost, misijní dokumentace, hlídání kampaně, koexistence ve spektru, služba úloh on-premises, sledovatelnost požadavků; co každá část vytváří a co nedělá |
 | [Technická zpráva](paper/kshana-technical-report.md) · [Článek pro JOSS](paper/paper.md) | recenzenti / citující / hodnotitelé | úplný rozšířený výzkumný článek — architektura, modely jednotlivých domén, validace, případové studie a omezení — plus stručné podání do JOSS (Journal of Open Source Software) |
 | [Validace SGP4](docs/SGP4-VALIDATION.md) | recenzenti / citující | shoda s referencí AIAA 2006-6753 (666 stavů, ~4 mm) **a** přímé srovnání s nezávislým crate `sgp4` (shoda pod mikron / 4.12 mm) |
 | [Validace silového modelu](docs/AGENCY-ORBIT-VALIDATION.md) | recenzenti / citující | engine s úplnými silami (`src/precise_od.rs`) proložený efemeridami agentur — metodika a ověřená rezidua |

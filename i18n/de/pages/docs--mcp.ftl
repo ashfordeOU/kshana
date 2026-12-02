@@ -141,9 +141,6 @@ seg-ef90bf1e0b51 = <c1/> ist ein <a1>Model-Context-Protocol</a1>-Server (MCP) f�
 # text
 seg-1fddef4e9a49 = Die Mathematik, für die Kshana validiert ist, ist genau dort, wo ein Sprachmodell schlecht rät: SGP4 (Simplified General Perturbations { "4" }) Bahnpropagation, Bezugssysteme der IAU (Internationale Astronomische Union), Allan-Abweichungen, GNSS-Verfügbarkeit (Global Navigation Satellite System) und DOP (Dilution of Precision), ARAIM-Schutzgrenzen (advanced receiver autonomous integrity monitoring), GNSS- und INS-Fusion (inertial navigation system) und Quantensensor-Modelle. Stellen Sie eine Frage; der Assistent führt ein echtes Szenario aus und erhält Gütemaße mit ihrer Herkunft und ihrer Kennzeichnung VALIDATED oder MODELLED.
 
-# attr:alt
-seg-d51681f30e8f = Eine offene Engine in der Mitte, mit dem MCP-Server als einer ihrer Oberflächen neben der Befehlszeile, der Rust-Bibliothek, Python, WebAssembly und Kshana Studio, dem Docker-Image und dem JetBrains-Plugin; jede Oberfläche führt dieselbe Engine aus, und Kshana Pro hängt von ihr ab, ohne sie zu forken
-
 # text
 seg-2a56e1f52830 = Werkzeuge
 
@@ -644,3 +641,6 @@ seg-a4a0e399a31e = <c1/> legt <c2/> in Ihren <c3/> (typischerweise <c4/>). Der S
 seg-0757e15070d4 = Der Server ist ein <b>eigenständiges, vom Workspace ausgeschlossenes Crate</b> mit eigener <c1/>, sodass das offizielle Rust-MCP-SDK (Software Development Kit) <c2/> und seine asynchrone Laufzeit nie in den Abhängigkeitsgraphen des veröffentlichten Crates <c3/> gelangen: Ein Bibliotheks- oder Python-Nutzer kompiliert keinen Server, den er nicht betreibt. (Es wurde zuerst abgetrennt, weil <c4/> <b>Edition { "2024" }</b> ist und rustc ≥ { "1.85" } braucht, während das Haupt-Crate damals { "1.75" } zusagte. Die Bibliothek und dieser Server erklären jetzt beide { "1.88" }, die Untergrenze des sicherheitsgepatchten <c5/> { "2" }.x und der aktualisierten RustCrypto-Crates.) Die kontinuierliche Integration (CI) sichert dieses Crate für sich allein ab — Tests und <c6/> gegen seine Lockfile. Der Lizenzbaum von rmcp ist unbedenklich (Apache-2.0/MIT/BSD), sodass die Abtrennung, anders als beim Kreuzvalidierungs-Crate <c7/>, dem es sonst gleicht, keine Frage der Lizenzierung ist.
 
 seg-b873b39a4921 = Die { "93" } eingebauten Szenarioarten mit Beschreibungen + Pflicht- und optionalen Feldern, damit der Agent ein gültiges Szenario aufbauen kann.
+
+# attr:alt
+seg-b41be8bf8792 = Eine offene Engine im Zentrum, mit dem MCP-Server als einer ihrer Oberflächen neben der Befehlszeile, der Rust-Bibliothek, Python, WebAssembly und Kshana Studio, dem Docker-Image und dem JetBrains-Plugin; jede Oberfläche führt dieselbe Engine aus

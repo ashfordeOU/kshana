@@ -610,8 +610,6 @@ seg-ea7fba14ee58 = Gratis kern
 
 seg-b3f3fc0fd6ff = Alles wat op deze pagina wordt getoond: elke scenariosoort, elk scenariobestand, elke band, klok en elk hemellichaam draait in de open engine onder de AGPL-3.0 (GNU Affero General Public License, versie { "3" }), zonder functiebeperking.
 
-seg-311e7a7d55dc = Gemarkeerd waar het op een mogelijkheid voortbouwt: de ontwerpoptimalisator, onzekerheid en gevoeligheid, het missiedossier, gekalibreerde kloktweelingen en gerangschikte afwegingsstudies. <a1>Wat Pro toevoegt</a1>
-
 seg-a613a7447e3f = Studie op maat
 
 seg-3e6b00d51b99 = Wanneer het voor u gedaan moet worden: sensormodellen gekalibreerd op uw hardware, of een veerkrachtstudie die uit een model is berekend. <a1>Een studie aanvragen</a1>
@@ -982,8 +980,6 @@ seg-982938fe53bc = Klasse van ultrastabiele/optische oscillatoren aan boord, whi
 
 seg-2adc3374e996 = Elk model-id en zijn herkomst worden uit de scenariobestanden gelezen.
 
-seg-0aa1e4562dac = Kshana Pro kalibreert een <b>digitale klokdubbelganger</b> op het gepubliceerde Allan-budget van uw apparaat, voortbouwend op de soort <c1/> en de klassen hierboven. <a1>Wat Pro toevoegt</a1>
-
 seg-0d9353d25bc6 = GNSS verloren. Waar is elke klok na <s1>{ "10" } min</s1>?
 
 seg-55768eaf7218 = Tijd sinds het verlies van GNSS
@@ -1070,8 +1066,6 @@ seg-91e8a9dca129 = Verbeterde apparatuurklok voor synchroon Ethernet (eEEC), ver
 
 seg-f6f1b242019f = Beide tabellen worden gelezen uit <c1/>; de soort <c2/> toetst een klok aan elk masker.
 
-seg-b291c1ae1f5c = Kshana Pro kalibreert een digitale klokdubbelganger op het gepubliceerde Allan-budget van een apparaat en controleert hem met de Allan-deviatieschatter van de open engine; een dubbelganger van uw eigen apparaat wordt onder contract gebouwd. <a1>Wat Pro toevoegt</a1>
-
 seg-f65bf4f57e2f = Telecom-holdover: MTIE en TDEV van een Microchip 8040C, standaardprestaties <c1/>
 
 seg-a13eab564243 = MTIE
@@ -1145,8 +1139,6 @@ seg-1e21e701259e = Constellatieontwerpen
 seg-aa924d59476b = Kaartmaat
 
 seg-59a109b36eea = T+{ "00" }:{ "00" }
-
-seg-e5f00e27b617 = <b>Met Pro:</b> de ontwerpoptimalisator geeft het <b>Pareto-front</b> van een hele ontwerpruimte voor constellaties rond de Aarde, de Maan of Mars, elk ontwerp op het front als eenvoudig scenariobestand uitgeschreven, en een <b>gerangschikte afwegingsstudie</b> vergelijkt architecturen op een kwaliteitsmaat. <a1>Een echt front bekijken</a1>
 
 seg-2d6cfb3452e3 = Het zonnestelsel · soort solar-system
 
@@ -1341,8 +1333,6 @@ seg-19706b999108 = één oorzaak, veel leden
 seg-ff2823b929b3 = Gebeurtenissen van de geketende run
 
 seg-17c200a01fea = Kshana Studio speelt elke campagne in uw browser af; de opdracht en het scenariobestand reproduceren elke run, en het eigen rapport van de geketende run is gepubliceerd.
-
-seg-dd2809ea9a6a = <b>Met Pro:</b> vermelde onzekerheden in de invoer leveren <b>betrouwbaarheidsbanden</b> op, de kans dat een limiet wordt gehaald en een rangschikking van de invoer die het resultaat bepaalt, over duizenden runs die kunnen worden gestopt en hervat. <a1>Een echte band bekijken</a1>
 
 seg-2b2aa3298f26 = Maak het van u · Kshana Studio
 
@@ -2050,21 +2040,7 @@ seg-16cf26093bf0 = <c1/><a1>quantum-pnt-demonstrator.suite</a1>
 
 seg-6cb4a75cb2f0 = Niets komt overeen met dat filter.
 
-seg-ec1a22002e13 = <b>Pro: gekalibreerde kloktweeling</b> bouwt voort op <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>, <c7/>. <a1>Bekijk wat het toevoegt</a1>
-
-seg-cc88295c3e2e = <b>Pro: gerangschikte afwegingsstudie</b> bouwt voort op <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>. <a1>Bekijk wat het toevoegt</a1>
-
 seg-62942b0a2127 = <b>Studie op maat</b> bouwt voort op <c1/>. <a1>Bekijk wat het toevoegt</a1>
-
-seg-8cec53de04c5 = <b>Pro: ontwerpoptimalisator</b> bouwt voort op <c1/>. <a1>Bekijk wat het toevoegt</a1>
-
-seg-4bdca619acb5 = <b>Pro: onzekerheid en gevoeligheid</b> bouwt voort op <c1/>, <c2/>. <a1>Bekijk wat het toevoegt</a1>
-
-seg-35d8381e7605 = <b>Pro: missiedossier</b> bouwt voort op <c1/>, <c2/>, <c3/>, <c4/>, <c5/>. <a1>Bekijk wat het toevoegt</a1>
-
-seg-08d3c155a74d = <b>Pro: campagnebewaking</b> bouwt voort op <c1/>. <a1>Bekijk wat het toevoegt</a1>
-
-seg-ff9c1f190eb6 = <b>Pro: spectrumcoëxistentie</b> bouwt voort op <c1/>, <c2/>. <a1>Bekijk wat het toevoegt</a1>
 
 seg-219302489147 = Soort heeft getoetste registerrijen
 

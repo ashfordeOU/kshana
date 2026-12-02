@@ -1737,9 +1737,6 @@ dat-c369496b9023 = Cursor (jedno kliknięcie)
 # studio/channels.json
 dat-b8bdd8b894a0 = Użytkownicy Cursor
 
-# data/search.json
-dat-6811a4880649 = Prace i badania na zamówienie
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = Opóźnienie detekcji zmian CUSUM i ARL
 
@@ -1982,9 +1979,6 @@ dat-b6fd1a171082 = Biuletyn informacji o bezpieczeństwie EASA ma charakter info
 
 # data/search.json
 dat-4e0e57ddc8bb = Ekosystem i gotowość (śledzone uczciwie, nie jest to możliwość kodu)
-
-# data/search.json
-dat-cfd58acc63bb = Edycje: darmowa i Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Efektywna różnorodność architektoniczna = liczba odwrotna Simpsona / rzędu 2 Hilla 1/Σpᵢ² po jakościach źródeł w grupach niezależności (człon różnorodności w wyniku odporności)
@@ -3200,8 +3194,6 @@ dat-f72ee9ad542b = Scenariusz infrastruktury księżycowej Kshana: spójność w
 dat-94631dd6553d = Scenariusz infrastruktury księżycowej Kshana: spójność wyznaczania orbity. MODELLED; projekt, wejścia i progi są
 
 dat-d81c2d0b95b9 = Scenariusz infrastruktury księżycowej Kshana: space-tie. MODELLED; projekt, wejścia i progi są
-
-dat-b8fc6290e9b9 = Kshana Pro
 
 dat-c3cf36041fa0 = kshana receiver-trust potrafi ocenić, dla poruszającego się statku, bieżący wskaźnik zaufania 0-100 dla każdej pozycji, na podstawie…
 
@@ -4899,9 +4891,6 @@ dat-a679afae78ab = Demonstrator bilansu łącza jednokierunkowego (łączność 
 # data/search.json
 dat-54784c3151cf = Bilans łącza jednokierunkowego według równania łącza CCSDS { "401" } / DSN 810-005: strata w wolnej przestrzeni, C/N₀, Eb/N₀…
 
-# data/search.json
-dat-8b2ea1b38760 = Otwarty rdzeń, Pro i badanie na zamówienie
-
 # studio/channels.json
 dat-b182bb36b35f = Otwórz Kshana Studio
 
@@ -6354,8 +6343,6 @@ dat-dc9b25bfd526 = Zestawy badań
 dat-550979cbd512 = Podsumowanie, jaka część trasy przebiega przez zdegradowane komórki jednej lub kilku map zakłóceń (`kshana route-exposure`): dla każdej mapy (po jednej na źródło na dzień UTC, GeoJSON zwracany przez `build_interference_map`) długość trasy oraz udziały jej długości w komórkach zdegradowanych, w komórkach, które nie były zdegradowane, w komórkach ze zbyt małą próbką do oceny oraz w komórkach nieobserwowanych.
 
 dat-bd135aadc5cf = Położenia Słońca, Księżyca, Merkurego i Wenus z jądra DE440 na epokach UTC (KernelEphemeris)
-
-dat-3f341bceaa0e = Wsparcie i usługi profesjonalne
 
 dat-aeb9d7cea04c = Obsługiwane wersje
 
@@ -8436,3 +8423,12 @@ dat-286487acb3db = Kontrole geometrii zenitu i antypodu oraz oczekiwana widoczno
 dat-b8b659cbbefa = Każdy dołączony plik scenariusza ({ "193" }), pogrupowany według rodzaju, z jego kluczowymi ustawieniami.
 
 dat-23cef21a3ad4 = Krótki wątek misji uruchamiany wyłącznie z pliku binarnego: start i wznoszenie, jedno spotkanie na niskiej orbicie okołoziemskiej (rendezvous), jeden dzień
+
+# data/search.json
+dat-393eed89bcea = Studium na zamówienie
+
+# data/search.json
+dat-2f4b45374fa5 = Za darmo, studium na zamówienie, partnerstwo
+
+# data/search.json
+dat-23b995a19c2b = Współpracuj z nami

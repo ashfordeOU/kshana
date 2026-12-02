@@ -36,13 +36,9 @@ seg-e21e9bb02d00 = <b>Kampanie</b>: połączona misja, przegląd parametru lub z
 
 seg-ba5057da54e4 = <b>Raporty, animacja i eksporty</b>: każda wartość z jednostką i etykietą; animowany rysunek przebiegu; pliki SP3 (Standard Product { "3" }), komunikaty orbitalne CCSDS (Consultative Committee for Space Data Systems), CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) i SigMF (Signal Metadata Format).
 
-seg-6b43a8c3031e = Jeden otwarty silnik pośrodku, kshana { $version }, z typowanym rozdzielaniem wywołań dla { "75" } rodzajów; wokół niego wiersz poleceń, biblioteka Rust, Python, WebAssembly i Kshana Studio, serwer MCP, obraz Docker i wtyczka JetBrains; pod nim Kshana Pro, zastrzeżona nakładka, która zależy od otwartego silnika i nigdy go nie rozwidla
-
 seg-ea6f46d62e7b = Ten sam plik scenariusza daje te same bajty na każdej powierzchni. MCP to Model Context Protocol: <a1><c1/></a1> pozwala asystentowi AI (sztucznej inteligencji) uruchamiać silnik.
 
 seg-f51b0a8cd30e = Sześć prac na arXiv opiera się na otwartym silniku, każda z poleceniem, które za nią stoi: <a1>arXiv:{ "2606.22054" }</a1> (luka optymizmu detektorów zakłóceń), <a2>arXiv:{ "2606.24210" }</a2> (warunkowy poziom ochrony czasu), <a3>arXiv:{ "2607.05415" }</a3> (jak stabilny jest wskaźnik odporności PNT), <a4>arXiv:{ "2607.02566" }</a4> (obserwowalność stanowisk na powierzchni Księżyca w interferometrii o bardzo długiej bazie), <a5>arXiv:{ "2607.06212" }</a5> (geometria okołobiegunowa południowego bieguna Księżyca i latarnie na powierzchni) oraz <a6>arXiv:{ "2610.23871" }</a6> (nawigacja cislunarna jako problem obserwowalności: długość łuku, uwarunkowanie gramianu i dźwignia Dopplera). Zob. <a7>Badania</a7>.
-
-seg-dad7832bf2d2 = Cały silnik jest darmowy na licencji AGPL-3.0. Kshana Pro, zastrzeżona nakładka, która zależy od otwartego silnika i nigdy go nie rozwidla, oraz studia na zamówienie są dostępne na podstawie umowy od Ashforde® OÜ: <a1>contact@ashforde.org</a1>. Nie ma cen; zob. <a2>docs/PRO.md</a2>.
 
 seg-d217f23af0c2 = Dowiedz się więcej
 
@@ -169,3 +165,9 @@ seg-fd6daa52df11 = { "176" } z { "412" } możliwości sprawdzonych względem nie
 seg-4a3ebec6d011 = <b>{ "176" } z { "412" }</b> możliwości sprawdzonych względem niezależnych zewnętrznych wyroczni; { "232" } uczciwie oznaczonych jako obliczone na podstawie modelu, { "4" } należące do partnera. Każda możliwość nosi jedną etykietę w sprawdzanym maszynowo rejestrze (ledger): VALIDATED (niezależna zewnętrzna wyrocznia się zgadza: prawdziwe dane, niezależna implementacja lub opublikowane wektory wzorcowe), MODELLED (wewnętrznie spójne i powiedziane wprost) lub PARTNER (odpowiada za to partner sprzętowy). Wśród kontroli: wszystkie { "666" } wektorów SGP4 (Simplified General Perturbations { "4" }) z AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 z dokładnością do { "4.12" } mm oraz model sił Cowella z dokładnością do { "0.08" } m względem Orekit { "12.2" }.
 
 seg-d69651a71fbe = Jak możliwość zdobywa swoją etykietę: możliwość, wyrocznia, test, etykieta w rejestrze (ledger). Stan weryfikacji wszystkich { "412" } możliwości: { "176" } sprawdzonych względem niezależnego wzorca zewnętrznego, { "232" } obliczonych na podstawie modelu, { "4" } należących do partnera
+
+# attr:alt
+seg-297f274cff37 = Jeden otwarty silnik w centrum, kshana { $version }, z typowanym rozdziałem na { "75" } rodzajów; wokół niego wiersz poleceń, biblioteka Rust, Python, WebAssembly i Kshana Studio, serwer MCP, obraz Docker i wtyczka JetBrains
+
+# text
+seg-2a0c0ee20fdb = Cały silnik jest darmowy na licencji AGPL-3.0. Gdy program potrzebuje czegoś więcej niż otwarty silnik, są dwie drogi i każda zaczyna się od wiadomości do Ashforde® OÜ (<a1>contact@ashforde.org</a1>): studium na zamówienie, czyli studium odporności PNT Twojego systemu klasy MODELLED, wykonane za Ciebie otwartym silnikiem, albo partnerstwo, czyli wspólna praca nad danymi, sprzętem lub badaniami, które otwarty silnik może sprawdzić. Nie ma cen; zobacz <a2>Współpracuj z nami</a2>.

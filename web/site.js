@@ -372,9 +372,9 @@
     { get t() { return t("js-site-action-launch", "Launch { $name }", { name: (window.KSITE && window.KSITE.studio) || "Kshana Studio" }); }, h: "/studio/", k: "Action" },
     { get t() { return t("js-site-action-theme", "Switch light or dark theme"); }, a: function () { themeBtn && themeBtn.click(); }, k: "Action" },
     { get t() { return t("js-site-action-copy-install", "Copy: cargo install kshana"); }, a: function () { copyText("cargo install kshana"); }, k: "Action" },
-    { get t() { return t("js-site-action-pro-eval", "Request a Kshana Pro evaluation"); }, h: "mailto:contact@ashforde.org?subject=Kshana%20Pro%20evaluation", k: "Action" },
+    { get t() { return t("js-site-action-partnership", "Propose a partnership"); }, h: "mailto:contact@ashforde.org?subject=Kshana%20partnership", k: "Action" },
     { get t() { return t("js-site-action-licence", "Talk to us about a commercial licence"); }, h: "mailto:contact@ashforde.org?subject=Kshana%20commercial%20licence", k: "Action" },
-    { get t() { return t("js-site-action-study", "Request a study"); }, h: "mailto:contact@ashforde.org?subject=Kshana%20study%20request", k: "Action" }
+    { get t() { return t("js-site-action-study", "Request a study"); }, h: "mailto:contact@ashforde.org?subject=Kshana%20custom%20study", k: "Action" }
   ];
   function load() {
     if (items) return Promise.resolve(items);

@@ -24,7 +24,6 @@ site-footer-benchmark = Бенчмарк
 site-footer-install = Установка
 site-footer-mcp = Сервер MCP
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · от Ashforde® OÜ · AGPL-3.0, с возможностью коммерческой лицензии
 site-footer-provenance = Каждый график построен по записанному прогону движка v{ $version } и указывает свой сценарий, начальное значение (seed) и способ воспроизведения.
 
@@ -829,11 +828,7 @@ studio-main-every-panel-and-field = Каждая панель и поле
 
 studio-main-the-advanced-view-is-the = Расширенное представление — это полная панель: все панели этого прогона рядом, все поля сценария, переборы, сравнения и собственный отчёт движка. Оно открывается на этом сценарии с вашими параметрами.
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = Запросить оценку
 
 studio-main-talk-to-us-about-a = Обсудите с нами коммерческую лицензию
 

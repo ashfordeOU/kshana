@@ -3472,9 +3472,6 @@ seg-d0566d4db829 = Nachvollziehen
 seg-1d45f4717196 = Aus dem Repository
 
 # text
-seg-ac7e1a5e344a = Pro
-
-# text
 seg-8f101c803442 = Jede Fähigkeit trägt <s1>ihren Nachweis.</s1>
 
 # text
@@ -3497,9 +3494,6 @@ seg-d5c32303297d = Das Register lesen
 
 # text
 seg-f6112ab2dfdf = Das Register, die Ergebnisse, der Reproduzierbarkeitsstempel und die Tests dahinter liegen alle in der offenen Engine.
-
-# text
-seg-69df15091cab = Verpackt den Nachweis in ein reproduzierbares Nachweispaket in Auditqualität für ein Prüfgremium. <a1>Siehe unten</a1>
 
 # text
 seg-9906d9824f3e = Beantwortet Ihre eigene Frage mit denselben Kennzeichnungen, keine Zertifizierung. <a1>Siehe unten</a1>
@@ -5599,9 +5593,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 seg-17ab1aee875b = Aus der Verifikationsmatrix der Engine erzeugt und durch einen Test festgeschrieben. Scrollen Sie durch die Liste oder öffnen Sie eine Zeile für ihre Fähigkeit, ihre Referenz und ihre Tests. Die vollständige Tabelle, alle Spalten auf einmal, steht in der Dokumentation: <a1>Fähigkeitsreferenz</a1>.
 
 # text
-seg-41da0459d87a = Brauchen Sie dieses Register als revisionsfestes, reproduzierbares Nachweispaket für ein Prüfgremium? <a1>Kshana Pro packt es zusammen</a1>.
-
-# text
 seg-72a49f4a8a52 = Standardmäßig reproduzierbar
 
 # text
@@ -5678,21 +5669,6 @@ seg-4f2bf101ab05 = { "18" } Normen und Formate, die die Engine implementiert. Ei
 
 # attr:aria-label, text
 seg-4dbf9694677e = Wenn eine Prüfung mehr braucht
-
-# text
-seg-481e625b04be = Dieselbe Evidenz, verpackt oder für Sie erledigt.
-
-# text
-seg-d2c76b1353a9 = Die Engine und alles oben Genannte bleiben frei. Zwei kostenpflichtige Wege bauen darauf auf, unter Vertrag.
-
-# text
-seg-1e1e6d431868 = Kshana Pro: ein Missionsdossier und ein Nachweispaket
-
-# text
-seg-20582558a93f = Kshana Pro packt die Evidenz zusammen, die ein Prüf- oder Beschaffungsgremium verlangt, reproduzierbar. Worauf es aufbaut: dieses Register, in dem jede Fähigkeit ihre Referenz und ihren Test nennt, und der Stempel, den jedes Ergebnis trägt. Mit einem Befehl prüft ein Missionsdossier jede Anforderung gegen reale Läufe und schreibt eine Verifikationsmatrix mit ihren offenen Punkten und ein PDF (Portable Document Format).
-
-# text
-seg-1c8effb9400a = Ein echtes Dossier ansehen
 
 # text
 seg-c24f4ecd4d42 = Eine individuelle Studie: Ihre Frage, beantwortet
@@ -6055,9 +6031,6 @@ seg-24ff0a7466d6 = BibTeX
 seg-4d866b62d4f7 = Mengeninklusion: Das Verhältnis von Störer zu Signal geht als einheitlicher Dezibel-Versatz ein, sodass die erfasste Menge bei höherer Sendeleistung die Menge bei niedrigerer enthält und der Anteil nur steigen kann -- eine Eigenschaft, die das Airy-Muster in Strahlbreite oder Höhe NICHT liefert, wo die erfasste Region in Ringe zerfällt und der Anteil echt nicht monoton ist. Keine veröffentlichte Tabelle gibt den erfassten Scheibenanteil eines Mond-Orbitalsenders gegenüber Höhe und Strahlbreite an, daher gibt es nichts Externes, gegen das diese Zellen geprüft werden könnten; das darunterliegende Muster ist separat gegen veröffentlichte Bessel-Werte validiert und behält seine eigene Zeile
 
 # text
-seg-5af3d58e83fa = <b>Mit Pro:</b> ein <b>Missionsdossier</b> prüft jede Anforderung gegen echte Läufe und führt diese Bezeichnungen in seiner Verifikationsmatrix: Eine Anforderung, die auf der Basis MODELLED oder PARTNER erfüllt ist, wird markiert. <a1>Ein echtes Dossier ansehen</a1>
-
-# text
 seg-76da58fe670a = Keine externe Referenz: Das Paket verknüpft Hashes und eine Bewertung des Empfängerprotokolls (MODELLED), geprüft an synthetischen Daten (die exportierten NMEA-Daten eines mitgelieferten Szenarios, behandelt als Protokoll des Empfängers). Ein Laborlauf wird nicht behauptet
 
 # text
@@ -6092,9 +6065,6 @@ seg-417a52c9c154 = PDF
 
 # text
 seg-b366150de755 = Studie anfragen
-
-# text
-seg-6d3d0f8c9b7c = Pro-Evaluierung anfragen
 
 # text
 seg-71fadc5b5a0b = Mondnavigation
@@ -6281,3 +6251,21 @@ seg-c321a2dafd3e = Alle { "412" }
 seg-bc4726a0baf1 = Modelliert { "232" }
 
 seg-40e80b22723c = Validierungsregister, { "412" } Zeilen, scrollbar
+
+# text
+seg-4915d6a4e775 = Partnerschaft
+
+# text
+seg-44895841a3fe = Partnerschaft vorschlagen
+
+# text
+seg-d1397785f2cd = Dieselben Nachweise, für Sie erstellt oder gemeinsam vorangebracht.
+
+# text
+seg-d054810dd301 = Die Engine und alles darüber bleiben kostenlos. Zwei Wege bauen darauf auf, und jeder beginnt mit einer Nachricht.
+
+# text
+seg-8f03d481b909 = Eine Partnerschaft: eine Referenz, die dem Register fehlt
+
+# text
+seg-fb7eb4fc290a = Forschungspartner bringen eine unabhängige Referenz ein, die eine MODELLED-Zeile in Richtung VALIDATED bringen kann, oder ein Szenario, das die Engine abdecken sollte. Hardwarepartner verantworten die als PARTNER gekennzeichneten Zeilen; für diese hat Kshana keine Referenz.

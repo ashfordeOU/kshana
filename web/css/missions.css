@@ -43,7 +43,6 @@
 .mx-ed li{display:flex;align-items:center;gap:8px;min-width:0}
 .mx-tag{display:inline-flex;align-items:center;font:500 10.5px/1 var(--mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:6px;border:1px solid color-mix(in oklab,currentColor 45%,transparent);white-space:nowrap}
 .mx-tag.t-free{color:var(--lime)}
-.mx-tag.t-pro{color:var(--magenta)}
 .mx-tag.t-custom{color:var(--cyan)}
 
 .mh-matrix{padding:0;overflow:hidden;min-width:0}
@@ -154,7 +153,6 @@ a.sc:hover,a.sc:focus-visible{border-color:color-mix(in oklab,var(--c) 55%,trans
 .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;align-content:start}
 .tier{display:flex;flex-direction:column;gap:5px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel-2)}
 .tier span{font:500 10px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--lime)}
-.tier.pro span{color:var(--magenta)}
 .tier.custom span{color:var(--cyan)}
 .tier p{font-size:12.5px;line-height:1.45;color:var(--ink-2)}
 .tier-mail{margin-top:auto;font:500 12px/1.2 var(--mono);color:var(--cyan);text-decoration:none}
@@ -473,7 +471,6 @@ a.sc:hover,a.sc:focus-visible{border-color:color-mix(in oklab,var(--c) 55%,trans
 .ow-hud span{text-shadow:none}
 .ro .l{white-space:normal;overflow:visible;text-overflow:clip;min-height:2.6em}
 /* three tiers in two columns: the third takes the whole row instead of leaving a hole beside it */
-.tiers:has(.tier.pro) .tier.custom{grid-column:1/-1}
 /* phones: the failure-mode columns keep their names (set vertically) instead of colour dots alone */
 @media (max-width:560px){
   .mm-t thead th{font-size:9px;letter-spacing:.04em;writing-mode:vertical-rl;transform:rotate(180deg);text-align:start;vertical-align:bottom;padding:6px 0 0;height:auto}
@@ -481,7 +478,3 @@ a.sc:hover,a.sc:focus-visible{border-color:color-mix(in oklab,var(--c) 55%,trans
   .ow-hud{inset-inline-end:10px;flex-direction:row;flex-wrap:wrap;gap:4px 10px;padding:6px 8px;font-size:9px}
 }
 
-/* "With Pro" line: the same quiet note as on Capabilities (capabilities.css), linking the matching Editions section */
-.pro-note{margin-top:14px;padding:11px 14px;border-radius:12px;border:1px solid color-mix(in oklab,var(--magenta) 32%,transparent);background:var(--magenta-soft);font-size:14px;line-height:1.5;color:var(--ink-2)}
-.pro-note b{color:var(--ink)}
-.pro-note a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:2px}

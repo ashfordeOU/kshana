@@ -3812,9 +3812,6 @@ seg-1688bf9f0fec = <b>Oito literais de vírgula flutuante reagrupados</b> em <c1
 seg-81fd160937db = Doze novos tipos de cenário e três novas formas de ler uma execução. O motor passa a abranger o espetro de radiofrequência, todo o sistema solar, constelações em torno de qualquer corpo, campanhas que encadeiam cenários numa só missão e posicionamento, navegação e temporização (PNT) a partir da órbita terrestre baixa (LEO), do sinal à solução de posição. Cada execução pode também ser escrita como uma animação, um relatório completo e um conjunto de ficheiros de interoperabilidade para outras ferramentas.
 
 # text
-seg-118be64d7cb2 = Em torno do motor: um kshana.dev redesenhado (um site de várias páginas e um novo painel Kshana Studio que executa todas as capacidades no navegador), um README reescrito, catorze ferramentas no servidor do Model Context Protocol (MCP), uma compilação para navegador que dá os mesmos números que a nativa e uma página pública para o Kshana Pro.
-
-# text
 seg-ea31356bc17d = Ficheiros de cenário (mais um manifesto de conjunto)
 
 # text
@@ -4900,13 +4897,6 @@ seg-9fa1c542332b = <b>Kshana Studio, um painel para cada capacidade.</b> O Studi
 seg-dcf2788bb430 = <b>Investigação e citação.</b> A página Evidence lista os cinco artigos do Kshana no arXiv ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } e { "2607.06212" }), cada um com um resumo, um valor calculado por este motor, o comando que o reproduz, uma ligação para o Studio e BibTeX, ao lado de como citar o software. O README ganha a mesma secção Research.
 
 # text
-seg-fab395bab130 = Uma página pública para o Kshana Pro.
-
-# text
-# c1: docs/PRO.md
-seg-167a59e94101 = <c1/> e a página Editions do site dizem o que a camada proprietária Pro acrescenta sobre o mesmo motor (otimizador de projeto, incerteza e sensibilidade, dossiê de missão, vigilância de campanha, coexistência de espetro, serviço de tarefas nas instalações, rastreabilidade de requisitos), o que cada uma produz e o que não faz. Todos os valores do Pro que o site mostra estão indicados nessa página pública. O Pro não acrescenta nenhum modelo físico, e o motor aberto continua inteiro e gratuito.
-
-# text
 # c1: tools/gen_readme_assets.py
 # c2: tools/capture_studio_shots.mjs
 # c3: docs/
@@ -4920,11 +4910,6 @@ seg-f57f0a610943 = <b>Um README reescrito.</b> Secções curtas, uma imagem por 
 # c5: OracleKind::modelled_reason()
 # c6: docs/MODELLED-RATIONALE.md
 seg-e06522ca762e = <b><c1/> é agora o relatório avançado de execução</b> descrito em Adicionado, e a linha <c2/> da CLI nomeia também <c3/>. O relatório de uma página com pontuação que ele substituiu mantém-se inalterado como <c4/>, que as ligações Python e WebAssembly continuam a devolver. <c5/> expõe a frase que <c6/> imprime para cada linha MODELLED; esse documento está inalterado.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-77a6f35c5c9a = <b>O README diz em que se baseia o Kshana Pro.</b> A secção Editions e a linha do Kshana Pro em "Support & professional services" indicam agora o que as ferramentas de engenharia de sistemas baseada em modelos (MBSE) e de programa do Pro fazem e quais das saídas publicadas do motor aberto leem (o <c1/> e o <c2/> de cada execução, o ficheiro do cenário, o esquema de unidades dos campos e as etiquetas da matriz de verificação), e em que assentam no motor aberto os gémeos digitais de relógios, os estudos de compromisso e os pacotes de evidências. Apenas redação: nenhuma saída do motor nem número publicado muda.
 
 # text
 # c1: navsignal::Modulation
@@ -8773,3 +8758,6 @@ seg-39ea22780266 = <b>O que custou.</b> O nome de um commit é um hash sobre a s
 seg-946f34f3aeca = <c1/> { "0.26.0" } no crates.io — <c2/> regista <c3/>
 
 seg-dd0c2acd6a93 = Não existe nenhuma reparação que faça <c1/> nomear o commit reescrito: essa cadeia <em>é</em> a ascendência antiga, e a única forma de a resolver é manter publicado o histórico anterior à reescrita, o que restauraria a autoria que a reescrita removeu. A proveniência da { "0.26.0" } passa, portanto, pela etiqueta e não pelo sha1 registado — e a etiqueta entrega os mesmos bytes a partir dos quais o crate foi construído. A versão seguinte regista um commit válido, sem necessidade de qualquer ação.
+
+# text
+seg-34ecd1c99c52 = Em torno do motor: um kshana.dev redesenhado (um site de várias páginas e um novo painel Kshana Studio que executa todas as capacidades no navegador), um README reescrito, catorze ferramentas no servidor do Model Context Protocol (MCP), uma versão para navegador que dá os mesmos números que a nativa.

@@ -29,7 +29,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-3F4B67?style=flat-square&labelColor=0A1226" height="18" alt="Lisens: AGPL-3.0-only"></a>
   <br>
   <a href="https://doi.org/10.5281/zenodo.20528627"><img src="https://img.shields.io/badge/DOI-zenodo.20528627-7E4B00?style=flat-square&labelColor=0A1226" height="18" alt="DOI 10.5281/zenodo.20528627, Zenodo-konseptposten for alle utgivelser"></a>
-  <a href="#editions"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="En kommersiell lisens er tilgjengelig fra Ashforde® OÜ, se Utgaver"></a>
+  <a href="#work-with-us"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="En kommersiell lisens er tilgjengelig fra Ashforde® OÜ, se Jobb med oss"></a>
   <a href="https://crates.io/crates/kshana"><img src="https://img.shields.io/crates/v/kshana?label=crates.io&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana på crates.io, den gjeldende publiserte versjonen"></a>
   <a href="https://pypi.org/project/kshana/"><img src="https://img.shields.io/pypi/v/kshana?label=PyPI&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana på PyPI, den gjeldende publiserte versjonen"></a>
   <a href="https://www.npmjs.com/package/kshana"><img src="https://img.shields.io/npm/v/kshana?label=npm&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana på npm, den gjeldende publiserte versjonen"></a>
@@ -86,7 +86,7 @@
 - [Slik fungerer en kjøring](#how-a-run-works), [Oppdrag](#missions)
 - [Evidens](#evidence): registeret, [funksjonsdomener](#capability-domains)
 - [Installasjon](#install), [Arkitektur](#architecture) (og [diagrammene](#diagrams)), [AI-assistent](#ai-assistant)
-- [Utgaver](#editions), [Forskning](#research), [Siter](#cite), [Lisens](#licence)
+- [Jobb med oss](#work-with-us), [Forskning](#research), [Siter](#cite), [Lisens](#licence)
 - [Referanse](#reference): bruk, scenarioformat, utdata, repositoriets oppbygning, FAQ, feilsøking, versjonering, veikart, bidrag, dokumentasjon
 
 </details>
@@ -603,13 +603,7 @@ Kildekoden til Studio og byggenotatene står i [`web/README.md`](web/README.md).
 
 Resten av [kshana.dev](https://kshana.dev) er bygget fra dette repositoriets egne filer og
 motorkjøringer: oppdrag, funksjoner, evidensregisteret, den publiserte forskningen og
-utgavene.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/site/site-strip-dark.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/site/site-strip-light.jpg">
-  <img src="docs/assets/readme/site/site-strip-light.jpg" alt="Tre sider av kshana.dev side om side. Forsidens toppfelt: navnelinjen Kshana · क्षण · the precise instant over overskriften Rehearse the minute GNSS goes dark, med oppdragskonsollen fra en ekte kjøring av motoren v0.40.0 (en globus og tre live-diagrammer: klokkens tidsfeil, bærebølge-til-støy-tetthet og beskyttelsesnivå). Evidens, publisert forskning: de seks arXiv-artiklene bygget på den åpne motoren, den nyeste med en figur fra motoren. Utgaver, Kshana Pro, den samme motoren, forsterket: Free kjører ett scenario, Pro besvarer programmets spørsmål." width="100%">
-</picture>
+hvordan du kan jobbe med oss.
 
 <a id="capabilities"></a>
 ## Funksjoner
@@ -888,7 +882,7 @@ manøvrer / banebestemmelse, men er ytelsessimuleringslaget
 *over* GMAT (General Mission Analysis Tool)/Orekit, ikke en erstatning). Å eie dette omfanget er bevisst. Hvis du trenger feilbudsjetter for kaldatom-
 interferometre fra grunnprinsipper (f.eks. på CARIOQA-PMP-nivå — Cold Atom Rubidium Interferometry
 in Orbit for Quantum Accelerometry, Pathfinder Mission Preparation — eller validering i X-37B-stil), se
-P2-veikartet og [ta kontakt](#support--professional-services) for å samarbeide.
+P2-veikartet og [ta kontakt](#work-with-us) for å samarbeide.
 
 </details>
 
@@ -1256,13 +1250,12 @@ console.log(summary(toml));
 
 Én åpen motor står i sentrum, og hvert grensesnitt kjører den: kommandolinjen, Rust-
 biblioteket, Python, WebAssembly og Kshana Studio, MCP-serveren, Docker-imaget og
-JetBrains-utvidelsen. Den samme scenariofilen gir de samme bytene på hver. Kshana Pro ligger
-på toppen som et separat overlag som avhenger av motoren og aldri forgrener den.
+JetBrains-utvidelsen. Den samme scenariofilen gir de samme bytene på hver.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/architecture-light.svg">
-  <img src="docs/assets/readme/architecture-light.svg" alt="Kshanas arkitektur: én åpen motor i sentrum, kshana 0.40.0 under AGPL-3.0, med api::run_toml, en typet fordeling over hver type, og verifikasjonsregisteret med 413 funksjoner (176 VALIDATED, 233 MODELLED, 4 PARTNER). Rundt den kjører hvert grensesnitt den samme motoren: Kommandolinje (cargo install kshana); Rust-bibliotek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-server (cargo install kshana-mcp); Docker-image (ghcr.io/ashfordeou/kshana-mcp); JetBrains-utvidelse (Marketplace: &quot;Kshana&quot;). Under den Kshana Pro, et proprietært overlag som avhenger av den åpne motoren som et bibliotek og aldri forgrener den, og som ikke legger til noen fysisk modell." width="100%">
+  <img src="docs/assets/readme/architecture-light.svg" alt="Kshanas arkitektur: én åpen motor i sentrum, kshana 0.40.0 under AGPL-3.0, med api::run_toml, en typet fordeling over hver type, og verifikasjonsregisteret med 413 funksjoner (176 VALIDATED, 233 MODELLED, 4 PARTNER). Rundt den kjører hvert grensesnitt den samme motoren: Kommandolinje (cargo install kshana); Rust-bibliotek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-server (cargo install kshana-mcp); Docker-image (ghcr.io/ashfordeou/kshana-mcp); JetBrains-utvidelse (Marketplace: &quot;Kshana&quot;)." width="100%">
 </picture>
 
 <details>
@@ -1495,112 +1488,30 @@ i det offisielle MCP-registeret som `io.github.ashfordeOU/kshana-mcp`.
 
 </details>
 
-<a id="editions"></a>
-## Utgaver
+<a id="work-with-us"></a>
+## Jobb med oss
 
-Hele motoren er gratis. Kshana Pro og skreddersydde studier er for programmer som trenger mer,
-og hver betalt vei starter med en melding: det står ingen priser her.
+Hele motoren er gratis: alle 93 scenariotyper, uten funksjonssperre, under AGPL-3.0.
+Når et program trenger mer enn den åpne motoren, finnes det to veier, og hver begynner
+med en melding. Det finnes ingen priser her.
 
-| | Gratis | Kshana Pro | Skreddersydd studie |
+| | Gratis | Skreddersydd studie | Partnerskap |
 |---|---|---|---|
-| Hva det er | hele den åpne motoren, alle 92 scenariotyper, ingen funksjonssperre | et proprietært overlag på den samme motoren, under kontrakt | en MODELLED studie av PNT-robustheten til systemet ditt, utført for deg |
-| Lisens | AGPL-3.0 (GNU Affero General Public License, versjon 3), eller en kommersiell lisens | proprietær | kontrakt |
-| Slik starter du | [installer](#install) eller åpne [kshana.dev](https://kshana.dev) | [be om en Pro-evaluering](mailto:contact@ashforde.org?subject=Kshana%20Pro%20evaluation) | [be om en studie](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) |
+| Hva det er | hele den åpne motoren | en MODELLED studie av PNT-robustheten til systemet ditt, gjort for deg med den åpne motoren | felles arbeid med data, maskinvare eller forskning som den åpne motoren kan kontrollere |
+| Lisens | AGPL-3.0, eller en kommersiell lisens | kontrakt | avtale |
+| Slik begynner du | [installer](#install) eller åpne [kshana.dev](https://kshana.dev) | [be om en studie](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) | [foreslå et partnerskap](mailto:contact@ashforde.org?subject=Kshana%20partnership) |
 
-Hva Pro er, med ordene i [`docs/PRO.md`](docs/PRO.md):
+**Skreddersydde studier.** Vi modellerer systemet, trusselen og oppdraget ditt med den åpne motoren og
+leverer scenariofilene, resultatene og en skriftlig rapport. Hvert tall kan kjøres på nytt
+fra filene du mottar. En studie er MODELLED analyse; den er ikke en sertifisering.
 
-> **Et strengt overmengde av åpne Kshana.** Pro avhenger av den åpne motoren som et bibliotek og
-> forgrener den aldri. Hver åpen scenariotype kjører uendret i Pro, og et åpent scenario kjører
-> i Pro uten noen lisens i det hele tatt.
->
-> **Ingen ny fysikk.** Pro legger ikke til noen fysisk modell og endrer ingen. Hvert Pro-tall kommer
-> fra kjøringer av den åpne motoren, så et Pro-tall er like pålitelig som den åpne scenariotypen
-> det kom fra, og aldri mer.
-
-Pro besvarer et programs neste spørsmål: hvilket design som skal fly (en designoptimerer og dens
-Pareto-front), hvor sikkert svaret er (usikkerhet og sensitivitet), og om oppdraget
-oppfyller kravene sine (en oppdragsmappe, sporbarhet av krav, avveiningsstudier, en
-regresjonskontroll av scenarioer, digitale tvillinger av klokker, en studiemappe og en lokal
-tjeneste). Den overvåker også en kampanje av tall og får en pipeline til å feile når ett blir verre,
-tester kandidater til signalplaner mot de åpne satellittnavigasjonssignalene i begge
-retninger (spektral sameksistens), og setter studier i kø i en lokal jobbtjeneste med et
-hashkjedet leveringsregister. Hver av dem er beskrevet, med hva den produserer og hva den ikke gjør, i
-[`docs/PRO.md`](docs/PRO.md). Ingenting Pro produserer er en sertifisering, og en skreddersydd studie er
-heller ikke en sertifisering.
-
-<details>
-<summary>Hva Kshana Pro leser fra den åpne motoren, og støtte fra Ashforde® OÜ</summary>
-
-<br>
-
-**Hva Kshana Pro bygger på.** Hver del av Pro arbeider ut fra den åpne motoren og lar
-den være uendret:
-
-- **Designoptimereren, usikkerhetsstudien og oppdragsmappen** kjører scenarioer i den åpne motoren
-  gjennom motorens offentlige grensesnitt og beregner hvert tall fra kjøringenes
-  resultater. Hvert resultat beholder nivået VALIDATED, MODELLED eller PARTNER som den åpne motoren ga
-  hvert tall, aldri et høyere.
-- **Digitale tvillinger av klokker** bruker den åpne motorens klokkemodell og dens estimator for Allan-avvik:
-  en tvilling kalibreres til enhetens publiserte Allan-budsjett, og kontrolleres deretter ved å
-  estimere tvillingens Allan-avvik med den åpne estimatoren.
-- **Avveiningsstudier** kjører hvert arkitekturalternativ som et scenario i den åpne motoren, uendret,
-  og rangerer alternativene etter et ytelsestall lest fra hver kjørings resultat.
-- **Kampanjeovervåking** leser tallene sine fra resultatene av kjøringer i den åpne motoren av
-  scenarioene i en pakke, og sammenligner dem med den forrige beståtte kjøringen.
-- **Spektral sameksistens** leser hvert fysiske tall fra kjøringer i den åpne motoren av
-  typene `leo-signal` og `constellation-design`, og legger bare til summen over satellittene
-  i sikte og rangeringen av planene.
-- **Den lokale jobbtjenesten** kjører åpne scenarioer og Pro-scenarioer gjennom den samme motoren og
-  lagrer hvert resultat slik kjøringen returnerte det.
-- **Bevispakker** registrerer, for hver kjøring, scenariohashen som den åpne motoren stempler på
-  resultatet sitt, slik at et tall i en pakke kan reproduseres ved å kjøre scenarioet på nytt.
-- **Verktøy for systemteknikk og programmer.** Kshana Pros verktøy for modellbasert
-  systemteknikk (MBSE) og programmer kontrollerer et programs krav
-  mot kjøringer av den åpne motoren: det importerer krav som kommaseparerte verdier
-  (CSV), eller som en dokumentert delmengde av Requirements Interchange Format (ReqIF) eller av
-  tekst i Systems Modeling Language versjon 2 (SysML v2), evaluerer hvert akseptanse-
-  kriterium, med enheten sin, mot verdiene en kjøring skrev, og produserer en verifikasjons-
-  kryssreferansematrise (VCRM), en SysML v2-modell, en rapport om endringspåvirkning og en frakoblet
-  bevispakke. Det kjører ingenting på nytt og beregner ingenting på nytt, og leser bare det den åpne motoren
-  publiserer: hver kjørings `result.json` (feltene et kriterium nevner, enhetene deres,
-  reproduserbarhetsstempelet med scenariohash, seed, motorversjon og skjemaversjon, og
-  kjøringens merkelapp og tallnivåer), dens `report.json` (type, reproduserbarhetsoppføring og
-  funksjonsmerkelapper), scenariofilen (hash, type, seed og parametere),
-  skjemaet for feltenheter (hvert felts enhet, proveniens og evidensnivå) og
-  verifikasjonsmatrisen (hver funksjons merkelapp VALIDATED, MODELLED eller PARTNER).
-
-<a id="support--professional-services"></a>
-### Støtte og profesjonelle tjenester
-
-Kshana er gratis og åpen kildekode under AGPL-3.0 og **profesjonelt utviklet og
-vedlikeholdt av Ashforde® OÜ** (Estland). Den åpne motoren er komplett og brukbar
-alene. For organisasjoner som trenger mer, tilbyr Ashforde® OÜ:
-
-- **Kommersiell støtte og integrasjon** — innbygging av Kshana i verktøykjeden din, skreddersydde
-  scenarioer og prioriterte rettelser.
-- **Skreddersydde sensormodeller** — kalibrert til maskinvaren din, inkludert eksportsensitive
-  robusthetsmodeller vedlikeholdt i et privat overlag.
-- **Kshana Pro** — proprietære verktøy for modellbasert systemteknikk (MBSE) og programmer
-  som kontrollerer et programs krav mot kjøringer av den åpne motoren og
-  produserer en verifikasjons-kryssreferansematrise (VCRM), en modell i Systems Modeling Language
-  versjon 2 (SysML v2), en rapport om endringspåvirkning og en frakoblet bevispakke. Det
-  kjører ingenting på nytt og leser bare motorens publiserte utdata: hver kjørings `result.json`
-  og `report.json`, scenariofilen, skjemaet for feltenheter og
-  verifikasjonsmatrisens merkelapper (hele listen står under [Utgaver](#editions)).
-- **Kshana Pro-verktøy for design, usikkerhet og oppdrag** — Pareto-fronten for et design-
-  rom, usikkerhet og sensitivitet over tusenvis av kjøringer, og en oppdragsmappe
-  med én kommando med en verifikasjonsmatrise og en PDF; se [`docs/PRO.md`](docs/PRO.md).
-- **Kshana Pro kampanjeovervåking, spektral sameksistens og jobbtjeneste** — en pipeline som
-  feiler når et overvåket tall blir verre, signalplaner testet mot de åpne
-  satellittnavigasjonssignalene i begge retninger, og en lokal jobbkø med et
-  hashkjedet leveringsregister; se [`docs/PRO.md`](docs/PRO.md).
-- **Opplæring og rådgivning** i ytelsesanalyse av kvante-/klassisk PNT.
-
-Dette er open-core-modellen: motoren er, og forblir, åpent lisensiert; virksomheten
-som bærer den, er ekspertise, støtte og de proprietære utvidelsene — ikke lisensavgifter.
-Kontakt **contact@ashforde.org** · [ashforde.org](https://ashforde.org).
-
-</details>
+**Partnerskap.**
+- **Datapartnere** deler opptak eller målinger; `kshana partner check` kontrollerer
+  formatet på en innsending og skårer ingenting ([`docs/PARTNER-DATA.md`](docs/PARTNER-DATA.md)).
+- **Maskinvarepartnere** eier funksjonene merket PARTNER i verifikasjonsmatrisen;
+  Kshana har ingen uavhengig referanse for disse radene.
+- **Forskningspartnere** bringer en uavhengig referanse som kan flytte en MODELLED rad mot
+  VALIDATED, eller et scenario motoren bør dekke.
 
 <a id="research"></a>
 ## Forskning
@@ -2268,7 +2179,7 @@ AGPLs copyleft (særlig: hvis du endrer Kshana og tilbyr det over et nettverk, m
 tilby disse brukerne den endrede kildekoden din). Hvis det ikke passer deg — f.eks. hvis du må
 bygge Kshana inn i et proprietært produkt eller drive en lukket nettverkstjeneste — er en kommersiell
 lisens tilgjengelig fra Ashforde® OÜ; se [`LICENSING.md`](LICENSING.md) og
-[Støtte](#support--professional-services).
+[Jobb med oss](#work-with-us).
 
 </details>
 
@@ -2409,7 +2320,6 @@ oppføring for hver endring som er synlig for brukeren. Deltakelse styres av vå
 | [Reproduserbarhet og proveniens](docs/REPRODUCIBILITY.md) | gjennomlesere / pakkere | garantier for determinisme, festing til gylne filer, SBOM (programvarestykkliste), byggeproveniens |
 | [Plattformtagger for wheels](docs/WHEEL_TAGS.md) | pakkere | abi3-matrisen for Python-wheels — hvilken plattformtag `pip install kshana` løser opp |
 | [Posisjonering](docs/POSITIONING.md) | evaluerere | hvor Kshana står mot RTKLIB/gLAB (komplementært), og nettlesernivået uten installasjon |
-| [Kshana Pro](docs/PRO.md) | evaluerere / programledere | hva det proprietære Pro-overlaget legger til over den samme motoren: designoptimerer, usikkerhet og sensitivitet, oppdragsmappe, kampanjeovervåking, spektral sameksistens, lokal jobbtjeneste, sporbarhet av krav; hva hver produserer og hva den ikke gjør |
 | [Teknisk rapport](paper/kshana-technical-report.md) · [JOSS-artikkel](paper/paper.md) | gjennomlesere / siterende / evaluerere | den fulle utvidede forskningsartikkelen — arkitektur, modeller per domene, validering, casestudier og begrensninger — pluss den konsise innsendingen til JOSS (Journal of Open Source Software) |
 | [SGP4-validering](docs/SGP4-VALIDATION.md) | gjennomlesere / siterende | samsvar med referansen AIAA 2006-6753 (666 tilstander, ~4 mm) **og** en direkte sammenligning mot den uavhengige `sgp4`-craten (enige til under en mikrometer / 4.12 mm) |
 | [Validering av kraftmodell](docs/AGENCY-ORBIT-VALIDATION.md) | gjennomlesere / siterende | motoren med fulle krefter (`src/precise_od.rs`) tilpasset byråenes efemerider — metodikk og validerte residualer |

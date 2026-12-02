@@ -52,12 +52,6 @@ seg-ea7fba14ee58 = Free core
 seg-f6112ab2dfdf = The ledger, the results, the reproducibility stamp and the tests behind them are all in the open engine.
 
 # text
-seg-ac7e1a5e344a = Pro
-
-# text
-seg-69df15091cab = Packages the evidence into an audit-grade, reproducible evidence pack for a review board. <a1>See below</a1>
-
-# text
 seg-a613a7447e3f = Custom study
 
 # text
@@ -1560,9 +1554,6 @@ seg-7091847e1c77 = A published model or a documented modelling choice, internall
 
 # text
 seg-1d17589ad647 = Spacecraft bus engineering, navigation payload and antenna hardware, quantum payload hardware, and flight-hardware product assurance. Kshana claims none of them; a partner owns them.
-
-# text
-seg-5af3d58e83fa = <b>With Pro:</b> a <b>mission dossier</b> checks every requirement against real runs and keeps these labels in its verification matrix: a requirement met on a MODELLED or PARTNER basis is flagged. <a1>See a real dossier</a1>
 
 # attr:aria-label, text
 seg-400016e22379 = Validation ledger
@@ -6275,9 +6266,6 @@ seg-6cb4a75cb2f0 = Nothing matches that filter.
 seg-17ab1aee875b = Generated from the engine's verification matrix and pinned by a test. Scroll the list, or open a row for its capability, oracle and tests. The full table, every column at once, is in the docs: <a1>Capability reference</a1>.
 
 # text
-seg-41da0459d87a = Need this ledger as an audit-grade, reproducible evidence pack for a review board? <a1>Kshana Pro packages it</a1>.
-
-# text
 seg-72a49f4a8a52 = Reproducible by default
 
 # text
@@ -6555,22 +6543,10 @@ seg-4fa26d67951e = EASA guidance for aviation, mapped by clause number
 seg-4dbf9694677e = When a review needs more
 
 # text
-seg-481e625b04be = Same evidence, packaged or done for you.
+seg-d1397785f2cd = Same evidence, done for you or moved forward together.
 
 # text
-seg-d2c76b1353a9 = The engine and everything above stay free. Two paid routes build on them, under contract.
-
-# text
-seg-1e1e6d431868 = Kshana Pro: a mission dossier and an evidence pack
-
-# text
-seg-20582558a93f = Kshana Pro packages the evidence a review or procurement board asks for, reproducibly. What it builds on: this ledger, where every capability names its oracle and its test, and the stamp every result carries. In one command, a mission dossier checks every requirement against real runs and writes a verification matrix with its open items and a PDF (Portable Document Format).
-
-# text
-seg-6d3d0f8c9b7c = Request a Pro evaluation
-
-# text
-seg-1c8effb9400a = See a real dossier
+seg-d054810dd301 = The engine and everything above stay free. Two routes build on them, and each starts with a message.
 
 # text
 seg-c24f4ecd4d42 = A custom study: your question, answered
@@ -6583,6 +6559,18 @@ seg-b366150de755 = Request a study
 
 # text
 seg-6df96ca25c68 = Why and who it is for
+
+# text
+seg-4915d6a4e775 = Partnership
+
+# text
+seg-8f03d481b909 = A partnership: an oracle the ledger does not have
+
+# text
+seg-fb7eb4fc290a = Research partners bring an independent oracle that can move a MODELLED row toward VALIDATED, or a scenario the engine should cover. Hardware partners own the rows labelled PARTNER; Kshana holds no oracle for those.
+
+# text
+seg-44895841a3fe = Propose a partnership
 
 # text
 seg-1aff28e3a49a = Compare methods on the same logs.

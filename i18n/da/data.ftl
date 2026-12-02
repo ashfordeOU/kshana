@@ -1158,8 +1158,6 @@ dat-c369496b9023 = Cursor (ét klik)
 
 dat-b8bdd8b894a0 = Cursor-brugere
 
-dat-6811a4880649 = Skræddersyet arbejde og studier
-
 dat-d952e3662eb5 = Detektionsforsinkelse og ARL for CUSUM-ændringsdetektion
 
 dat-c6597b7a006c = CW-tone på L1
@@ -1319,8 +1317,6 @@ dat-252abe5c1b08 = EASA-vejledning om GNSS-interferens for luftfart: hvad Kshana
 dat-b6fd1a171082 = EASA's Safety Information Bulletin er informativt, ikke obligatorisk, og rettet til myndigheder, luft…
 
 dat-4e0e57ddc8bb = Økosystem og parathed (følges ærligt, ikke en kodekapacitet)
-
-dat-cfd58acc63bb = Udgaver: gratis og Pro
 
 dat-865e3b207760 = Effektiv arkitektonisk diversitet = invers-Simpson- / Hill-orden-2-tallet 1/Σpᵢ² over kildekvaliteter pr. uafhængighedsgruppe (diversitetsleddet i resiliensscoren)
 
@@ -2413,8 +2409,6 @@ dat-f72ee9ad542b = Kshana månens infrastrukturscenarie: od-konsistens med en ik
 dat-94631dd6553d = Kshana månens infrastrukturscenarie: od-konsistens. MODELLED; designet, inputtene og tærsklerne er
 
 dat-d81c2d0b95b9 = Kshana månens infrastrukturscenarie: rumforbindelse. MODELLED; designet, inputtene og tærsklerne er
-
-dat-b8fc6290e9b9 = Kshana Pro
 
 dat-c3cf36041fa0 = kshana receiver-trust kan for et bevægeligt fartøj score et levende tillidstal fra 0 til 100 for hver positionsbestemmelse, ud fra…
 
@@ -3757,9 +3751,6 @@ dat-a679afae78ab = Demonstrator for envejs-linkbudget (kommunikation og linkbudg
 
 # data/search.json
 dat-54784c3151cf = Envejs-linkbudget over CCSDS { "401" } / DSN 810-005-linkligningen: fri-rum-dæmpning, C/N₀, Eb/N₀…
-
-# data/search.json
-dat-8b2ea1b38760 = Åben kerne, Pro og skræddersyet studie
 
 # studio/channels.json
 dat-b182bb36b35f = Åbn Kshana Studio
@@ -5647,9 +5638,6 @@ dat-550979cbd512 = Opsummér, hvor meget af en rute der løber gennem forringede
 
 # data/verification-matrix.json
 dat-bd135aadc5cf = Positioner for Solen, Månen, Merkur og Venus fra DE440-kernen ved UTC-epoker (KernelEphemeris)
-
-# data/search.json
-dat-3f341bceaa0e = Support og professionelle tjenester
 
 # data/search.json
 dat-aeb9d7cea04c = Understøttede versioner
@@ -7945,3 +7933,12 @@ dat-286487acb3db = Kontroller af zenit- og antipodegeometri og den forventede si
 dat-b8b659cbbefa = Hver medfølgende scenariefil ({ "193" }), grupperet efter type, med dens vigtigste indstillinger.
 
 dat-23cef21a3ad4 = En kort missionstråd, der kører alene fra en binær fil: opsendelse og opstigning, ét rendezvous i lav jordbane, én dag af
+
+# data/search.json
+dat-393eed89bcea = Skræddersyet studie
+
+# data/search.json
+dat-2f4b45374fa5 = Gratis, skræddersyet studie, partnerskab
+
+# data/search.json
+dat-23b995a19c2b = Arbejd med os

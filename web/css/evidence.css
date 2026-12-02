@@ -16,7 +16,7 @@ section.block.ev-res{padding-top:clamp(40px,4vw,56px)}
 /* edition badges: every claim on this page says which edition it belongs to */
 .ev-ed{display:inline-flex;align-items:center;flex:none;padding:4px 8px;border-radius:7px;font:600 11px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;vertical-align:.12em}
 .ev-ed.fr{background:var(--lime-soft);color:color-mix(in oklab,var(--lime) 78%,var(--ink));box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--lime) 35%,transparent)}
-.ev-ed.pr{background:var(--magenta-soft);color:color-mix(in oklab,var(--magenta) 78%,var(--ink));box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--magenta) 35%,transparent)}
+.ev-ed.pt{background:var(--magenta-soft);color:color-mix(in oklab,var(--magenta) 78%,var(--ink));box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--magenta) 35%,transparent)}
 .ev-ed.cs{background:var(--cyan-soft);color:color-mix(in oklab,var(--cyan) 78%,var(--ink));box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--cyan) 35%,transparent)}
 .lede .ev-ed{margin-inline-end:6px}
 .ev-eds{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -239,11 +239,11 @@ section.block.ev-res{padding-top:clamp(40px,4vw,56px)}
 /* test paths as compact chips that break only at the <wbr> after "/" and "_" */
 .rp-steps code.rp-chip{display:inline;padding:1px 4px;border-radius:5px;background:var(--bg-2);font-size:12.5px;overflow-wrap:normal;word-break:normal;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
-/* ---------------- Pro and custom study */
+/* ---------------- custom study and partnership */
 .ev-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media (max-width:800px){.ev-paths{grid-template-columns:minmax(0,1fr)}}
 .ev-path{display:grid;align-content:start;justify-items:start;gap:12px;padding:22px;min-width:0}
-.ev-path.pr{border-top:3px solid var(--magenta)}
+.ev-path.pt{border-top:3px solid var(--magenta)}
 .ev-path.cs{border-top:3px solid var(--cyan)}
 .ev-path p{font-size:15px;color:var(--ink-2)}
 .ev-path-a{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:4px}
@@ -397,7 +397,3 @@ section.block.ev-res{padding-top:clamp(40px,4vw,56px)}
 @media (prefers-reduced-motion:reduce){.eh-c{transition:none}}
 @media (forced-colors:active){.eh-s.v,.eh-c.v,.eh-s.p,.eh-c.p::before{background:CanvasText}.eh-s.m,.eh-c.m{box-shadow:inset 0 0 0 2px CanvasText}.eh-c.on{box-shadow:0 0 0 3px Highlight}}
 
-/* "With Pro" line: the same quiet note as on Capabilities (capabilities.css), linking the matching Editions section */
-.pro-note{margin-top:14px;padding:11px 14px;border-radius:12px;border:1px solid color-mix(in oklab,var(--magenta) 32%,transparent);background:var(--magenta-soft);font-size:14px;line-height:1.5;color:var(--ink-2)}
-.pro-note b{color:var(--ink)}
-.pro-note a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:2px}

@@ -141,9 +141,6 @@ seg-26c2c51a2409 = Hier eingefügte Two-Line-Element-Sätze: Sie werden in diese
 # geometry/index.html
 seg-277e0df0547c = Einstellungen
 
-# advanced/index.html
-seg-280926ba03ec = Sie brauchen einen auf Ihr Gerät kalibrierten digitalen Uhrenzwilling, eine Trade-Study mit einem Nachweispaket in Prüfqualität oder eine Integration mit geschlossenem Quellcode? Das ist Kshana Pro, per Vertrag erhältlich. <a1>Eine Evaluierung anfragen</a1> · <a2>Mit uns über eine kommerzielle Lizenz sprechen</a2> · <a3>Eine Studie anfragen</a3>
-
 # index.html
 seg-2a56e1f52830 = Werkzeuge
 
@@ -793,9 +790,6 @@ seg-bbdd5511b2d4 = Eine Route wählen …
 seg-bd17501804af = Synthetisches Beispiel
 
 # advanced/index.html
-seg-bdb4733dec65 = Ausgaben
-
-# advanced/index.html
 seg-bdf48a0aa8ee = Filtergesundheit <s1>Kalman-Selbstkonsistenz</s1>
 
 # training/index.html
@@ -822,9 +816,6 @@ seg-c7d4820fefdf = nicht beobachtet
 
 # trust/index.html
 seg-c822f981cfcf = Gate
-
-# index.html
-seg-ca95c1e1237a = Sie brauchen einen kalibrierten digitalen Zwilling Ihres eigenen Geräts, ein Nachweispaket in Prüfqualität oder eine Integration mit geschlossenem Quellcode? Das ist <a1>Kshana Pro</a1>, per Vertrag.
 
 # training/index.html
 seg-cae10fb9bff8 = Szenario
@@ -1044,12 +1035,21 @@ seg-fd4e582c272e = Wählen Sie eine oder mehrere Dateien <c1/> oder <c2/>. ADS-B
 # geometry/index.html
 seg-fd600e95e731 = <b>Der Skyplot</b> ist der Himmel, vom Ort aus gesehen: Jede Markierung ist ein Satellit bei seinem Azimut (Kompasspeilung) und seiner Elevation (Winkel über dem Horizont). Farbe und Form zeigen beide, zu welcher Konstellation er gehört.
 
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: ein auf Ihr Gerät kalibrierter digitaler Uhrenzwilling, eine Trade-Study mit einem Nachweispaket in Prüfqualität oder eine Integration mit geschlossenem Quellcode, per Vertrag erhältlich. <a2>Eine Evaluierung anfragen</a2> · <a3>Mit uns über eine kommerzielle Lizenz sprechen</a3> · <a4>Eine Studie anfragen</a4>
-
 # advanced/index.html
 seg-fdb067cc01c0 = Das Validierungsregister öffnen
 
 # observatory/index.html
 # c1: docs/observatory/METHOD.md
 seg-ff19c890942d = Jede Zahl ist MODELLED: Es gibt keine Bodenwahrheit und keine externe unabhängige Referenz. Die Methodenbeschreibung ist <c1/> im Repository.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Mit uns arbeiten</a1>: eine MODELLED-Studie Ihres eigenen Systems, erstellt mit der offenen Engine, oder eine Partnerschaft zu Daten, Hardware oder Forschung. <a2>Studie anfragen</a2> · <a3>Partnerschaft vorschlagen</a3> · <a4>Sprechen Sie mit uns über eine kommerzielle Lizenz</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Brauchen Sie eine MODELLED-Studie Ihres eigenen Systems oder eine Partnerschaft zu Daten, Hardware oder Forschung? <a1>Mit uns arbeiten</a1>. <a2>Studie anfragen</a2> · <a3>Partnerschaft vorschlagen</a3> · <a4>Sprechen Sie mit uns über eine kommerzielle Lizenz</a4>
+
+# index.html
+seg-b3ff5760ecfb = Brauchen Sie eine MODELLED-Studie Ihres eigenen Systems oder eine Partnerschaft zu Daten, Hardware oder Forschung? <a1>Mit uns arbeiten</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Mit uns arbeiten

@@ -96,8 +96,6 @@ seg-ea7fba14ee58 = Ilmainen ydin
 
 seg-b3f3fc0fd6ff = Kaikki tällä sivulla näytetty: jokainen skenaariotyyppi, skenaariotiedosto, kaista, kello ja kappale toimii avoimessa moottorissa AGPL-3.0-lisenssillä (GNU Affero General Public License, versio { "3" }), ilman ominaisuusrajoitusta.
 
-seg-311e7a7d55dc = Merkitty sinne, missä se perustuu johonkin ominaisuuteen: suunnitteluoptimoija, epävarmuus ja herkkyys, tehtäväkansio, kalibroidut kellokaksoset ja järjestetyt kauppatutkimukset. <a1>Mitä Pro lisää</a1>
-
 seg-a613a7447e3f = Räätälöity tutkimus
 
 seg-3e6b00d51b99 = Kun se täytyy tehdä puolestasi: laitteistoosi kalibroidut sensorimallit tai mallinnettu kestävyystutkimus. <a1>Pyydä tutkimusta</a1>
@@ -468,8 +466,6 @@ seg-982938fe53bc = Erittäin vakaa/optinen aluksella oleva oskillaattoriluokka, 
 
 seg-2adc3374e996 = Jokainen mallin tunniste ja sen alkuperä luetaan skenaariotiedostoista.
 
-seg-0aa1e4562dac = Kshana Pro kalibroi <b>kellon digitaalisen kaksosen</b> laitteesi julkaistuun Allan-budjettiin, ja se perustuu tyyppiin <c1/> ja yllä oleviin luokkiin. <a1>Mitä Pro lisää</a1>
-
 seg-0d9353d25bc6 = GNSS menetetty. Missä kukin kello on <s1>{ "10" } min</s1> kuluttua?
 
 seg-55768eaf7218 = Aika GNSS-signaalin menetyksestä
@@ -556,8 +552,6 @@ seg-91e8a9dca129 = Parannettu synkronisen Ethernetin laitekello (eEEC), lukittu 
 
 seg-f6f1b242019f = Molemmat taulukot luetaan tiedostosta <c1/>; tyyppi <c2/> tarkistaa kellon mitä tahansa maskia vasten.
 
-seg-b291c1ae1f5c = Kshana Pro kalibroi kellon digitaalisen kaksosen laitteen julkaistuun Allan-budjettiin ja tarkistaa sen avoimen moottorin Allanin poikkeaman estimaattorilla; oman laitteesi kaksonen rakennetaan sopimuksella. <a1>Mitä Pro lisää</a1>
-
 seg-f65bf4f57e2f = Telealan holdover: Microchip 8040C:n, vakiosuorituskyky, MTIE ja TDEV <c1/>
 
 seg-a13eab564243 = MTIE
@@ -631,8 +625,6 @@ seg-1e21e701259e = Satelliittitähdistömallit
 seg-aa924d59476b = Kartan mittari
 
 seg-59a109b36eea = T+{ "00" }:{ "00" }
-
-seg-e5f00e27b617 = <b>Prolla:</b> suunnitteluoptimoija palauttaa koko satelliittitähdistön suunnitteluavaruuden <b>Pareto-rintaman</b> Maan, Kuun tai Marsin ympärillä, kukin rintaman malli kirjoitettuna tavalliseksi skenaariotiedostoksi, ja <b>järjestetty kauppatutkimus</b> vertaa arkkitehtuureja laatumittarin mukaan. <a1>Katso todellinen rintama</a1>
 
 seg-2d6cfb3452e3 = Aurinkokunta · solar-system-tyyppi
 
@@ -827,8 +819,6 @@ seg-19706b999108 = yksi syy, monta jäsentä
 seg-ff2823b929b3 = Ketjutetun ajon tapahtumat
 
 seg-17c200a01fea = Kshana Studio toistaa jokaisen kampanjan selaimessasi; komento ja skenaariotiedosto toistavat jokaisen ajon, ja ketjutetun ajon oma raportti on julkaistu.
-
-seg-dd2809ea9a6a = <b>Prolla:</b> ilmoitetut syötteiden epävarmuudet antavat <b>luottamusvyöt</b>, todennäköisyyden rajan täyttymiselle ja tuloksen ajavien syötteiden järjestyksen tuhansien ajojen yli, jotka voi pysäyttää ja jatkaa. <a1>Katso todellinen vyö</a1>
 
 seg-2b2aa3298f26 = Tee siitä omasi · Kshana Studio
 
@@ -1536,21 +1526,7 @@ seg-16cf26093bf0 = <c1/><a1>quantum-pnt-demonstrator.suite</a1>
 
 seg-6cb4a75cb2f0 = Mikään ei vastaa suodatinta.
 
-seg-ec1a22002e13 = <b>Pro: kalibroitu kellon digitaalinen kaksonen</b> perustuu tyyppeihin <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>, <c7/>. <a1>Katso, mitä se lisää</a1>
-
-seg-cc88295c3e2e = <b>Pro: järjestetty kauppatutkimus</b> perustuu tyyppeihin <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>. <a1>Katso, mitä se lisää</a1>
-
 seg-62942b0a2127 = <b>Räätälöity tutkimus</b> perustuu tyyppiin <c1/>. <a1>Katso, mitä se lisää</a1>
-
-seg-8cec53de04c5 = <b>Pro: suunnitteluoptimoija</b> perustuu tyyppiin <c1/>. <a1>Katso, mitä se lisää</a1>
-
-seg-4bdca619acb5 = <b>Pro: epävarmuus ja herkkyys</b> perustuu tyyppeihin <c1/>, <c2/>. <a1>Katso, mitä se lisää</a1>
-
-seg-35d8381e7605 = <b>Pro: tehtäväkansio</b> perustuu tyyppeihin <c1/>, <c2/>, <c3/>, <c4/>, <c5/>. <a1>Katso, mitä se lisää</a1>
-
-seg-08d3c155a74d = <b>Pro: kampanjavalvonta</b> perustuu tyyppiin <c1/>. <a1>Katso, mitä se lisää</a1>
-
-seg-ff9c1f190eb6 = <b>Pro: spektrin rinnakkaiselo</b> perustuu tyyppeihin <c1/>, <c2/>. <a1>Katso, mitä se lisää</a1>
 
 seg-219302489147 = Tyypillä on validoituja kirjanpitorivejä
 

@@ -54,18 +54,12 @@ seg-e21e9bb02d00 = <b>Campañas</b>: una misión encadenada, un barrido o un con
 # text
 seg-ba5057da54e4 = <b>Informes, animación y exportaciones</b>: cada cifra con su unidad y su etiqueta; un dibujo animado de una ejecución; archivos SP3 (Standard Product { "3" }), mensajes de órbita CCSDS (Consultative Committee for Space Data Systems), CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) y SigMF (Signal Metadata Format).
 
-# attr:alt
-seg-6b43a8c3031e = Un motor abierto en el centro, kshana { $version }, con un despacho tipado sobre { "75" } tipos; a su alrededor la línea de comandos, la biblioteca de Rust, Python, WebAssembly y Kshana Studio, el servidor MCP, la imagen de Docker y el complemento de JetBrains; debajo, Kshana Pro, una capa propietaria que depende del motor abierto y nunca lo bifurca
-
 # text
 # c1: kshana-mcp
 seg-ea6f46d62e7b = El mismo archivo de escenario da los mismos bytes en todas las superficies. MCP es el Model Context Protocol: <a1><c1/></a1> permite que un asistente de IA (inteligencia artificial) ejecute el motor.
 
 # text
 seg-f51b0a8cd30e = Seis artículos en arXiv se basan en el motor abierto, cada uno con el comando que hay detrás: <a1>arXiv:{ "2606.22054" }</a1> (la brecha de optimismo de los detectores de interferencia), <a2>arXiv:{ "2606.24210" }</a2> (un nivel de protección de temporización condicional), <a3>arXiv:{ "2607.05415" }</a3> (cuán estable es una puntuación de resiliencia de PNT), <a4>arXiv:{ "2607.02566" }</a4> (observabilidad de estaciones de superficie lunar con interferometría de base muy larga), <a5>arXiv:{ "2607.06212" }</a5> (geometría del polo sur lunar y balizas de superficie) y <a6>arXiv:{ "2610.23871" }</a6> (la navegación cislunar como problema de observabilidad: longitud de arco, condicionamiento del gramiano y la palanca Doppler). Véase <a7>Investigación</a7>.
-
-# text
-seg-dad7832bf2d2 = Todo el motor es libre bajo la AGPL-3.0. Kshana Pro, una capa propietaria que depende del motor abierto y nunca lo bifurca, y los estudios a medida están disponibles por contrato con Ashforde® OÜ: <a1>contact@ashforde.org</a1>. No hay precios; véase <a2>docs/PRO.md</a2>.
 
 # text
 seg-d217f23af0c2 = Más información
@@ -275,3 +269,9 @@ seg-fd6daa52df11 = { "176" } de { "412" } capacidades validadas frente a referen
 seg-4a3ebec6d011 = <b>{ "176" } de { "412" }</b> capacidades validadas frente a referencias independientes externas; { "232" } etiquetadas con franqueza como modeladas, { "4" } propiedad de socios. Cada capacidad lleva una etiqueta en un registro verificado por máquina: VALIDATED (una referencia independiente externa coincide: datos reales, una implementación independiente o vectores de referencia publicados), MODELLED (internamente consistente, y dicho en voz alta) o PARTNER (un socio de hardware es su propietario). Entre las comprobaciones: los { "666" } vectores SGP4 (Simplified General Perturbations { "4" }) de AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 con { "4.12" } mm, y el modelo de fuerzas de Cowell con { "0.08" } m frente a Orekit { "12.2" }.
 
 seg-d69651a71fbe = Cómo gana una capacidad su etiqueta: capacidad, referencia independiente, prueba, etiqueta del registro. El estado de verificación de las { "412" } capacidades: { "176" } validadas, { "232" } modeladas, { "4" } propiedad de socios
+
+# attr:alt
+seg-297f274cff37 = Un motor abierto en el centro, kshana { $version }, con un despacho tipado sobre { "75" } tipos; a su alrededor, la línea de comandos, la biblioteca de Rust, Python, WebAssembly y Kshana Studio, el servidor MCP, la imagen de Docker y el plugin de JetBrains
+
+# text
+seg-2a0c0ee20fdb = Todo el motor es gratuito bajo la AGPL-3.0. Cuando un programa necesita más que el motor abierto, hay dos vías, y cada una empieza con un mensaje a Ashforde® OÜ (<a1>contact@ashforde.org</a1>): un estudio a medida, un estudio MODELLED de la resiliencia PNT de su sistema hecho por nosotros con el motor abierto, o una colaboración, un trabajo conjunto sobre datos, hardware o investigación que el motor abierto pueda comprobar. No hay precios; véase <a2>Trabajar con nosotros</a2>.

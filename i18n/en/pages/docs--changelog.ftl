@@ -4351,7 +4351,7 @@ seg-1688bf9f0fec = <b>Eight float literals regrouped</b> in <c1/> and <c2/> (<c3
 seg-81fd160937db = Twelve new scenario kinds and three new ways to read a run. The engine now covers the radio spectrum, the whole solar system, constellations around any body, campaigns that chain scenarios into one mission, and positioning, navigation and timing (PNT) from low Earth orbit (LEO) from the signal to the fix. Every run can also be written as an animation, a full report and a set of interoperability files for other tools.
 
 # text
-seg-118be64d7cb2 = Around the engine: a redesigned kshana.dev (a multi-page site, and a new Kshana Studio dashboard that runs every capability in the browser), a rewritten README, fourteen tools on the Model Context Protocol (MCP) server, a browser build that gives the same numbers as the native one, and a public page for Kshana Pro.
+seg-34ecd1c99c52 = Around the engine: a redesigned kshana.dev (a multi-page site, and a new Kshana Studio dashboard that runs every capability in the browser), a rewritten README, fourteen tools on the Model Context Protocol (MCP) server, a browser build that gives the same numbers as the native one.
 
 # text
 seg-ea31356bc17d = Scenario files (plus one suite manifest)
@@ -5448,13 +5448,6 @@ seg-9fa1c542332b = <b>Kshana Studio, a dashboard for every capability.</b> The S
 seg-dcf2788bb430 = <b>Research and citation.</b> The Evidence page lists the five Kshana papers on arXiv ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } and { "2607.06212" }), each with a summary, a figure computed by this engine, the command that reproduces it, a Studio link and BibTeX, beside how to cite the software. The README gains the same Research section.
 
 # text
-seg-fab395bab130 = A public page for Kshana Pro.
-
-# text
-# c1: docs/PRO.md
-seg-167a59e94101 = <c1/> and the site's Editions page say what the proprietary Pro overlay adds over the same engine (design optimiser, uncertainty and sensitivity, mission dossier, campaign watch, spectrum coexistence, on-premises job service, requirements traceability), what each produces and what it does not do. Every Pro figure the site shows is stated in that public page. Pro adds no physical model, and the open engine stays whole and free.
-
-# text
 # c1: tools/gen_readme_assets.py
 # c2: tools/capture_studio_shots.mjs
 # c3: docs/
@@ -5468,11 +5461,6 @@ seg-f57f0a610943 = <b>A rewritten README.</b> Short sections, one image per sect
 # c5: OracleKind::modelled_reason()
 # c6: docs/MODELLED-RATIONALE.md
 seg-e06522ca762e = <b><c1/> is now the advanced run report</b> described under Added, and the CLI's <c2/> line names <c3/> as well. The one-page scorecard it replaced is unchanged as <c4/>, which the Python and WebAssembly bindings still return. <c5/> exposes the sentence <c6/> prints for each MODELLED row; that document is unchanged.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-77a6f35c5c9a = <b>The README says what Kshana Pro builds on.</b> The Editions section and the Kshana Pro line under "Support & professional services" now state what Pro's model-based systems-engineering (MBSE) and programme tooling does and which of the open engine's published outputs it reads (each run's <c1/> and <c2/>, the scenario file, the field-units schema and the verification matrix's labels), and what the clock digital twins, trade studies and evidence packs rest on in the open engine. Wording only: no engine output and no published number changes.
 
 # text
 # c1: navsignal::Modulation

@@ -246,10 +246,6 @@ seg-1af317b46992 = Kshana Studio, einfache Ansicht, Startbildschirm, mit dem Tit
 # attr:alt
 seg-3fed18478b21 = Kshana Studio, erweiterte Ansicht, nach einem Lauf des mitgelieferten Szenarios constellation-multi-gnss-coverage (Vier GNSS-Konstellationen, eine Karte), Engine { "v0.38.0" } lokal laufend. Links die Szenariobibliothek, { "139" } Szenarien in { "16" } Bereichen. Die fünf Schritte Wählen, Einstellen, Ausführen, Ergebnisse lesen und Teilen oder exportieren, wobei Schritt { "4" } aktuell ist. Kennzahlen: { "102" } Satelliten, Verfügbarkeit { "100" } % (PASS), mittlere Positions-Dilution-of-Precision (PDOP) { "0.95" } (PASS), PDOP 95. Perzentil { "1.105" } (PASS), im Mittel { "31.03" } Satelliten in Sicht und { "22" } mindestens. Darunter die Panel-Zeile mit gewählter Abdeckung, die Wiedergabeleiste, eine Weltkarte des mittleren PDOP von { "0.831" } bis { "1.0853" } mit jedem gezeichneten Satelliten und die globalen Abdeckungswerte.
 
-# Three pages of kshana.dev side by side. The Home hero: the name line Kshana · क्षण · the precise instant above the headline Rehearse the minute GNSS goes dark, with the mission console of a real run of engine { "v0.38.0" } (a globe and three live charts: clock time error, carrier-to-noise density and protection level). Evidence, Published research: the five arXiv papers built on the open engine, the newest with an engine figure. Editions, Kshana Pro, the same engine, amplified: Free runs one scenario, Pro answers the programme's question.
-# attr:alt
-seg-88302efebc1a = Drei Seiten von kshana.dev nebeneinander. Das Home-Hero: die Namenszeile Kshana · क्षण · der präzise Augenblick über der Schlagzeile Die Minute proben, in der GNSS ausfällt, mit der Missionskonsole eines echten Laufs der Engine { "v0.38.0" } (ein Globus und drei Live-Diagramme: Uhren-Zeitfehler, Trägerleistungsdichte und Schutzniveau). Nachweise, Veröffentlichte Forschung: die fünf arXiv-Arbeiten, die auf der offenen Engine aufbauen, die neueste mit einer Engine-Abbildung. Editionen, Kshana Pro, dieselbe Engine, verstärkt: Free führt ein Szenario aus, Pro beantwortet die Frage des Programms.
-
 # One engine covers the whole failure chain, from the first jammed satellite to the last nanosecond of clock holdover. The engine has { "87" } scenario kinds; <c1/> lists them and <a1><c2/></a1> documents every field.
 # text
 # c1: kshana kinds
@@ -358,10 +354,6 @@ seg-faadba4f1f85 = Verifikationsstatus über alle { "388" } Fähigkeiten: { "176
 # text
 seg-6c1edff3e035 = { "176" } validiert · { "208" } modelliert · { "4" } Partner — <a1>SVG</a1>
 
-# Kshana's architecture: one open engine at the centre, kshana { $version } under the AGPL-3.0, with api::run_toml, a typed dispatch over every kind, and the verification ledger of { "388" } capabilities ({ "176" } VALIDATED, { "208" } MODELLED, { "4" } PARTNER). Around it, every surface runs the same engine: Command line (cargo install kshana); Rust library (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker image (ghcr.io/ashfordeou/kshana-mcp); JetBrains plugin (Marketplace: "Kshana"). Below it, Kshana Pro, a proprietary overlay that depends on the open engine as a library and never forks it, and adds no physical model.
-# attr:alt
-seg-9d69cf43cd40 = Architektur von Kshana: eine offene Engine im Zentrum, kshana { $version } unter der AGPL-3.0, mit api::run_toml, einem typisierten Dispatch über jede Art, und dem Verifikationsregister mit { "388" } Fähigkeiten ({ "176" } VALIDATED, { "208" } MODELLED, { "4" } PARTNER). Darum herum führt jede Oberfläche dieselbe Engine aus: Kommandozeile (cargo install kshana); Rust-Bibliothek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-Server (cargo install kshana-mcp); Docker-Image (ghcr.io/ashfordeou/kshana-mcp); JetBrains-Plugin (Marketplace: "Kshana"). Darunter Kshana Pro, ein proprietäres Overlay, das als Bibliothek von der offenen Engine abhängt, sie nie forkt und kein physikalisches Modell hinzufügt.
-
 # Kshana's architecture in layers. Five front doors (command line, Python, JavaScript and WebAssembly, the MCP server and the JetBrains plugin) reach one api::run_toml, a typed dispatch over { "87" } kinds. Beneath it sit eight domain layers: time and frames, clocks and timing, inertial and fusion, GNSS and integrity, astrodynamics, LEO PNT, Moon, Mars and deep space, and missions and studies, on a shared core, all cross-referenced by the verification module, the machine-checked matrix of { "388" } capabilities that is the single source of truth for every label.
 # attr:alt
 seg-9bc9a971bdb4 = Architektur von Kshana in Schichten. Fünf Eingänge (Kommandozeile, Python, JavaScript und WebAssembly, der MCP-Server und das JetBrains-Plugin) erreichen ein api::run_toml, einen typisierten Dispatch über { "87" } Arten. Darunter liegen acht Domänenschichten: Zeit und Bezugssysteme, Uhren und Zeitgebung, Inertial und Fusion, GNSS und Integrität, Astrodynamik, LEO PNT, Mond, Mars und Deep Space sowie Missionen und Studien, auf einem gemeinsamen Kern, alle quer verwiesen vom Verifikationsmodul, der maschinell geprüften Matrix mit { "388" } Fähigkeiten, die die einzige Quelle der Wahrheit für jedes Label ist.
@@ -419,16 +411,6 @@ seg-4cb1d67922ed = Das vollständige, maschinell geprüfte Register der Nachweis
 # { "388" } rows: { "176" } externally validated, { "208" } modelled, { "4" } partner-owned.
 # text
 seg-af826b47d00e = { "388" } Zeilen: { "176" } extern validiert, { "208" } modelliert, { "4" } im Besitz von Partnern.
-
-# The open engine at the centre: one mark per scenario kind ({ "87" }), filled where the kind has validated ledger rows, hollow where its rows are Modelled, a dash where no ledger module matches it by name. Kshana Pro and the custom study sit around it and connect to the kinds they build on.
-# text
-seg-0adcadeb3854 = Die offene Engine in der Mitte: eine Markierung je Szenariotyp ({ "87" }), ausgefüllt, wenn der Typ validierte Registerzeilen hat, hohl, wenn seine Zeilen modelliert sind, ein Strich, wenn kein Registermodul namentlich zu ihm passt. Kshana Pro und die individuelle Studie sitzen darum herum und verbinden sich mit den Typen, auf denen sie aufbauen.
-
-# Engine v{ $version } · { "87" } kinds from <c1/> · ledger status from <c2/> · what Pro and a study build on: the site's editions register · no scenario or seed
-# text
-# c1: src/api.rs
-# c2: web/data/verification-matrix.json
-seg-9e896ee62ea0 = Engine v{ $version } · { "87" } Typen aus <c1/> · Registerstatus aus <c2/> · worauf Pro und eine Studie aufbauen: das Editionsregister der Website · kein Szenario und kein Seed
 
 # All { "87" } scenario kinds and { "173" } bundled scenarios: native, Python, JavaScript, in the browser and over MCP (Model Context Protocol)
 # text

@@ -95,8 +95,6 @@ seg-26c2c51a2409 = Totlinjers elementsett, limt inn her: leses på denne siden, 
 
 seg-277e0df0547c = Innstillinger
 
-seg-280926ba03ec = Trenger du en digital tvilling av en klokke kalibrert til enheten din, en avveiningsstudie med en bevispakke av revisjonskvalitet eller integrasjon med lukket kildekode? Det er Kshana Pro, tilgjengelig under kontrakt. <a1>Be om en evaluering</a1> · <a2>Snakk med oss om en kommersiell lisens</a2> · <a3>Be om en studie</a3>
-
 seg-2a56e1f52830 = Verktøy
 
 seg-2a9012fd4d5f = Vern rundt en slot, s
@@ -542,8 +540,6 @@ seg-bbdd5511b2d4 = Velg en rute…
 
 seg-bd17501804af = Syntetisk eksempel
 
-seg-bdb4733dec65 = Utgaver
-
 seg-bdf48a0aa8ee = Filterhelse <s1>Kalman-selvkonsistens</s1>
 
 seg-bfb10aedf165 = Generer
@@ -562,8 +558,6 @@ seg-c7c10225eaf2 = Ingenting er åpnet ennå. For å lage filene: <c1/>.
 seg-c7d4820fefdf = ikke observert
 
 seg-c822f981cfcf = Port
-
-seg-ca95c1e1237a = Trenger du en kalibrert digital tvilling av din egen enhet, en bevispakke av revisjonskvalitet eller integrasjon med lukket kildekode? Det er <a1>Kshana Pro</a1>, under kontrakt.
 
 seg-cae10fb9bff8 = Scenario
 
@@ -714,9 +708,19 @@ seg-fd4e582c272e = Velg én eller flere <c1/>- eller <c2/>-filer. ADS-B- og AIS-
 
 seg-fd600e95e731 = <b>Skyplotten</b> er himmelen sett fra stedet: hvert merke er en satellitt ved sin azimut (kompasskurs) og elevasjon (vinkel over horisonten). Farge og form viser begge hvilken konstellasjon den tilhører.
 
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: en digital tvilling av en klokke kalibrert til enheten din, en avveiningsstudie med en bevispakke av revisjonskvalitet eller integrasjon med lukket kildekode, tilgjengelig under kontrakt. <a2>Be om en evaluering</a2> · <a3>Snakk med oss om en kommersiell lisens</a3> · <a4>Be om en studie</a4>
-
 seg-fdb067cc01c0 = Åpne valideringsregisteret
 
 # c1: docs/observatory/METHOD.md
 seg-ff19c890942d = Hvert tall er MODELLED: det finnes ingen fasit og ingen ekstern uavhengig referanse. Metodenotatet er <c1/> i repoet.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Jobb med oss</a1>: en MODELLED studie av ditt eget system, gjort med den åpne motoren, eller et partnerskap om data, maskinvare eller forskning. <a2>Be om en studie</a2> · <a3>Foreslå et partnerskap</a3> · <a4>Snakk med oss om en kommersiell lisens</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Trenger du en MODELLED studie av ditt eget system, eller et partnerskap om data, maskinvare eller forskning? <a1>Jobb med oss</a1>. <a2>Be om en studie</a2> · <a3>Foreslå et partnerskap</a3> · <a4>Snakk med oss om en kommersiell lisens</a4>
+
+# index.html
+seg-b3ff5760ecfb = Trenger du en MODELLED studie av ditt eget system, eller et partnerskap om data, maskinvare eller forskning? <a1>Jobb med oss</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Jobb med oss

@@ -15,8 +15,6 @@ js-site-action-launch = Lancer { $name }
 
 js-site-action-licence = Nous parler d'une licence commerciale
 
-js-site-action-pro-eval = Demander une évaluation de Kshana Pro
-
 js-site-action-study = Demander une étude
 
 js-site-action-theme = Basculer entre le thème clair et le thème sombre
@@ -495,8 +493,6 @@ js-site-editions-kind-validated = { $v } lignes du registre sur { $tot } validé
 js-site-editions-pause = Mettre les anneaux en pause
 
 js-site-editions-play = Lancer les anneaux
-
-js-site-editions-ring-pro = Kshana Pro
 
 js-site-editions-ring-study = Étude sur mesure
 
@@ -1209,33 +1205,6 @@ js-site-palette-none = Aucun résultat
 
 js-site-palette-results = { $count } résultats
 
-js-site-pro-band-at = À { $minutes } minutes : 5e au 95e centile
-
-js-site-pro-band-range = { $lo } à { $hi } { $unit }
-
-js-site-pro-band-runs-within = exécutions sur { $n } dans ±{ $limit } { $unit }
-
-js-site-pro-design-readout = { $sat } satellites, { $av } % de disponibilité · { $planes } plans à { $alt } km, { $incl }°
-
-js-site-pro-front-design = Conception du front { $id }
-
-js-site-pro-front-design-knee = Conception du front { $id } · coude
-
-js-site-pro-more-designs =
-    { $n ->
-        [one] (+{ $n } autre conception du front à ce point)
-        [many] (+{ $n } d'autres conceptions du front à ce point)
-       *[other] (+{ $n } autres conceptions du front à ce point)
-    }
-
-js-site-pro-not-rerun = non réexécuté
-
-js-site-pro-rerun-free = réexécuté dans le moteur libre :
-
-js-site-pro-same-sha = même SHA-256 { $sha }…
-
-js-site-pro-same-sha-index = même SHA-256 de résultat que l'index
-
 js-site-toast-copied = Copié : { $text }
 
 js-site-toast-data-failed = Le fichier de données n'a pas pu être chargé
@@ -1359,3 +1328,6 @@ js-site-waterfall-who-cursor = Bande sous le curseur
 js-site-waterfall-who-selected = Bande sélectionnée
 
 js-site-waterfall-who-worst = Pire bande
+
+# src/site.js:375
+js-site-action-partnership = Proposer un partenariat

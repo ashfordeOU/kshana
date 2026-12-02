@@ -838,8 +838,6 @@ seg-1688bf9f0fec = <b>Osm literálů s plovoucí desetinnou čárkou přeskupeno
 
 seg-81fd160937db = Dvanáct nových druhů scénářů a tři nové způsoby, jak číst běh. Engine nyní pokrývá rádiové spektrum, celou sluneční soustavu, konstelace kolem libovolného tělesa, kampaně, které řetězí scénáře do jedné mise, a určování polohy, navigaci a čas (PNT) z nízké oběžné dráhy Země (LEO) od signálu až po určení polohy. Každý běh lze také zapsat jako animaci, úplnou zprávu a sadu souborů pro interoperabilitu s jinými nástroji.
 
-seg-118be64d7cb2 = Kolem enginu: přepracovaný kshana.dev (vícestránkový web a nový dashboard Kshana Studio, který spouští každou schopnost v prohlížeči), přepsaný README, čtrnáct nástrojů na serveru Model Context Protocol (MCP), sestavení pro prohlížeč, které dává stejná čísla jako nativní, a veřejná stránka pro Kshana Pro.
-
 seg-ea31356bc17d = Soubory scénářů (plus jeden manifest sady)
 
 seg-26654cd81de1 = { "138" }, z toho { "132" } je přibaleno pro <c1/>
@@ -1346,15 +1344,9 @@ seg-9fa1c542332b = <b>Kshana Studio, dashboard pro každou schopnost.</b> Studio
 
 seg-dcf2788bb430 = <b>Výzkum a citování.</b> Stránka Důkazy uvádí pět článků o Kshaně na arXiv ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } a { "2607.06212" }), každý se shrnutím, obrázkem vypočteným tímto enginem, příkazem, který jej reprodukuje, odkazem do Studia a BibTeXem, vedle toho, jak citovat software. README získává tutéž sekci Výzkum.
 
-seg-fab395bab130 = Veřejná stránka pro Kshana Pro.
-
-seg-167a59e94101 = <c1/> a stránka Edice na webu říkají, co proprietární nadstavba Pro přidává nad týmž enginem (optimalizátor návrhu, nejistota a citlivost, dossier mise, sledování kampaní, koexistence spektra, služba úloh na vlastních serverech, sledovatelnost požadavků), co každá vytváří a co nedělá. Každý údaj Pro, který web ukazuje, je uveden na této veřejné stránce. Pro nepřidává žádný fyzikální model a otevřený engine zůstává celý a zdarma.
-
 seg-f57f0a610943 = <b>Přepsané README.</b> Krátké sekce, jeden obrázek na sekci, značka Kshana, dvě řady odznaků, generované obrázky architektury, toku scénáře, řetězce z nízké oběžné dráhy Země a verifikace (<c1/>, které na zastaralém obrázku selže) a snímky obrazovky Studia pořízené z běžícího Studia pomocí <c2/>. README pro crates.io, PyPI, npm a server MCP se řídí stejným návrhem. Dlouhý referenční materiál je sbalen nebo přesunut do <c3/>.
 
 seg-e06522ca762e = <b><c1/> je nyní pokročilá zpráva o běhu</b> popsaná v části Added a řádek CLI <c2/> pojmenovává i <c3/>. Jednostránková výsledková karta, kterou nahradila, zůstává beze změny jako <c4/>, který vazby pro Python a WebAssembly stále vracejí. <c5/> zpřístupňuje větu, kterou <c6/> tiskne pro každý řádek MODELLED; tento dokument je beze změny.
-
-seg-77a6f35c5c9a = <b>README říká, na čem Kshana Pro staví.</b> Sekce Edice a řádek Kshana Pro pod „Support & professional services“ nyní uvádějí, co dělají nástroje Pro pro modelově orientované systémové inženýrství (MBSE) a programy a které publikované výstupy otevřeného enginu čte (<c1/> a <c2/> každého běhu, soubor scénáře, schéma jednotek polí a štítky verifikační matice), a na čem v otevřeném enginu spočívají digitální dvojčata hodin, obchodní studie a balíčky důkazů. Pouze znění: žádný výstup enginu ani publikované číslo se nemění.
 
 seg-1a19675ffa3b = <b>Kompatibilita.</b> Veřejný výčet <c1/> získává variantu <c2/>, což je zásadní změna pro volajícího, který jej porovnává vyčerpávajícím způsobem. Sloupce <c4/> a <c5/> druhu <c3/> se mění (viz „Revisions to published numbers“). Běh je stále reprodukován verzí enginu, která jej vytvořila.
 
@@ -3172,3 +3164,6 @@ seg-39ea22780266 = <b>Co to stálo.</b> Název commitu je hash přes jeho strom,
 seg-946f34f3aeca = <c1/> { "0.26.0" } na crates.io — <c2/> zaznamenává <c3/>
 
 seg-dd0c2acd6a93 = Neexistuje oprava, po níž by <c1/> pojmenovalo přepsaný commit: tento řetězec <em>je</em> starý původ a jediný způsob, jak se rozpozná, je ponechat publikovanou historii před přepsáním, což by obnovilo autorství, které přepsání odstranilo. Původ { "0.26.0" } proto vede přes tag, nikoli přes zaznamenaný sha1 — a tag dodává identické bajty, z nichž byl crate sestaven. Další vydání zaznamená platný commit bez nutnosti zásahu.
+
+# text
+seg-34ecd1c99c52 = Kolem enginu: přepracovaný kshana.dev (vícestránkový web a nový panel Kshana Studio, který v prohlížeči spouští každou schopnost), přepsaný README, čtrnáct nástrojů na serveru Model Context Protocol (MCP) a sestavení pro prohlížeč, které dává stejná čísla jako nativní.

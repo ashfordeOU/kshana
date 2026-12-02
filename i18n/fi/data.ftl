@@ -1737,9 +1737,6 @@ dat-c369496b9023 = Cursor (yksi napsautus)
 # studio/channels.json
 dat-b8bdd8b894a0 = Cursorin käyttäjät
 
-# data/search.json
-dat-6811a4880649 = Räätälöidyt työt ja tutkimukset
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = CUSUM-muutoksenhavaitsemisen viive ja ARL
 
@@ -1982,9 +1979,6 @@ dat-b6fd1a171082 = EASAn turvallisuustiedote on tiedottava, ei pakottava, ja oso
 
 # data/search.json
 dat-4e0e57ddc8bb = Ekosysteemi ja valmius (seurattu rehellisesti, ei koodiominaisuus)
-
-# data/search.json
-dat-cfd58acc63bb = Versiot: ilmainen ja Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Tehokas arkkitehtuurinen monimuotoisuus = käänteinen Simpson / Hill-luku kertalukua 2 1/Σpᵢ² riippumattomuusryhmäkohtaisten lähdelaatujen yli (kestävyyspisteen monimuotoisuustermi)
@@ -3091,8 +3085,6 @@ dat-f72ee9ad542b = Kshanan Kuun infrastruktuuriskenaario: od-consistency mallint
 dat-94631dd6553d = Kshanan Kuun infrastruktuuriskenaario: od-consistency. MODELLED; suunnittelu, syötteet ja kynnykset on
 
 dat-d81c2d0b95b9 = Kshanan Kuun infrastruktuuriskenaario: space-tie. MODELLED; suunnittelu, syötteet ja kynnykset on
-
-dat-b8fc6290e9b9 = Kshana Pro
 
 dat-c3cf36041fa0 = kshana receiver-trust voi pisteyttää liikkuvalle alukselle jokaiselle paikannukselle live-luottamusluvun 0–100…
 
@@ -4546,9 +4538,6 @@ dat-a679afae78ab = Yksisuuntaisen linkkibudjetin demonstraattori (viestintä ja 
 
 # data/search.json
 dat-54784c3151cf = Yksisuuntainen linkkibudjetti CCSDS { "401" } / DSN 810-005 -linkkiyhtälön yli: vapaan tilan etenemishäviö, C/N₀, Eb/N₀…
-
-# data/search.json
-dat-8b2ea1b38760 = Avoin ydin, Pro ja räätälöity tutkimus
 
 # studio/channels.json
 dat-b182bb36b35f = Avaa Kshana Studio
@@ -6260,8 +6249,6 @@ dat-dc9b25bfd526 = Tutkimussarjat
 dat-550979cbd512 = Tiivistä, kuinka suuri osa reitistä kulkee yhden tai useamman häiriökartan heikentyneiden solujen läpi (`kshana route-exposure`): jokaiselle kartalle (yksi lähdettä ja UTC-päivää kohti, `build_interference_map`n palauttama GeoJSON) reitin pituus ja sen pituuden osuudet heikentyneissä soluissa, soluissa jotka eivät olleet heikentyneitä, soluissa joissa näytettä on liian vähän arviointiin ja soluissa, joita ei havaittu.
 
 dat-bd135aadc5cf = Auringon, Kuun, Merkuriuksen ja Venuksen paikat DE440-kernelistä UTC-ajanhetkillä (KernelEphemeris)
-
-dat-3f341bceaa0e = Tuki ja ammattipalvelut
 
 dat-aeb9d7cea04c = Tuetut versiot
 
@@ -8221,3 +8208,12 @@ dat-286487acb3db = Zeniitin ja antipodin geometriatarkistukset sekä kaukaisen k
 dat-b8b659cbbefa = Jokainen mukana toimitettu skenaariotiedosto ({ "193" }) tyypeittäin ryhmiteltynä keskeisine asetuksineen.
 
 dat-23cef21a3ad4 = Lyhyt tehtäväketju, joka toimii pelkästä binääristä: laukaisu ja nousu, yksi kohtaaminen matalalla Maan kiertoradalla, yhden päivän
+
+# data/search.json
+dat-393eed89bcea = Räätälöity tutkimus
+
+# data/search.json
+dat-2f4b45374fa5 = Ilmainen, räätälöity tutkimus, kumppanuus
+
+# data/search.json
+dat-23b995a19c2b = Työskentele kanssamme

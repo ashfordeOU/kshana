@@ -2036,8 +2036,8 @@ def surface_card(s: Svg, t: dict, x, y, w, h, kicker: str, title: str, cmd: str,
 
 
 def architecture(t: dict, n_kinds: int, summary: dict, n_tools: int, version: str) -> Svg:
-    """The open engine at the centre, every surface around it, the Pro overlay depending on it."""
-    W, H = 1280, 840
+    """The open engine at the centre, every surface around it."""
+    W, H = 1280, 670
     left = [
         ("Terminal", "Command line", "cargo install kshana", "kshana scenario.toml", t["cyan"]),
         ("Rust", "Rust library", "cargo add kshana", "kshana::api::run_toml", t["cyan"]),
@@ -2055,9 +2055,8 @@ def architecture(t: dict, n_kinds: int, summary: dict, n_tools: int, version: st
             f"typed dispatch over {n_kinds} kinds, and the verification ledger of {summary['total']} capabilities "
             f"({summary['validated']} VALIDATED, {summary['modelled']} MODELLED, {summary['partner_owned']} PARTNER). Around it, every "
             "surface runs the same engine: " + "; ".join(f"{b} ({c})" for _, b, c, _, _ in left + right)
-            + ". Below it, Kshana Pro, a proprietary overlay that depends on the open engine as a library and never forks it, "
-            "and adds no physical model.")
-    s = Svg(W, H, "Architecture: one open engine, every surface around it, Pro on top", desc)
+            + ".")
+    s = Svg(W, H, "Architecture: one open engine, every surface around it", desc)
     card(s, t)
     eyebrow(s, t, 40, 50, "Architecture")
     s.text("One open engine. Every surface runs it.", 40, 92, 32, t["ink"], "sans", 600, ls=-0.03)
@@ -2112,29 +2111,8 @@ def architecture(t: dict, n_kinds: int, summary: dict, n_tools: int, version: st
     s.text("Scenario files", rx0 + 16, y + 50, 16, t["ink"], "sans", 600, ls=-0.01)
     s.text("the same .toml runs on", rx0 + 16, y + 72, 11.5, t["ink2"], "mono")
     s.text("every surface, same bytes out", rx0 + 16, y + 90, 11.5, t["ink2"], "mono")
-    # Pro overlay, below, depending on the engine
-    py0 = ey1 + 56
-    ph = 150
-    px0, px1 = 40, W - 40
-    glass(s, t, px0, py0, px1 - px0, ph, r=16, fill=soft(t, "magenta", t["panel"], 0.05))
-    s.rect(px0, py0, px1 - px0, ph, stroke=t["magenta"], sw=1.2, r=16, extra='stroke-dasharray="6 5"')
-    s.rect(px0 + 18, py0 + 19, 8, 8, fill=t["magenta"], r=2)
-    s.text("Proprietary overlay · under contract", px0 + 34, py0 + 27, 10.5, t["ink3"], "mono", 500, ls=0.12, upper=True)
-    s.text("Kshana Pro: the same engine, amplified", px0 + 18, py0 + 60, 20, t["ink"], "sans", 600, ls=-0.02)
-    pro = [("Depends on the open engine", "as a library; never forks it"),
-           ("No new physics", "adds no physical model, changes none"),
-           ("Re-derivable", "every Pro number from open runs")]
-    cw3 = (px1 - px0 - 36 - 24) / 3
-    for i, (a, b) in enumerate(pro):
-        bx = px0 + 18 + i * (cw3 + 12)
-        s.rect(bx, py0 + 80, cw3, 52, fill=t["panel"], stroke=line(t, 1, t["panel"]), r=10)
-        s.text(a, bx + 14, py0 + 101, 13, t["ink"], "sans", 500)
-        s.text(b, bx + 14, py0 + 121, 11, t["ink3"], "mono")
-    mid = (ex0 + ex1) / 2
-    arrow(s, t, [(mid, py0 - 2), (mid, ey1 + 4)], t["magenta"], 1.6)
-    s.text("depends on, never forks", mid + 12, (py0 + ey1) / 2 + 4, 11, t["magenta"], "mono", 500)
-    s.text("MCP: Model Context Protocol · PNT: positioning, navigation and timing · AGPL-3.0: GNU Affero General Public License v3 · "
-           "Pro wording from docs/PRO.md", 40, H - 18, 11, t["ink3"], "mono")
+    s.text("MCP: Model Context Protocol · PNT: positioning, navigation and timing · AGPL-3.0: GNU Affero General Public License v3",
+           40, H - 38, 11, t["ink3"], "mono")
     return s
 
 
@@ -2821,7 +2799,7 @@ def build(engine: Engine) -> dict[str, bytes]:
     put("flow-verification", lambda t: flow_verification(t, matrix), ["web/data/verification-matrix.json"])
     tools = mcp_tools()
     put("architecture", lambda t: architecture(t, n_kinds, matrix["summary"], len(tools), version),
-        ["kshana kinds --json", "web/data/verification-matrix.json", "mcp/kshana-mcp/src/server.rs", "docs/PRO.md"])
+        ["kshana kinds --json", "web/data/verification-matrix.json", "mcp/kshana-mcp/src/server.rs"])
     put("research", lambda t: research(t), ["export.arxiv.org/api/query (titles, dates, categories, 2026-09-30)"])
     # The 0.35 figures: committed synthetic inputs and real runs of this engine.
     trust = load_trust(engine)

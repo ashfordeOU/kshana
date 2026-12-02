@@ -2238,8 +2238,6 @@ seg-d0566d4db829 = Återskapa det
 
 seg-1d45f4717196 = Från arkivet
 
-seg-ac7e1a5e344a = Pro
-
 seg-8f101c803442 = Varje förmåga bär <s1>sin evidens.</s1>
 
 seg-4f6445e5dd61 = Verifieringsmatris <b>v{ $version }</b>
@@ -2255,8 +2253,6 @@ seg-8a1cef0b9561 = Validerad: en oberoende extern referens stämmer
 seg-d5c32303297d = Läs registret
 
 seg-f6112ab2dfdf = Registret, resultaten, reproducerbarhetsstämpeln och testerna bakom dem finns alla i den öppna motorn.
-
-seg-69df15091cab = Paketerar evidensen i ett reproducerbart bevispaket av revisionskvalitet för en granskningsnämnd. <a1>Se nedan</a1>
 
 seg-9906d9824f3e = Besvarar din egen fråga med samma etiketter, ingen certifiering. <a1>Se nedan</a1>
 
@@ -3162,8 +3158,6 @@ seg-7091847e1c77 = En publicerad modell eller ett dokumenterat modelleringsval, 
 
 seg-1d17589ad647 = Konstruktion av rymdfarkostens plattform, navigationsnyttolast och antennhårdvara, kvantnyttolasthårdvara samt produktsäkring av flyghårdvara. Kshana gör anspråk på ingen av dem; en partner äger dem.
 
-seg-5af3d58e83fa = <b>Med Pro:</b> ett <b>uppdragsdossier</b> kontrollerar varje krav mot verkliga körningar och behåller dessa etiketter i sin verifieringsmatris: ett krav som uppfyllts på MODELLED- eller PARTNER-grund flaggas. <a1>Se ett verkligt dossier</a1>
-
 seg-400016e22379 = Valideringsregister
 
 seg-20ec758fe328 = Varje rad anger sitt krav, sin status och modulen som implementerar det. Öppna en rad för dess oberoende referens och tester, eller välj ett område för att begränsa urvalet.
@@ -3658,8 +3652,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 
 seg-17ab1aee875b = Genereras ur motorns verifieringsmatris och fastlåses av ett test. Rulla i listan, eller öppna en rad för dess förmåga, oberoende referens och tester. Hela tabellen, alla kolumner på en gång, finns i dokumentationen: <a1>Förmågereferens</a1>.
 
-seg-41da0459d87a = Behöver du det här registret som ett reproducerbart bevispaket av revisionsklass för en granskningsnämnd? <a1>Kshana Pro paketerar det</a1>.
-
 seg-72a49f4a8a52 = Reproducerbart som standard
 
 seg-fa37e615f55e = Kör om det. Få samma tal.
@@ -3705,16 +3697,6 @@ seg-48fb720acd5b = Talar de format du redan lämnar in.
 seg-4f2bf101ab05 = { "18" } standarder och format som motorn implementerar. Ett grönt märke betyder att den är kontrollerad mot verkliga data, ett publicerat exempel eller en oberoende referensimplementation.
 
 seg-4dbf9694677e = När en granskning behöver mer
-
-seg-481e625b04be = Samma evidens, paketerad eller utförd åt dig.
-
-seg-d2c76b1353a9 = Motorn och allt ovan förblir gratis. Två betalda vägar bygger på dem, under avtal.
-
-seg-1e1e6d431868 = Kshana Pro: ett uppdragsdossier och ett bevispaket
-
-seg-20582558a93f = Kshana Pro paketerar den evidens som en granskning eller upphandlingsnämnd begär, reproducerbart. Det bygger på detta register, där varje förmåga anger sin oberoende referens och sitt test, och på stämpeln som varje resultat bär. Med ett enda kommando kontrollerar ett uppdragsdossier varje krav mot verkliga körningar och skriver en verifieringsmatris med sina öppna punkter och en PDF (Portable Document Format).
-
-seg-1c8effb9400a = Se ett verkligt dossier
 
 seg-c24f4ecd4d42 = En skräddarsydd studie: din fråga, besvarad
 
@@ -3964,8 +3946,6 @@ seg-417a52c9c154 = PDF
 
 seg-b366150de755 = Beställ en studie
 
-seg-6d3d0f8c9b7c = Begär en Pro-utvärdering
-
 seg-71fadc5b5a0b = Månnavigering
 
 seg-99f49da3e2c2 = <s1>{ "18" } september { "2026" }</s1> · arXiv:{ "2610.23871" }
@@ -4133,3 +4113,21 @@ seg-c321a2dafd3e = Alla { "412" }
 seg-bc4726a0baf1 = Modellerade { "232" }
 
 seg-40e80b22723c = Valideringsregister, { "412" } rader, rullningsbart
+
+# text
+seg-4915d6a4e775 = Partnerskap
+
+# text
+seg-44895841a3fe = Föreslå ett partnerskap
+
+# text
+seg-d1397785f2cd = Samma evidens, utförd åt dig eller förd framåt tillsammans.
+
+# text
+seg-d054810dd301 = Motorn och allt ovan förblir gratis. Två vägar bygger på dem, och var och en börjar med ett meddelande.
+
+# text
+seg-8f03d481b909 = Ett partnerskap: en oberoende referens som registret saknar
+
+# text
+seg-fb7eb4fc290a = Forskningspartner bidrar med en oberoende referens som kan flytta en MODELLED rad mot VALIDATED, eller ett scenario som motorn bör täcka. Hårdvarupartner äger raderna märkta PARTNER; Kshana har ingen oberoende referens för dem.

@@ -1737,9 +1737,6 @@ dat-c369496b9023 = Cursor (um clique)
 # studio/channels.json
 dat-b8bdd8b894a0 = Usuários do Cursor
 
-# data/search.json
-dat-6811a4880649 = Trabalhos e estudos sob medida
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = Latência de detecção de mudança do CUSUM e ARL
 
@@ -1982,9 +1979,6 @@ dat-b6fd1a171082 = O Safety Information Bulletin da EASA é informativo, não ob
 
 # data/search.json
 dat-4e0e57ddc8bb = Ecossistema e maturidade (acompanhados com honestidade, não uma capacidade de código)
-
-# data/search.json
-dat-cfd58acc63bb = Edições: gratuita e Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Diversidade arquitetural efetiva = número de Simpson inverso / de Hill de ordem 2, 1/Σpᵢ², sobre qualidades de fonte por grupo de independência (o termo de diversidade na pontuação de resiliência)
@@ -3623,9 +3617,6 @@ dat-94631dd6553d = Cenário de infraestrutura lunar do { -brand }: consistência
 
 # data/search.json
 dat-d81c2d0b95b9 = Cenário de infraestrutura lunar do { -brand }: space-tie. MODELLED; o projeto, as entradas e os limiares são
-
-# data/search.json
-dat-b8fc6290e9b9 = { -brand } Pro
 
 # data/search.json
 dat-c3cf36041fa0 = kshana receiver-trust consegue pontuar, para uma embarcação em movimento, um valor de confiança ao vivo de 0-100 para cada posição calculada, a partir de…
@@ -5342,9 +5333,6 @@ dat-a679afae78ab = Demonstrador de orçamento de enlace unidirecional (comunica�
 
 # data/search.json
 dat-54784c3151cf = Orçamento de enlace unidirecional sobre a equação de enlace CCSDS { "401" } / DSN 810-005: perda de percurso em espaço livre, C/N₀, Eb/N₀…
-
-# data/search.json
-dat-8b2ea1b38760 = Núcleo aberto, Pro e estudo personalizado
 
 # studio/channels.json
 dat-b182bb36b35f = Abrir o Kshana Studio
@@ -7232,9 +7220,6 @@ dat-550979cbd512 = Resume quanto de uma rota passa por células degradadas de um
 
 # data/verification-matrix.json
 dat-bd135aadc5cf = Posições do Sol, da Lua, de Mercúrio e de Vênus a partir do kernel DE440 em épocas UTC (KernelEphemeris)
-
-# data/search.json
-dat-3f341bceaa0e = Suporte e serviços profissionais
 
 # data/search.json
 dat-aeb9d7cea04c = Versões com suporte
@@ -9530,3 +9515,12 @@ dat-09d31ea90146 = Injeção trans-lunar e cruzeiro cislunar: estado médio e co
 dat-b8b659cbbefa = Todos os arquivos de cenário incluídos ({ "193" }), agrupados por tipo, com suas principais configurações.
 
 dat-23cef21a3ad4 = Um fio da missão curto que roda a partir de um único binário: lançamento e ascensão, um encontro em órbita terrestre baixa, um dia de
+
+# data/search.json
+dat-393eed89bcea = Estudo sob medida
+
+# data/search.json
+dat-2f4b45374fa5 = Gratuito, estudo sob medida, parceria
+
+# data/search.json
+dat-23b995a19c2b = Trabalhe conosco

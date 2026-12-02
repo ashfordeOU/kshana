@@ -141,9 +141,6 @@ seg-26c2c51a2409 = Tweeregelige elementensets, hier geplakt: in deze pagina gele
 # geometry/index.html
 seg-277e0df0547c = Instellingen
 
-# advanced/index.html
-seg-280926ba03ec = Een klokdigitale tweeling nodig die op uw apparaat is gekalibreerd, een afwegingsstudie met een bewijspakket van auditkwaliteit, of integratie met gesloten broncode? Dat is Kshana Pro, beschikbaar onder contract. <a1>Een evaluatie aanvragen</a1> · <a2>Praat met ons over een commerciële licentie</a2> · <a3>Een studie aanvragen</a3>
-
 # index.html
 seg-2a56e1f52830 = Hulpmiddelen
 
@@ -793,9 +790,6 @@ seg-bbdd5511b2d4 = Kies een route…
 seg-bd17501804af = Synthetisch voorbeeld
 
 # advanced/index.html
-seg-bdb4733dec65 = Edities
-
-# advanced/index.html
 seg-bdf48a0aa8ee = Filtergezondheid <s1>Kalman-zelfconsistentie</s1>
 
 # training/index.html
@@ -822,9 +816,6 @@ seg-c7d4820fefdf = niet waargenomen
 
 # trust/index.html
 seg-c822f981cfcf = Poort
-
-# index.html
-seg-ca95c1e1237a = Een gekalibreerde digitale tweeling van uw eigen apparaat nodig, een bewijspakket van auditkwaliteit of integratie met gesloten broncode? Dat is <a1>Kshana Pro</a1>, onder contract.
 
 # training/index.html
 seg-cae10fb9bff8 = Scenario
@@ -1044,12 +1035,21 @@ seg-fd4e582c272e = Kies een of meer <c1/>- of <c2/>-bestanden. ADS-B- en AIS-bes
 # geometry/index.html
 seg-fd600e95e731 = <b>De skyplot</b> is de hemel gezien vanaf de plaats: elke markering is een satelliet op zijn azimut (kompaspeiling) en elevatie (hoek boven de horizon). Kleur en vorm geven allebei aan tot welke constellatie hij behoort.
 
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: een op uw apparaat gekalibreerde klokdigitale tweeling, een afwegingsstudie met een bewijspakket van auditkwaliteit, of integratie met gesloten broncode, beschikbaar onder contract. <a2>Een evaluatie aanvragen</a2> · <a3>Praat met ons over een commerciële licentie</a3> · <a4>Een studie aanvragen</a4>
-
 # advanced/index.html
 seg-fdb067cc01c0 = Het validatieregister openen
 
 # observatory/index.html
 # c1: docs/observatory/METHOD.md
 seg-ff19c890942d = Elk cijfer is MODELLED: er is geen grondwaarheid en geen externe onafhankelijke referentie. De methodenotitie is <c1/> in de repository.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Werk met ons samen</a1>: een MODELLED studie van uw eigen systeem, uitgevoerd met de open engine, of een partnerschap rond data, hardware of onderzoek. <a2>Een studie aanvragen</a2> · <a3>Een partnerschap voorstellen</a3> · <a4>Praat met ons over een commerciële licentie</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Een MODELLED studie van uw eigen systeem nodig, of een partnerschap rond data, hardware of onderzoek? <a1>Werk met ons samen</a1>. <a2>Een studie aanvragen</a2> · <a3>Een partnerschap voorstellen</a3> · <a4>Praat met ons over een commerciële licentie</a4>
+
+# index.html
+seg-b3ff5760ecfb = Een MODELLED studie van uw eigen systeem nodig, of een partnerschap rond data, hardware of onderzoek? <a1>Werk met ons samen</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Werk met ons samen

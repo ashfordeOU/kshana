@@ -19,9 +19,6 @@ js-site-action-launch = { $name } starten
 # src/site.js:375
 js-site-action-licence = Neem contact met ons op over een commerciële licentie
 
-# src/site.js:374
-js-site-action-pro-eval = Een evaluatie van Kshana Pro aanvragen
-
 # src/site.js:376
 js-site-action-study = Een studie aanvragen
 
@@ -729,9 +726,6 @@ js-site-editions-pause = De ringen pauzeren
 
 # src/js/editions.mjs:98
 js-site-editions-play = De ringen afspelen
-
-# src/js/editions.mjs:48
-js-site-editions-ring-pro = Kshana Pro
 
 # src/js/editions.mjs:49
 js-site-editions-ring-study = Studie op maat
@@ -1775,43 +1769,6 @@ js-site-palette-none = Geen resultaten
 # src/site.js:417
 js-site-palette-results = { $count } resultaten
 
-# src/js/pro-power.mjs:147
-js-site-pro-band-at = Na { $minutes } minuten: 5e tot 95e percentiel
-
-# src/js/pro-power.mjs:147
-js-site-pro-band-range = { $lo } tot { $hi } { $unit }
-
-# src/js/pro-power.mjs:148
-js-site-pro-band-runs-within = van { $n } runs binnen ±{ $limit } { $unit }
-
-# src/js/pro-power.mjs:92
-js-site-pro-design-readout = { $sat } satellieten, { $av } % beschikbaarheid · { $planes } vlakken op { $alt } km, { $incl }°
-
-# src/js/pro-power.mjs:91
-js-site-pro-front-design = Front-ontwerp { $id }
-
-# src/js/pro-power.mjs:91
-js-site-pro-front-design-knee = Front-ontwerp { $id } · knik
-
-# src/js/pro-power.mjs:90
-js-site-pro-more-designs =
-    { $n ->
-        [one] (+{ $n } ander front-ontwerp op dit punt)
-       *[other] (+{ $n } andere front-ontwerpen op dit punt)
-    }
-
-# src/js/pro-power.mjs:94
-js-site-pro-not-rerun = niet opnieuw uitgevoerd
-
-# src/js/pro-power.mjs:93
-js-site-pro-rerun-free = opnieuw uitgevoerd in de gratis engine:
-
-# src/js/pro-power.mjs:94
-js-site-pro-same-sha = dezelfde SHA-256 { $sha }…
-
-# src/js/pro-power.mjs:94
-js-site-pro-same-sha-index = dezelfde SHA-256 van het resultaat als de index
-
 # src/site.js:41
 js-site-toast-copied = Gekopieerd: { $text }
 
@@ -1997,3 +1954,6 @@ js-site-waterfall-who-selected = Geselecteerde band
 
 # src/js/home-waterfall.mjs:341
 js-site-waterfall-who-worst = Slechtste band
+
+# src/site.js:375
+js-site-action-partnership = Een partnerschap voorstellen

@@ -36,7 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 CATALOGUE = {"SURFACES.md", "VERIFICATION-MATRIX.md", "MODELLED-RATIONALE.md", "SCENARIOS.md", "SCHEMA.md", "CAPABILITY.md", "CLAIMS-VS-REALITY.md",
              "REPORTS.md", "ARCHITECTURE.md", "VALIDATION.md", "PYTHON_API.md", "INTEROP.md", "STANDARDS.md", "GLOSSARY.md", "CONCEPTS.md",
-             "AGENTS.md", "DEPLOYMENT-TARGETS.md", "PRO.md", "KINDS.md", "COMMANDS.md", "ALL-SURFACES.md", "CAPABILITY-DOMAINS.md"}
+             "AGENTS.md", "DEPLOYMENT-TARGETS.md", "KINDS.md", "COMMANDS.md", "ALL-SURFACES.md", "CAPABILITY-DOMAINS.md"}
 # Examples that read a data directory the published crate does not ship are run from a tree that has it.
 LINKED = ("tests", "data", "scenarios", "examples", "standards", "xval")
 ADVISORY = ("Advisory: analysis output from a research and engineering tool, not type-approved navigation equipment and not a "

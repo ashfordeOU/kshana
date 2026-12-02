@@ -1158,8 +1158,6 @@ dat-c369496b9023 = Cursor (met één klik)
 
 dat-b8bdd8b894a0 = Cursor-gebruikers
 
-dat-6811a4880649 = Maatwerk en studies
-
 dat-d952e3662eb5 = Detectielatentie en ARL van CUSUM-veranderingsdetectie
 
 dat-c6597b7a006c = CW-toon op L1
@@ -1321,8 +1319,6 @@ dat-252abe5c1b08 = EASA-richtlijn voor GNSS-interferentie in de luchtvaart: waar
 dat-b6fd1a171082 = Het Safety Information Bulletin van EASA is informatief, niet verplicht, en gericht aan autoriteiten, lucht…
 
 dat-4e0e57ddc8bb = Ecosysteem en gereedheid (eerlijk bijgehouden, geen mogelijkheid van de code)
-
-dat-cfd58acc63bb = Edities: gratis en Pro
 
 dat-865e3b207760 = Effectieve architectuurdiversiteit = inverse-Simpson-/Hill-orde-2-getal 1/Σpᵢ² over bronkwaliteiten per onafhankelijkheidsgroep (de diversiteitsterm in de veerkrachtscore)
 
@@ -2840,9 +2836,6 @@ dat-94631dd6553d = Kshana-scenario voor lunaire infrastructuur: od-consistentie.
 dat-d81c2d0b95b9 = Kshana-scenario voor lunaire infrastructuur: ruimtekoppeling. MODELLED; het ontwerp, de invoer en de drempels zijn
 
 # data/search.json
-dat-b8fc6290e9b9 = Kshana Pro
-
-# data/search.json
 dat-c3cf36041fa0 = kshana receiver-trust kan voor een varend vaartuig een live vertrouwenscijfer van 0-100 scoren voor elke positiebepaling, uit…
 
 # data/search.json
@@ -4111,8 +4104,6 @@ dat-082eb06535a4 = Eenwegs linkbudget (communicatie / linkontwerp)
 dat-a679afae78ab = Demonstrator voor het eenwegs linkbudget (communicatie en linkbudgetten, niveau van afwegingsstudie).
 
 dat-54784c3151cf = Eenwegs linkbudget over de linkvergelijking van CCSDS { "401" } / DSN 810-005: vrijeruimteverlies, C/N₀, Eb/N₀…
-
-dat-8b2ea1b38760 = Open kern, Pro en studie op maat
 
 dat-b182bb36b35f = Kshana Studio openen
 
@@ -5676,9 +5667,6 @@ dat-550979cbd512 = Vat samen hoeveel van een route door gedegradeerde cellen van
 
 # data/verification-matrix.json
 dat-bd135aadc5cf = Posities van zon, maan, Mercurius en Venus uit de DE440-kernel op UTC-epochs (KernelEphemeris)
-
-# data/search.json
-dat-3f341bceaa0e = Ondersteuning en professionele diensten
 
 # data/search.json
 dat-aeb9d7cea04c = Ondersteunde versies
@@ -7550,3 +7538,12 @@ dat-286487acb3db = Controles van de geometrie van zenit en antipode en het verwa
 dat-b8b659cbbefa = Elk meegeleverd scenariobestand ({ "193" }), gegroepeerd per soort, met zijn belangrijkste instellingen.
 
 dat-23cef21a3ad4 = Een korte missieketen die vanuit alleen een binair bestand draait: lancering en opstijging, één rendez-vous in een lage baan om de aarde, één dag van
+
+# data/search.json
+dat-393eed89bcea = Studie op maat
+
+# data/search.json
+dat-2f4b45374fa5 = Gratis, studie op maat, partnerschap
+
+# data/search.json
+dat-23b995a19c2b = Werk met ons samen

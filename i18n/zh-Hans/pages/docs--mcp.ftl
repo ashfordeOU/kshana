@@ -88,8 +88,6 @@ seg-ef90bf1e0b51 = <c1/>是面向<b>Kshana</b>（开源的PNT（定位、导航�
 
 seg-1fddef4e9a49 = Kshana经独立核对的那些数学内容，恰恰是语言模型容易猜错的地方：SGP4（简化通用摄动{ "4" }）轨道外推、IAU（国际天文学联合会）的坐标系、阿伦偏差、GNSS（全球导航卫星系统）可用性与DOP（精度因子）、ARAIM（先进接收机自主完好性监测）保护级、GNSS与INS（惯性导航系统）融合，以及量子传感器模型。提出问题；助手运行一个真实场景，得到带有出处及其VALIDATED或MODELLED标签的性能指标。
 
-seg-d51681f30e8f = 一个开放的引擎居于中心，MCP服务器是其接口之一，与命令行、Rust库、Python、WebAssembly和Kshana Studio、Docker镜像以及JetBrains插件并列；每个接口运行的都是同一个引擎，Kshana Pro依赖它而不对其分叉
-
 seg-2a56e1f52830 = 工具
 
 seg-b847694d91b5 = 依据TOML（Tom's Obvious, Minimal Language）定义运行一个场景；返回摘要及完整的结果JSON（JavaScript对象表示法：性能指标、曲线）。可选的<c1/>以SVG（可缩放矢量图形）返回图表。
@@ -295,3 +293,6 @@ seg-a4a0e399a31e = <c1/>会把<c2/>放到你的<c3/>上（通常为<c4/>）。�
 seg-0757e15070d4 = 该服务器是一个<b>独立的、被排除在工作区之外的crate</b>，有自己的<c1/>，因此官方的Rust MCP SDK（软件开发工具包）<c2/>及其异步运行时绝不会进入已发布的<c3/> crate的依赖图：使用库或Python的用户不会去编译一个他们并不运行的服务器。（最初将它拆出，是因为<c4/>采用<b>edition { "2024" }</b>，需要rustc ≥ { "1.85" }，而主crate当时承诺的是{ "1.75" }。库和本服务器现在都声明{ "1.88" }，即经过安全补丁的<c5/> { "2" }.x以及已升级的RustCrypto crate的下限。）持续集成（CI）单独对该crate设置门禁：针对其锁文件的测试和<c6/>。rmcp的许可证树是干净的（Apache-2.0/MIT/BSD），因此，与它在其他方面所仿照的<c7/>交叉验证crate不同，这次拆分与许可证无关。
 
 seg-b873b39a4921 = { "93" }种内置场景类型及其描述与必填/可选字段——供智能体构造有效场景。
+
+# attr:alt
+seg-b41be8bf8792 = 一个开源引擎位于中心，MCP服务器是它的接口之一，与命令行、Rust库、Python、WebAssembly和Kshana Studio、Docker镜像以及JetBrains插件并列；每种接口都运行同一个引擎

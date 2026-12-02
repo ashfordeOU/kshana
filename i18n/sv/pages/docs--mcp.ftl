@@ -88,8 +88,6 @@ seg-ef90bf1e0b51 = <c1/> är en <a1>Model Context Protocol</a1>-server (MCP) fö
 
 seg-1fddef4e9a49 = Matematiken som Kshana är validerad för är precis där en språkmodell gissar dåligt: SGP4-banpropagering (Simplified General Perturbations { "4" }), IAU:s (International Astronomical Union) referenssystem, Allan-deviationer, tillgänglighet och DOP (dilution of precision) för GNSS (Global Navigation Satellite System), skyddsnivåer för ARAIM (advanced receiver autonomous integrity monitoring), fusion av GNSS och INS (tröghetsnavigeringssystem) samt kvantsensormodeller. Ställ en fråga; assistenten kör ett verkligt scenario och får kvalitetsmått med sitt ursprung och sin etikett VALIDATED eller MODELLED.
 
-seg-d51681f30e8f = En öppen motor i mitten, med MCP-servern som en av dess ytor vid sidan av kommandoraden, Rust-biblioteket, Python, WebAssembly och Kshana Studio, Docker-avbilden och JetBrains-insticksmodulen; varje yta kör samma motor, och Kshana Pro bygger på den utan att förgrena den
-
 seg-2a56e1f52830 = Verktyg
 
 seg-b847694d91b5 = Kör ett scenario från en TOML-definition (Tom's Obvious, Minimal Language); returnerar sammanfattningen + hela resultat-JSON (JavaScript Object Notation: kvalitetsmått, kurvor). Valfri <c1/> returnerar diagrammet som SVG (Scalable Vector Graphics).
@@ -295,3 +293,6 @@ seg-a4a0e399a31e = <c1/> lägger <c2/> på din <c3/> (vanligen <c4/>). Servern t
 seg-0757e15070d4 = Servern är en <b>fristående crate utanför arbetsytan</b> med egen <c1/>, så att den officiella Rust-MCP-SDK:n (software development kit) <c2/> och dess asynkrona körmiljö aldrig hamnar i beroendegrafen för den publicerade crate:n <c3/>: en biblioteks- eller Python-användare kompilerar inte en server de inte kör. (Den delades först ut eftersom <c4/> är <b>edition { "2024" }</b> och kräver rustc ≥ { "1.85" }, medan huvudcrate:n då lovade { "1.75" }. Biblioteket och den här servern deklarerar nu båda { "1.88" }, golvet för den säkerhetslagade <c5/> { "2" }.x och för de uppgraderade RustCrypto-crate:ena.) Kontinuerlig integration (CI) styr den här crate:n för sig — tester och <c6/> mot dess låsfil. rmcp:s licensträd är rent (Apache-2.0/MIT/BSD), så, till skillnad från korsvalideringscrate:n <c7/> som den i övrigt speglar, handlar uppdelningen inte om licensiering.
 
 seg-b873b39a4921 = De { "93" } inbyggda scenariotyperna med beskrivningar + obligatoriska/valfria fält — så att agenten kan konstruera ett giltigt scenario.
+
+# attr:alt
+seg-b41be8bf8792 = En öppen motor i centrum, med MCP-servern som en av dess ytor bredvid kommandoraden, Rust-biblioteket, Python, WebAssembly och Kshana Studio, Docker-avbildningen och JetBrains-pluginet; varje yta kör samma motor

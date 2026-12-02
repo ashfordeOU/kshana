@@ -39,7 +39,7 @@ SITE_ORDER = ["home", "research", "editions"]
 SITE_VIEWS = {
     "home": "Home hero: the mission console and the name line, Kshana · क्षण · the precise instant",
     "research": "Evidence, Published research: the arXiv papers built on the open engine",
-    "editions": "Editions, Same engine, amplified: what Kshana Pro adds to the open engine",
+    "editions": "Work with us: free, custom study and partnership, side by side",
 }
 STRIP_W = MAX_W
 GAP = 24

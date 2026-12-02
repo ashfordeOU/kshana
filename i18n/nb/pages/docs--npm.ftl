@@ -54,13 +54,9 @@ seg-e21e9bb02d00 = <b>Kampanjer</b>: et sammenkjedet oppdrag, en sveip eller et 
 
 seg-ba5057da54e4 = <b>Rapporter, animasjon og eksport</b>: hvert tall med sin enhet og merkelapp; en animert tegning av en kjøring; SP3 (Standard Product { "3" }), CCSDS-banemeldinger (Consultative Committee for Space Data Systems), CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) og SigMF-filer (Signal Metadata Format).
 
-seg-6b43a8c3031e = Én åpen motor i midten, kshana { $version }, med en typet utsendelse over { "75" } typer; rundt den kommandolinjen, Rust-biblioteket, Python, WebAssembly og Kshana Studio, MCP-serveren, Docker-avbildet og JetBrains-tillegget; under den Kshana Pro, et proprietært overlegg som avhenger av den åpne motoren og aldri forker den
-
 seg-ea6f46d62e7b = Den samme scenariofilen gir de samme bytene på hver flate. MCP er Model Context Protocol: <a1><c1/></a1> lar en KI-assistent (kunstig intelligens) kjøre motoren.
 
 seg-f51b0a8cd30e = Seks artikler på arXiv er bygd på den åpne motoren, hver med kommandoen bak: <a1>arXiv:{ "2606.22054" }</a1> (optimismegapet hos interferensdetektorer), <a2>arXiv:{ "2606.24210" }</a2> (et betinget beskyttelsesnivå for tidssynkronisering), <a3>arXiv:{ "2607.05415" }</a3> (hvor stabil en PNT-robusthetsscore er), <a4>arXiv:{ "2607.02566" }</a4> (observerbarhet for månestasjoner på overflaten med interferometri med svært lang grunnlinje), <a5>arXiv:{ "2607.06212" }</a5> (geometri ved månens sørpol og overflatebeacons) og <a6>arXiv:{ "2610.23871" }</a6> (cislunar navigasjon som et observerbarhetsproblem: buelengde, Gram-konditionering og Doppler-vektstangen). Se <a7>Forskning</a7>.
-
-seg-dad7832bf2d2 = Hele motoren er gratis under AGPL-3.0. Kshana Pro, et proprietært overlegg som avhenger av den åpne motoren og aldri forker den, og skreddersydde studier tilbys på kontrakt fra Ashforde® OÜ: <a1>contact@ashforde.org</a1>. Det er ingen priser; se <a2>docs/PRO.md</a2>.
 
 seg-d217f23af0c2 = Les mer
 
@@ -89,3 +85,9 @@ seg-fd6daa52df11 = { "176" } av { "412" } funksjoner validert mot uavhengige eks
 seg-4a3ebec6d011 = <b>{ "176" } av { "412" }</b> funksjoner validert mot uavhengige eksterne referanser; { "232" } ærlig merket som modellert, { "4" } eid av partnere. Hver funksjon har én merkelapp i et maskinkontrollert register: VALIDATED (en uavhengig ekstern referanse stemmer: reelle data, en uavhengig implementering eller publiserte referansevektorer), MODELLED (internt konsistent, og sagt høyt) eller PARTNER (en maskinvarepartner eier den). Blant kontrollene: alle { "666" } SGP4-vektorer (Simplified General Perturbations { "4" }) fra AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 til { "4.12" } mm, og Cowell-kraftmodellen til { "0.08" } m mot Orekit { "12.2" }.
 
 seg-d69651a71fbe = Hvordan en funksjon får sin merkelapp: funksjon, uavhengig referanse, test, registermerkelapp. Verifikasjonsstatusen for alle { "412" } funksjoner: { "176" } validert, { "232" } modellert, { "4" } eid av partnere
+
+# attr:alt
+seg-297f274cff37 = Én åpen motor i sentrum, kshana { $version }, med en typet fordeling over { "75" } typer; rundt den kommandolinjen, Rust-biblioteket, Python, WebAssembly og Kshana Studio, MCP-serveren, Docker-imaget og JetBrains-utvidelsen
+
+# text
+seg-2a0c0ee20fdb = Hele motoren er gratis under AGPL-3.0. Når et program trenger mer enn den åpne motoren, finnes det to veier, og hver begynner med en melding til Ashforde® OÜ (<a1>contact@ashforde.org</a1>): en skreddersydd studie, en MODELLED studie av PNT-robustheten til systemet ditt, gjort for deg med den åpne motoren, eller et partnerskap, felles arbeid med data, maskinvare eller forskning som den åpne motoren kan kontrollere. Det finnes ingen priser; se <a2>Jobb med oss</a2>.

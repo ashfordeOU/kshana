@@ -141,9 +141,6 @@ seg-26c2c51a2409 = Conjuntos de elementos de duas linhas, colados aqui: lidos ne
 # geometry/index.html
 seg-277e0df0547c = Configurações
 
-# advanced/index.html
-seg-280926ba03ec = Precisa de um gêmeo digital de relógio calibrado para o seu dispositivo, de um estudo comparativo com um pacote de evidências de nível de auditoria ou de uma integração de código fechado? Isso é o Kshana Pro, disponível sob contrato. <a1>Solicitar uma avaliação</a1> · <a2>Fale conosco sobre uma licença comercial</a2> · <a3>Solicitar um estudo</a3>
-
 # index.html
 seg-2a56e1f52830 = Ferramentas
 
@@ -793,9 +790,6 @@ seg-bbdd5511b2d4 = Escolher uma rota…
 seg-bd17501804af = Exemplo sintético
 
 # advanced/index.html
-seg-bdb4733dec65 = Edições
-
-# advanced/index.html
 seg-bdf48a0aa8ee = Saúde do filtro <s1>autoconsistência de Kalman</s1>
 
 # training/index.html
@@ -822,9 +816,6 @@ seg-c7d4820fefdf = não observada
 
 # trust/index.html
 seg-c822f981cfcf = Portão
-
-# index.html
-seg-ca95c1e1237a = Precisa de um gêmeo digital calibrado do seu próprio dispositivo, de um pacote de evidências de nível de auditoria ou de uma integração de código fechado? Isso é o <a1>Kshana Pro</a1>, sob contrato.
 
 # training/index.html
 seg-cae10fb9bff8 = Cenário
@@ -1044,12 +1035,21 @@ seg-fd4e582c272e = Escolha um ou mais arquivos <c1/> ou <c2/>. Os arquivos ADS-B
 # geometry/index.html
 seg-fd600e95e731 = <b>O skyplot</b> é o céu visto do lugar: cada marca é um satélite em seu azimute (rumo de bússola) e sua elevação (ângulo acima do horizonte). A cor e a forma indicam a que constelação ele pertence.
 
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: um gêmeo digital de relógio calibrado para o seu dispositivo, um estudo comparativo com um pacote de evidências de nível de auditoria ou uma integração de código fechado, disponível sob contrato. <a2>Solicitar uma avaliação</a2> · <a3>Fale conosco sobre uma licença comercial</a3> · <a4>Solicitar um estudo</a4>
-
 # advanced/index.html
 seg-fdb067cc01c0 = Abrir o registro de validação
 
 # observatory/index.html
 # c1: docs/observatory/METHOD.md
 seg-ff19c890942d = Todo valor é MODELLED: não há verdade de referência nem referência externa independente. A nota do método é <c1/> no repositório.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Trabalhe conosco</a1>: um estudo MODELLED do seu próprio sistema, feito com o motor aberto, ou uma parceria sobre dados, hardware ou pesquisa. <a2>Solicitar um estudo</a2> · <a3>Propor uma parceria</a3> · <a4>Fale conosco sobre uma licença comercial</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Precisa de um estudo MODELLED do seu próprio sistema, ou de uma parceria sobre dados, hardware ou pesquisa? <a1>Trabalhe conosco</a1>. <a2>Solicitar um estudo</a2> · <a3>Propor uma parceria</a3> · <a4>Fale conosco sobre uma licença comercial</a4>
+
+# index.html
+seg-b3ff5760ecfb = Precisa de um estudo MODELLED do seu próprio sistema, ou de uma parceria sobre dados, hardware ou pesquisa? <a1>Trabalhe conosco</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Trabalhe conosco

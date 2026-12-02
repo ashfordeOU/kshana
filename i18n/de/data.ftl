@@ -1737,9 +1737,6 @@ dat-c369496b9023 = Cursor (ein Klick)
 # studio/channels.json
 dat-b8bdd8b894a0 = Cursor-Nutzer
 
-# data/search.json
-dat-6811a4880649 = Individuelle Arbeiten und Studien
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = Erkennungslatenz und ARL der CUSUM-Änderungserkennung
 
@@ -1982,9 +1979,6 @@ dat-b6fd1a171082 = Das Safety Information Bulletin der EASA ist informativ, nich
 
 # data/search.json
 dat-4e0e57ddc8bb = Ökosystem und Reife (ehrlich nachgehalten, keine Fähigkeit des Codes)
-
-# data/search.json
-dat-cfd58acc63bb = Editionen: kostenlos und Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Effektive Architekturvielfalt = inverse Simpson-Zahl / Hill-Zahl der Ordnung 2 mit 1/Σpᵢ² über die Quellenqualitäten je Unabhängigkeitsgruppe (der Diversitätsterm im Resilienzwert)
@@ -3201,8 +3195,6 @@ dat-94631dd6553d = Kshana-Szenario zur Mondinfrastruktur: od-consistency. MODELL
 
 dat-d81c2d0b95b9 = Kshana-Szenario zur Mondinfrastruktur: space-tie. MODELLED; Entwurf, Eingaben und Zielwerte sind
 
-dat-b8fc6290e9b9 = Kshana Pro
-
 dat-c3cf36041fa0 = kshana receiver-trust kann für ein bewegtes Schiff eine laufende Vertrauenszahl von 0-100 für jede Positionslösung bewerten, aus…
 
 dat-355baa93b96b = kshana receiver-trust liest ein Log eines realen Empfängers für globale Navigationssatellitensysteme (GNSS), führt Vertrauens-…
@@ -4344,8 +4336,6 @@ dat-082eb06535a4 = Einweg-Link-Budget (Kommunikation / Link-Entwurf)
 dat-a679afae78ab = Demonstrator für das Einweg-Link-Budget (Kommunikation und Link-Budgets, Stufe Abwägungsstudie).
 
 dat-54784c3151cf = Einweg-Link-Budget über die Link-Gleichung CCSDS { "401" } / DSN 810-005: Freiraumdämpfung, C/N₀, Eb/N₀ …
-
-dat-8b2ea1b38760 = Offener Kern, Pro und maßgeschneiderte Studie
 
 dat-b182bb36b35f = Kshana Studio öffnen
 
@@ -5606,8 +5596,6 @@ dat-dc9b25bfd526 = Studiensuiten
 dat-550979cbd512 = Fasst zusammen, welcher Anteil einer Route durch gestörte Zellen einer oder mehrerer Störungskarten verläuft (`kshana route-exposure`): für jede Karte (eine je Quelle und UTC-Tag, das GeoJSON, das `build_interference_map` liefert) die Routenlänge und die Anteile ihrer Länge in gestörten Zellen, in nicht gestörten Zellen, in Zellen mit zu wenigen Stichproben für eine Bewertung und in nicht beobachteten Zellen.
 
 dat-bd135aadc5cf = Positionen von Sonne, Mond, Merkur und Venus aus dem DE440-Kernel zu UTC-Epochen (KernelEphemeris)
-
-dat-3f341bceaa0e = Support und professionelle Dienstleistungen
 
 dat-aeb9d7cea04c = Unterstützte Versionen
 
@@ -7493,3 +7481,12 @@ dat-286487acb3db = Prüfungen der Geometrie von Zenit und Antipode und die erwar
 dat-b8b659cbbefa = Jede mitgelieferte Szenariodatei ({ "193" }), nach Art gruppiert, mit ihren wichtigsten Einstellungen.
 
 dat-23cef21a3ad4 = Ein kurzer Missionsstrang, der allein aus einer Binärdatei läuft: Start und Aufstieg, ein Rendezvous im niedrigen Erdorbit, ein Tag von
+
+# data/search.json
+dat-393eed89bcea = Individuelle Studie
+
+# data/search.json
+dat-2f4b45374fa5 = Kostenlos, individuelle Studie, Partnerschaft
+
+# data/search.json
+dat-23b995a19c2b = Mit uns arbeiten

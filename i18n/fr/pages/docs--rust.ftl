@@ -54,18 +54,12 @@ seg-e21e9bb02d00 = <b>Campagnes</b> : une mission enchaînée, un balayage ou u
 # text
 seg-ba5057da54e4 = <b>Rapports, animation et exportations</b> : chaque valeur avec son unité et son étiquette ; un dessin animé d'une exécution ; des fichiers SP3 (Standard Product { "3" }), des messages d'orbite CCSDS (Consultative Committee for Space Data Systems), CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) et SigMF (Signal Metadata Format).
 
-# attr:alt
-seg-6b43a8c3031e = Un moteur ouvert au centre, kshana { $version }, avec une répartition typée sur { "75" } types de scénario ; autour de lui, la ligne de commande, la bibliothèque Rust, Python, WebAssembly et Kshana Studio, le serveur MCP, l'image Docker et le greffon JetBrains ; en dessous, Kshana Pro, une surcouche propriétaire qui dépend du moteur ouvert et ne le fork jamais
-
 # text
 # c1: kshana-mcp
 seg-ea6f46d62e7b = Le même fichier de scénario donne les mêmes octets sur chaque interface. MCP est le Model Context Protocol : <a1><c1/></a1> permet à un assistant d'IA (intelligence artificielle) d'exécuter le moteur.
 
 # text
 seg-f51b0a8cd30e = Six articles sur arXiv reposent sur le moteur ouvert, chacun avec la commande qui le sous-tend : <a1>arXiv:{ "2606.22054" }</a1> (l'écart d'optimisme des détecteurs d'interférence), <a2>arXiv:{ "2606.24210" }</a2> (un niveau de protection conditionnel de la synchronisation temporelle), <a3>arXiv:{ "2607.05415" }</a3> (la stabilité d'un score de résilience PNT), <a4>arXiv:{ "2607.02566" }</a4> (l'observabilité des stations de surface lunaire par interférométrie à très longue base), <a5>arXiv:{ "2607.06212" }</a5> (géométrie polaire sud lunaire et balises de surface) et <a6>arXiv:{ "2610.23871" }</a6> (la navigation cislunaire comme problème d'observabilité : longueur d'arc, conditionnement du gramien et effet de levier Doppler). Voir <a7>Recherche</a7>.
-
-# text
-seg-dad7832bf2d2 = Tout le moteur est libre sous l'AGPL-3.0. Kshana Pro, une surcouche propriétaire qui dépend du moteur ouvert et ne le fork jamais, et des études sur mesure sont disponibles sous contrat auprès d'Ashforde® OÜ : <a1>contact@ashforde.org</a1>. Il n'y a pas de tarifs ; voir <a2>docs/PRO.md</a2>.
 
 # text
 seg-d217f23af0c2 = En savoir plus
@@ -275,3 +269,9 @@ seg-fd6daa52df11 = { "176" } capacités sur { "412" } vérifiées par rapport à
 seg-4a3ebec6d011 = <b>{ "176" } sur { "412" }</b> capacités vérifiées par rapport à des références externes indépendantes ; { "232" } honnêtement étiquetées modélisées, { "4" } détenues par un partenaire. Chaque capacité porte une étiquette dans un registre vérifié par machine : VALIDATED (une référence externe indépendante concorde : données réelles, implémentation indépendante ou vecteurs de référence publiés), MODELLED (cohérent en interne, et dit à voix haute) ou PARTNER (un partenaire matériel la détient). Parmi les vérifications : les { "666" } vecteurs SGP4 (Simplified General Perturbations { "4" }) de l'AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 à { "4.12" } mm, et le modèle de forces de Cowell à { "0.08" } m près par rapport à Orekit { "12.2" }.
 
 seg-d69651a71fbe = Comment une capacité obtient son étiquette : capacité, référence indépendante, test, étiquette du registre. L'état de vérification sur l'ensemble des { "412" } capacités : { "176" } vérifiées, { "232" } modélisées, { "4" } détenues par un partenaire
+
+# attr:alt
+seg-297f274cff37 = Un seul moteur ouvert au centre, kshana { $version }, avec un répartiteur typé sur { "75" } types ; autour, la ligne de commande, la bibliothèque Rust, Python, WebAssembly et Kshana Studio, le serveur MCP, l'image Docker et le plugin JetBrains
+
+# text
+seg-2a0c0ee20fdb = Le moteur entier est gratuit sous AGPL-3.0. Quand un programme a besoin de plus que le moteur ouvert, il existe deux voies, et chacune commence par un message à Ashforde® OÜ (<a1>contact@ashforde.org</a1>) : une étude sur mesure, une étude MODELLED de la résilience PNT de votre système réalisée pour vous avec le moteur ouvert, ou un partenariat, un travail commun sur des données, du matériel ou une recherche que le moteur ouvert peut vérifier. Il n'y a pas de prix ; voir <a2>Travailler avec nous</a2>.

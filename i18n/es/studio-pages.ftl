@@ -141,9 +141,6 @@ seg-26c2c51a2409 = Conjuntos de elementos de dos líneas, pegados aquí: se leen
 # geometry/index.html
 seg-277e0df0547c = Ajustes
 
-# advanced/index.html
-seg-280926ba03ec = ¿Necesita un gemelo digital de reloj calibrado para su dispositivo, un estudio comparativo con un paquete de evidencias de calidad de auditoría o una integración de código cerrado? Eso es Kshana Pro, disponible bajo contrato. <a1>Solicitar una evaluación</a1> · <a2>Hable con nosotros sobre una licencia comercial</a2> · <a3>Solicitar un estudio</a3>
-
 # index.html
 seg-2a56e1f52830 = Herramientas
 
@@ -793,9 +790,6 @@ seg-bbdd5511b2d4 = Elegir una ruta…
 seg-bd17501804af = Ejemplo sintético
 
 # advanced/index.html
-seg-bdb4733dec65 = Ediciones
-
-# advanced/index.html
 seg-bdf48a0aa8ee = Salud del filtro <s1>autoconsistencia de Kalman</s1>
 
 # training/index.html
@@ -822,9 +816,6 @@ seg-c7d4820fefdf = no observada
 
 # trust/index.html
 seg-c822f981cfcf = Compuerta
-
-# index.html
-seg-ca95c1e1237a = ¿Necesita un gemelo digital calibrado de su propio dispositivo, un paquete de evidencias de calidad de auditoría o una integración de código cerrado? Eso es <a1>Kshana Pro</a1>, bajo contrato.
 
 # training/index.html
 seg-cae10fb9bff8 = Escenario
@@ -1044,12 +1035,21 @@ seg-fd4e582c272e = Elija uno o más archivos <c1/> o <c2/>. Los archivos ADS-B y
 # geometry/index.html
 seg-fd600e95e731 = <b>El skyplot</b> es el cielo visto desde el lugar: cada marca es un satélite en su acimut (rumbo de brújula) y su elevación (ángulo sobre el horizonte). El color y la forma indican a qué constelación pertenece.
 
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: un gemelo digital de reloj calibrado para su dispositivo, un estudio comparativo con un paquete de evidencias de calidad de auditoría o una integración de código cerrado, disponible bajo contrato. <a2>Solicitar una evaluación</a2> · <a3>Hable con nosotros sobre una licencia comercial</a3> · <a4>Solicitar un estudio</a4>
-
 # advanced/index.html
 seg-fdb067cc01c0 = Abrir el registro de validación
 
 # observatory/index.html
 # c1: docs/observatory/METHOD.md
 seg-ff19c890942d = Cada cifra es MODELLED: no hay verdad de referencia ni referencia externa independiente. La nota del método es <c1/> en el repositorio.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Trabajar con nosotros</a1>: un estudio MODELLED de su propio sistema, hecho con el motor abierto, o una colaboración sobre datos, hardware o investigación. <a2>Solicitar un estudio</a2> · <a3>Proponer una colaboración</a3> · <a4>Hable con nosotros sobre una licencia comercial</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = ¿Necesita un estudio MODELLED de su propio sistema, o una colaboración sobre datos, hardware o investigación? <a1>Trabajar con nosotros</a1>. <a2>Solicitar un estudio</a2> · <a3>Proponer una colaboración</a3> · <a4>Hable con nosotros sobre una licencia comercial</a4>
+
+# index.html
+seg-b3ff5760ecfb = ¿Necesita un estudio MODELLED de su propio sistema, o una colaboración sobre datos, hardware o investigación? <a1>Trabajar con nosotros</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Trabajar con nosotros

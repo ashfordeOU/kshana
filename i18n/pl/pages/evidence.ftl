@@ -2240,10 +2240,6 @@ seg-1d45f4717196 = Z repozytorium
 
 seg-b366150de755 = Zamów badanie
 
-seg-ac7e1a5e344a = Pro
-
-seg-6d3d0f8c9b7c = Poproś o ocenę Pro
-
 seg-8f101c803442 = Każda możliwość nosi <s1>swój dowód.</s1>
 
 seg-4f6445e5dd61 = Macierz weryfikacji <b>v{ $version }</b>
@@ -2259,8 +2255,6 @@ seg-8a1cef0b9561 = Sprawdzone: niezależna zewnętrzna wyrocznia się zgadza
 seg-d5c32303297d = Przeczytaj rejestr
 
 seg-f6112ab2dfdf = Rejestr, wyniki, stempel odtwarzalności i testy, które za nimi stoją, są w całości w otwartym silniku.
-
-seg-69df15091cab = Pakuje dowody w odtwarzalny pakiet dowodowy klasy audytowej dla komisji przeglądowej. <a1>Zobacz poniżej</a1>
 
 seg-9906d9824f3e = Odpowiada na Twoje własne pytanie z tymi samymi etykietami, nie jest certyfikacją. <a1>Zobacz poniżej</a1>
 
@@ -3184,8 +3178,6 @@ seg-7091847e1c77 = Opublikowany model lub udokumentowany wybór modelowania, tes
 
 seg-1d17589ad647 = Inżynieria platformy statku kosmicznego, ładunek nawigacyjny i sprzęt antenowy, sprzęt ładunku kwantowego oraz zapewnienie produktu dla sprzętu lotniczego. { -brand } nie rości sobie żadnego z nich; należą do partnera.
 
-seg-5af3d58e83fa = <b>Z Pro:</b> <b>dossier misji</b> sprawdza każde wymaganie względem prawdziwych przebiegów i zachowuje te etykiety w swojej macierzy weryfikacji: wymaganie spełnione na podstawie MODELLED lub PARTNER jest oznaczane. <a1>Zobacz prawdziwe dossier</a1>
-
 seg-400016e22379 = Rejestr walidacji
 
 seg-20ec758fe328 = Każdy wiersz podaje swoje wymaganie, status i moduł, który je realizuje. Otwórz wiersz, by zobaczyć jego wyrocznię i testy, lub wybierz dziedzinę, by zawęzić.
@@ -3680,8 +3672,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 
 seg-17ab1aee875b = Wygenerowano z macierzy weryfikacji silnika i przypięto testem. Przewiń listę albo otwórz wiersz, by zobaczyć jego możliwość, wyrocznię i testy. Pełna tabela, wszystkie kolumny naraz, jest w dokumentacji: <a1>Opis możliwości</a1>.
 
-seg-41da0459d87a = Potrzebny jest ten rejestr (ledger) jako odtwarzalny pakiet dowodowy klasy audytowej dla komisji przeglądowej? <a1>Kshana Pro go przygotowuje</a1>.
-
 seg-72a49f4a8a52 = Odtwarzalne domyślnie
 
 seg-fa37e615f55e = Uruchom ponownie. Te same liczby.
@@ -3727,16 +3717,6 @@ seg-48fb720acd5b = Obsługuje formaty, których już się używa w zgłoszeniach
 seg-4f2bf101ab05 = { "18" } norm i formatów zaimplementowanych w silniku. Zielony znacznik oznacza, że sprawdzono je względem rzeczywistych danych, opublikowanego przykładu albo niezależnej implementacji wzorcowej.
 
 seg-4dbf9694677e = Gdy przegląd wymaga więcej
-
-seg-481e625b04be = Te same dowody, w pakiecie albo wykonane na zamówienie.
-
-seg-d2c76b1353a9 = Silnik i wszystko powyżej pozostaje darmowe. Dwie płatne ścieżki opierają się na tym, na podstawie umowy.
-
-seg-1e1e6d431868 = Kshana Pro: dossier misji i pakiet dowodowy
-
-seg-20582558a93f = Kshana Pro pakuje odtwarzalnie dowody, o które prosi komisja przeglądowa lub zakupowa. Opiera się na: tym rejestrze (ledger), w którym każda możliwość wskazuje swoją wyrocznię i swój test, oraz na stemplu, który niesie każdy wynik. Jednym poleceniem dossier misji sprawdza każde wymaganie na rzeczywistych przebiegach i zapisuje macierz weryfikacji z jej otwartymi pozycjami oraz PDF (Portable Document Format).
-
-seg-1c8effb9400a = Zobacz prawdziwe dossier
 
 seg-c24f4ecd4d42 = Badanie na zamówienie: odpowiedź na zadane pytanie
 
@@ -4135,3 +4115,21 @@ seg-c321a2dafd3e = Wszystkie { "412" }
 seg-bc4726a0baf1 = Modelowane { "232" }
 
 seg-40e80b22723c = Rejestr walidacji, { "412" } wierszy, z przewijaniem
+
+# text
+seg-4915d6a4e775 = Partnerstwo
+
+# text
+seg-44895841a3fe = Zaproponuj partnerstwo
+
+# text
+seg-d1397785f2cd = Te same dowody, wykonane za Ciebie lub rozwijane razem.
+
+# text
+seg-d054810dd301 = Silnik i wszystko powyżej pozostają darmowe. Dwie drogi opierają się na nich i każda zaczyna się od wiadomości.
+
+# text
+seg-8f03d481b909 = Partnerstwo: wyrocznia, której rejestr nie ma
+
+# text
+seg-fb7eb4fc290a = Partnerzy badawczy wnoszą niezależną wyrocznię, która może przesunąć wiersz MODELLED w stronę VALIDATED, albo scenariusz, który silnik powinien obejmować. Partnerzy sprzętowi są właścicielami wierszy oznaczonych PARTNER; Kshana nie ma dla nich wyroczni.

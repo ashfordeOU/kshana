@@ -146,9 +146,6 @@ seg-ea7fba14ee58 = Núcleo libre
 seg-b3f3fc0fd6ff = Todo lo que se muestra en esta página: todos los tipos de escenario, archivos de escenario, bandas, relojes y cuerpos se ejecutan en el motor abierto bajo la AGPL-3.0 (Licencia Pública General de Affero de GNU, versión { "3" }), sin restricción de funciones.
 
 # text
-seg-311e7a7d55dc = Se indica dónde se apoya en una capacidad: el optimizador de diseño, la incertidumbre y la sensibilidad, el dosier de misión, los gemelos de reloj calibrados y los estudios comparativos clasificados. <a1>Qué añade Pro</a1>
-
-# text
 seg-a613a7447e3f = Estudio a medida
 
 # text
@@ -725,10 +722,6 @@ seg-982938fe53bc = Clase de oscilador de a bordo ultraestable/óptico, FM blanca
 seg-2adc3374e996 = El id de cada modelo y su procedencia se leen de los archivos de escenario.
 
 # text
-# c1: clock
-seg-0aa1e4562dac = Kshana Pro calibra un <b>gemelo digital del reloj</b> según el presupuesto de Allan publicado de su dispositivo, construido sobre el tipo de escenario <c1/> y las clases anteriores. <a1>Qué añade Pro</a1>
-
-# text
 seg-0d9353d25bc6 = Se pierde GNSS. ¿Dónde está cada reloj después de <s1>{ "10" } min</s1>?
 
 # text
@@ -861,9 +854,6 @@ seg-91e8a9dca129 = Reloj de equipo Ethernet síncrono mejorado (eEEC), modo enga
 seg-f6f1b242019f = Ambas tablas se leen de <c1/>; el tipo de escenario <c2/> comprueba un reloj frente a cualquier máscara.
 
 # text
-seg-b291c1ae1f5c = Kshana Pro calibra un gemelo digital del reloj según el presupuesto de Allan publicado de un dispositivo y lo comprueba con el estimador de desviación de Allan del motor abierto; un gemelo de su propio dispositivo se construye bajo contrato. <a1>Qué añade Pro</a1>
-
-# text
 # c1: telecom-timing
 seg-f65bf4f57e2f = Holdover de telecomunicaciones: MTIE y TDEV de un Microchip 8040C, rendimiento estándar <c1/>
 
@@ -980,9 +970,6 @@ seg-aa924d59476b = Métrica del mapa
 
 # text
 seg-59a109b36eea = T+{ "00" }:{ "00" }
-
-# text
-seg-e5f00e27b617 = <b>Con Pro:</b> el optimizador de diseño devuelve el <b>frente de Pareto</b> de todo un espacio de diseño de constelaciones alrededor de la Tierra, la Luna o Marte, con cada diseño del frente escrito como un archivo de escenario sencillo, y un <b>estudio comparativo clasificado</b> compara arquitecturas según una figura de mérito. <a1>Ver un frente real</a1>
 
 # text
 seg-2d6cfb3452e3 = El sistema solar · tipo de escenario solar-system
@@ -1318,9 +1305,6 @@ seg-ff2823b929b3 = Eventos de la ejecución encadenada
 
 # text
 seg-17c200a01fea = Kshana Studio reproduce cada campaña en su navegador; el comando y el archivo de escenario reproducen cada ejecución, y se publica el informe propio de la ejecución encadenada.
-
-# text
-seg-dd2809ea9a6a = <b>Con Pro:</b> las incertidumbres declaradas de las entradas dan <b>bandas de confianza</b>, la probabilidad de respetar un límite y una clasificación de las entradas que determinan el resultado, a lo largo de miles de ejecuciones que se pueden detener y reanudar. <a1>Ver una banda real</a1>
 
 # text
 seg-2b2aa3298f26 = Hágalo suyo · Kshana Studio
@@ -2461,53 +2445,8 @@ seg-16cf26093bf0 = <c1/><a1>quantum-pnt-demonstrator.suite</a1>
 seg-6cb4a75cb2f0 = Nada coincide con ese filtro.
 
 # text
-# c1: clock
-# c2: lunar-time-offset
-# c3: timetransfer
-# c4: quantum-time-transfer
-# c5: lunar-time-budget
-# c6: telecom-timing
-# c7: slot-timing
-seg-ec1a22002e13 = <b>Pro: gemelo de reloj calibrado</b> se apoya en <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>, <c7/>. <a1>Ver qué añade</a1>
-
-# text
-# c1: sweep
-# c2: sweep-nd
-# c3: combined-altpnt
-# c4: quantum-trade
-# c5: hybrid-optical-rf
-# c6: conflict-resilience
-seg-cc88295c3e2e = <b>Pro: estudio comparativo clasificado</b> se apoya en <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>. <a1>Ver qué añade</a1>
-
-# text
 # c1: impairment-eval
 seg-62942b0a2127 = <b>Estudio a medida</b> se apoya en <c1/>. <a1>Ver qué añade</a1>
-
-# text
-# c1: constellation-design
-seg-8cec53de04c5 = <b>Pro: optimizador de diseño</b> se apoya en <c1/>. <a1>Ver qué añade</a1>
-
-# text
-# c1: clock
-# c2: leo-pnt-chain
-seg-4bdca619acb5 = <b>Pro: incertidumbre y sensibilidad</b> se apoya en <c1/>, <c2/>. <a1>Ver qué añade</a1>
-
-# text
-# c1: body-pnt
-# c2: campaign
-# c3: constellation-design
-# c4: leo-pnt-chain
-# c5: spectrum
-seg-35d8381e7605 = <b>Pro: dosier de misión</b> se apoya en <c1/>, <c2/>, <c3/>, <c4/>, <c5/>. <a1>Ver qué añade</a1>
-
-# text
-# c1: campaign
-seg-08d3c155a74d = <b>Pro: vigilancia de campañas</b> se apoya en <c1/>. <a1>Ver qué añade</a1>
-
-# text
-# c1: constellation-design
-# c2: leo-signal
-seg-ff9c1f190eb6 = <b>Pro: coexistencia espectral</b> se apoya en <c1/>, <c2/>. <a1>Ver qué añade</a1>
 
 # text
 seg-219302489147 = El tipo de escenario tiene filas validadas en el registro

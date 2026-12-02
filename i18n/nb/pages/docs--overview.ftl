@@ -332,8 +332,6 @@ seg-6499faeb5966 = Status for SonarQube Cloud-kvalitetsporten
 
 seg-ca94ec23de8d = <a1><s1>Lisens: AGPL-3.0-only</s1></a1> <br/> <a2><s2>DOI 10.5281/zenodo.20528627, Zenodo-konseptposten for hver utgivelse</s2></a2>
 
-seg-51c45cd1350f = En kommersiell lisens er tilgjengelig fra Ashforde® OÜ, se Utgaver
-
 seg-a3d12dac7f28 = kshana på crates.io, den gjeldende publiserte versjonen
 
 seg-d17b70e21038 = kshana på PyPI, den gjeldende publiserte versjonen
@@ -355,8 +353,6 @@ seg-a8a63025f686 = <a1>Hvordan en kjøring fungerer</a1>, <a2>Oppdrag</a2>
 seg-c2064e375612 = <a1>Evidens</a1>: registeret, <a2>funksjonsdomener</a2>
 
 seg-23e2c8d83f87 = <a1>Installasjon</a1>, <a2>Arkitektur</a2> (og <a3>diagrammene</a3>), <a4>AI-assistent</a4>
-
-seg-aef054bb3ad9 = <a1>Utgaver</a1>, <a2>Forskning</a2>, <a3>Siter</a3>, <a4>Lisens</a4>
 
 seg-371775dc255d = <a1>Referanse</a1>: bruk, scenarioformat, utdata, depotstruktur, FAQ, feilsøking, versjonering, veikart, bidrag, dokumentasjon
 
@@ -543,8 +539,6 @@ seg-48e01a0f5cb8 = Åpningsskjermen i den enkle visningen, og den avanserte visn
 seg-6d955a8881fd = Studioets kildekode og byggenotatene står i <a1><c1/></a1>.
 
 seg-655d43f8ee92 = Nettstedet
-
-seg-8a4b804467d2 = Resten av <a1>kshana.dev</a1> er bygget fra dette depotets egne filer og motorkjøringer: oppdrag, funksjoner, evidensregisteret, den publiserte forskningen og utgavene.
 
 seg-921d30a36374 = hvordan en jammer tar GNSS L-båndet, bånd for bånd, sekund for sekund
 
@@ -1170,8 +1164,6 @@ seg-58ea673e61fc = Ved siden av <c1/> tilbyr modulen <c2/> (JSON, SVG og enlinje
 
 seg-f589eb87e902 = npm-pakken er hele motoren kompilert til WebAssembly. I Node.js gir du binærfilen til <c1/>; i en nettleser henter <c2/> den (se <a1><c3/></a1>).
 
-seg-7488a0b0a215 = Én åpen motor står i sentrum, og hver flate kjører den: kommandolinjen, Rust-biblioteket, Python, WebAssembly og Kshana Studio, MCP-serveren, Docker-avbildningen og JetBrains-programtillegget. Den samme scenariofilen gir de samme bytene på hver. Kshana Pro ligger oppå som et eget overlegg som avhenger av motoren og aldri forgrener den.
-
 seg-9ac1f9e2d1b1 = Inne i motoren: domenelagene og verifikasjonsregisteret
 
 seg-4e894b853889 = <b>Én motor, mange inngangsdører.</b> En enkelt Rust-kjerne (<c1/>) kjører hvert scenario, nådd gjennom en CLI, en Python-utvidelse, en WebAssembly-modul i nettleseren, en <b>MCP-server</b> for AI-agenter og et <b>JetBrains IDE-programtillegg</b> — som alle munner ut i én <c2/>-dispatch. Inne i den kobles sensorpakkene til et felles grensesnitt for feilmodeller; ved siden av dem ligger et <b>referansesystemlag</b> (IAU 2006/2000A presesjon–nutasjon og den CIO-baserte GCRS↔ITRS-reduksjonen), et <b>astrodynamikk-/numerisk lag</b> (analytisk SGP4/SDP4 <b>og</b> en numerisk Cowell-propagator med sin EGM2008-/perturbasjonskraftmodell, manøverutforming og banebestemmelse), et <b>integritets-/GNSS-lag</b> (RAIM/ARAIM, SBAS, måledomenet, jamming, cislunar), et <b>fusjons-/alt-PNT-lag</b> (GNSS/INS-estimatorene og kartsammenstillerne for tyngde/terreng/magnetfelt), et <b>lag for dypt rom og Månen</b> (radiometrisk Mars-PNT og månens PNT-suite, med evidensnivået for hver del i matrisen — LTC-tid, VLBI, felles OD+klokke, realisering av referansesystem, tjenestevolum, differensiell PNT, interoperabilitet), et <b>oppdragsanalyselag</b> (budsjetter for oppskyting / innstigning / dekning / peking / overflyvning / link og romværmiljøet) og det åpne <b>laget for robusthets- og maskinlæringsstudier</b> (RPCF-robusthetsscoring, optimismegapet for RF-forstyrrelser og demonstratoren for kvanteaktivert PNT) hvis reproduserbare artefakter bygger på de validerte kjernene.
@@ -1320,17 +1312,7 @@ seg-d95bbb38e253 = LunaNet Augmented Forward Signal kontrollert mot LNIS V5 AD1 
 
 seg-d958c43ba8c1 = Den signerte laboratoriepakken for rundtur: scenario, <c1/>-dokument, mottakerlogg og score knyttet sammen med hasher
 
-seg-22377c58ecb2 = Hele motoren er gratis. Kshana Pro og skreddersydde studier er for programmer som trenger mer, og hver betalt vei begynner med en melding: det finnes ingen priser her.
-
 seg-a91762c0aabe = Gratis
-
-seg-af56c940e13a = et proprietært overlegg på den samme motoren, under kontrakt
-
-seg-cd381d248ffb = en MODELLED studie av PNT-robustheten i systemet ditt, utført for deg
-
-seg-c25a3f546887 = AGPL-3.0 (GNU Affero General Public License, versjon { "3" }), eller en kommersiell lisens
-
-seg-985c916fc71f = proprietær
 
 seg-3efb1ab7f428 = kontrakt
 
@@ -1338,55 +1320,7 @@ seg-dddd771482a1 = Slik kommer du i gang
 
 seg-27546f4004b9 = <a1>installer</a1> eller åpne <a2>kshana.dev</a2>
 
-seg-ed09a7073af5 = be om en Pro-evaluering
-
 seg-68340a1233ff = be om en studie
-
-seg-fedf4c64c70b = Hva Pro er, med ordene til <a1><c1/></a1>:
-
-seg-8e45f6fbb075 = <b>Et strengt supersett av åpne Kshana.</b> Pro avhenger av den åpne motoren som bibliotek og forgrener den aldri. Hvert åpne scenarioslag kjører uendret i Pro, og et åpent scenario kjører i Pro helt uten lisens.
-
-seg-feece95f1d76 = <b>Ingen ny fysikk.</b> Pro legger ikke til noen fysisk modell og endrer ingen. Hvert tall i Pro kommer fra kjøringer av den åpne motoren, slik at et Pro-tall er like pålitelig som det åpne scenarioslaget det kom fra, og aldri mer.
-
-seg-0aca4bbd4ed5 = Pro svarer på et programs neste spørsmål: hvilken utforming som skal flys (en optimerer for utforming og dens Pareto-front), hvor sikkert svaret er (usikkerhet og sensitivitet), og om oppdraget tilfredsstiller sine krav (et oppdragsdossier, sporbarhet for krav, avveiningsstudier, en regresjonskontroll av scenarioer, digitale tvillinger av klokker, et studiedossier og en tjeneste på egen server). Den følger også en kampanje av tall og feiler en pipeline når ett blir dårligere, tester kandidater til signalplaner mot de åpne satellittnavigasjonssignalene i begge retninger (spektrumsameksistens) og setter studier i kø i en jobbtjeneste på egen server med et leveringsregister med hashkjede. Hver av dem er beskrevet, med hva den produserer og hva den ikke gjør, i <a1><c1/></a1>. Ingenting Pro produserer er en sertifisering, og en skreddersydd studie er heller ikke en sertifisering.
-
-seg-bc8a7901a490 = Hva Kshana Pro leser fra den åpne motoren, og støtte fra Ashforde® OÜ
-
-seg-9a0afa43f0ea = <b>Hva Kshana Pro bygger på.</b> Hver del av Pro arbeider ut fra den åpne motoren og lar den stå uendret:
-
-seg-d128e5855929 = <b>Optimereren for utforming, usikkerhetsstudien og oppdragsdossieret</b> kjører scenarioer for den åpne motoren gjennom motorens offentlige grensesnitt og beregner hvert tall fra resultatene av kjøringene. Hvert resultat beholder nivået VALIDATED, MODELLED eller PARTNER som den åpne motoren ga hvert tall, aldri et høyere.
-
-seg-8f709ba56eba = <b>Digitale tvillinger av klokker</b> bruker den åpne motorens klokkemodell og dens estimator for Allan-avvik: en tvilling kalibreres mot enhetens publiserte Allan-budsjett og kontrolleres deretter ved å estimere tvillingens Allan-avvik med den åpne estimatoren.
-
-seg-8e962b95a07a = <b>Avveiningsstudier</b> kjører hvert arkitekturalternativ som et scenario for den åpne motoren, uendret, og rangerer alternativene på et kvalitetsmål lest fra resultatet av hver kjøring.
-
-seg-26cb2b80149d = <b>Kampanjefølging</b> leser tallene sine fra resultatene av kjøringer i den åpne motoren av scenarioene i en pakke, og sammenligner dem med den forrige kjøringen som besto.
-
-seg-0d3fceebd2fa = <b>Spektrumsameksistens</b> leser hvert fysiske tall fra kjøringer i den åpne motoren av slagene <c1/> og <c2/>, og legger bare til summen over satellittene i sikte og rangeringen av planene.
-
-seg-3f5774536077 = <b>Jobbtjenesten på egen server</b> kjører åpne scenarioer og Pro-scenarioer gjennom den samme motoren og lagrer hvert resultat slik kjøringen returnerte det.
-
-seg-2ffc21f8dbf3 = <b>Bevispakker</b> registrerer, for hver kjøring, scenariohashen som den åpne motoren stempler på resultatet, slik at et tall i en pakke kan gjengis ved å kjøre scenarioet på nytt.
-
-seg-8c7245384d50 = <b>Verktøy for systemutvikling og programmer.</b> Kshana Pros verktøy for modellbasert systemutvikling (MBSE) og programmer kontrollerer et programs krav mot kjøringer av den åpne motoren: det importerer krav som kommaseparerte verdier (CSV), eller som en dokumentert delmengde av Requirements Interchange Format (ReqIF) eller av tekst i Systems Modeling Language versjon { "2" } (SysML v2), evaluerer hvert akseptkriterium, med enhet, mot verdiene en kjøring skrev, og lager en verifikasjonskryssreferansematrise (VCRM), en SysML v2-modell, en rapport om endringspåvirkning og en frakoblet bevispakke. Det kjører ingenting på nytt og beregner ingenting på nytt, og leser bare det den åpne motoren publiserer: hver kjørings <c1/> (feltene et kriterium navngir, enhetene deres, reproduserbarhetsstempelet med scenariohash, seed, motorversjon og skjemaversjon, og kjøringens merkelapp og nivåer for tallene), dens <c2/> (slag, reproduserbarhetspost og funksjonsmerkelapper), scenariofilen (hash, slag, seed og parametere), skjemaet for feltenheter (hvert felts enhet, proveniens og evidensnivå) og verifikasjonsmatrisen (hver funksjons merkelapp VALIDATED, MODELLED eller PARTNER).
-
-seg-93911f432aa2 = Støtte og profesjonelle tjenester
-
-seg-5a793f457442 = Kshana er gratis og åpen kildekode under AGPL-3.0 og <b>profesjonelt utviklet og vedlikeholdt av Ashforde® OÜ</b> (Estland). Den åpne motoren er komplett og kan brukes alene. For organisasjoner som trenger mer, tilbyr Ashforde® OÜ:
-
-seg-6e169de76fc6 = <b>Kommersiell støtte og integrasjon</b> — å bygge Kshana inn i verktøykjeden din, skreddersydde scenarioer og prioriterte rettelser.
-
-seg-e41af701def5 = <b>Egne sensormodeller</b> — kalibrert mot maskinvaren din, inkludert eksportsensitive robusthetsmodeller som vedlikeholdes i et privat overlegg.
-
-seg-c90aa9512c01 = <b>Kshana Pro</b> — proprietære verktøy for modellbasert systemutvikling (MBSE) og programmer som kontrollerer et programs krav mot kjøringer av den åpne motoren og lager en verifikasjonskryssreferansematrise (VCRM), en modell i Systems Modeling Language versjon { "2" } (SysML v2), en rapport om endringspåvirkning og en frakoblet bevispakke. Det kjører ingenting på nytt og leser bare motorens publiserte utdata: hver kjørings <c1/> og <c2/>, scenariofilen, skjemaet for feltenheter og merkelappene i verifikasjonsmatrisen (hele listen står under <a1>Utgaver</a1>).
-
-seg-3ad44fe86fcf = <b>Kshana Pro-verktøy for utforming, usikkerhet og oppdrag</b> — Pareto-fronten for et utformingsrom, usikkerhet og sensitivitet over tusenvis av kjøringer og et oppdragsdossier med én kommando med en verifikasjonsmatrise og en PDF; se <a1><c1/></a1>.
-
-seg-956b1bda368c = <b>Kshana Pro kampanjefølging, spektrumsameksistens og jobbtjeneste</b> — en pipeline som feiler når et fulgt tall blir dårligere, signalplaner testet mot de åpne satellittnavigasjonssignalene i begge retninger og en jobbkø på egen server med et leveringsregister med hashkjede; se <a1><c1/></a1>.
-
-seg-5745e72ae8f2 = <b>Opplæring og rådgivning</b> om ytelsesanalyse av kvante- og klassisk PNT.
-
-seg-821dee6c4114 = Dette er åpen-kjerne-modellen: motoren er, og forblir, åpent lisensiert; virksomheten som bærer den er ekspertise, støtte og de proprietære utvidelsene — ikke lisensavgifter. Kontakt <b><a1>contact@ashforde.org</a1></b> · <a2>ashforde.org</a2>.
 
 seg-7b708eaa9ed7 = Studier bygget på den åpne motoren publiseres på arXiv. Hver navngir motorkommandoen bak seg, slik at tallene kan regenereres fra et innsjekket scenario eller studieeksempel.
 
@@ -1568,8 +1502,6 @@ seg-b9cd5c5d1f4b = <b>Kan jeg bruke det fra Python eller i en nettleser?</b> Ja 
 
 seg-ed251e142b29 = <b>Hvordan modellerer jeg min egen sensor?</b> Skriv et scenario-<c1/> med sensorens publiserte tall i <c2/>-feltene. Se <a1>Scenarioformat</a1> og eksemplene i <c3/>.
 
-seg-f40679da402e = <b>Er det gratis til kommersiell bruk?</b> Ja – under AGPL-3.0, også i kommersielle sammenhenger, så lenge du respekterer AGPLs copyleft (særlig: hvis du endrer Kshana og tilbyr det over et nettverk, må du tilby de brukerne den endrede kildekoden). Hvis det ikke passer deg – for eksempel fordi du må bygge Kshana inn i et proprietært produkt eller drive en lukket nettverkstjeneste – kan du få en kommersiell lisens fra Ashforde® OÜ; se <a1><c1/></a1> og <a2>Støtte</a2>.
-
 seg-47e61b61094b = Feilsøking
 
 seg-0cb99cc9fa83 = <b>Bygging av Python-utvidelsen feiler under lenking på macOS</b> (<c1/>). En Python-utvidelse løser symbolene sine ved innlasting. <c2/> setter riktig lenkerflagg automatisk – bruk <c3/> i stedet for en bar <c4/>.
@@ -1687,10 +1619,6 @@ seg-33ce7950c097 = Posisjonering
 seg-90a7258f4d22 = vurderere
 
 seg-b34c84423464 = hvor Kshana står i forhold til RTKLIB/gLAB (utfyllende), og nettleserlaget uten installasjon
-
-seg-b2296ef28d12 = vurderere / programledere
-
-seg-5a701a5ccf6a = hva det proprietære Pro-laget legger til over den samme motoren: utformingsoptimerer, usikkerhet og følsomhet, oppdragsdossier, kampanjeovervåking, spektrumsameksistens, tjeneste for jobber på eget anlegg, sporbarhet mot krav; hva hver av dem produserer og hva den ikke gjør
 
 seg-13b35332debb = <a1>Teknisk rapport</a1> · <a2>JOSS-artikkel</a2>
 
@@ -1910,8 +1838,6 @@ seg-69022d84094d = Kshana Studio, enkel visning, åpningsskjermen, med tittelen 
 
 seg-5d3bb72c6490 = Kshana Studio, avansert visning, etter en kjøring av det medfølgende scenarioet constellation-multi-gnss-coverage (Fire GNSS-konstellasjoner, ett kart), motor v{ $version } kjører lokalt. Til venstre scenariobiblioteket, { "139" } scenarioer i { "16" } domener. De fem trinnene Velg, Sett, Kjør, Les resultater og Del eller eksporter, med trinn { "4" } gjeldende. Nøkkeltall: { "102" } satellitter, tilgjengelighet { "100" } % (PASS), median posisjonspresisjonsfortynning (PDOP) { "0.95" } (PASS), PDOP 95. persentil { "1.105" } (PASS), { "31.03" } satellitter i sikte i gjennomsnitt og { "22" } som færrest. Under, panelraden med Dekning valgt, gjenspillingslinjen, et verdenskart over gjennomsnittlig PDOP fra { "0.831" } til { "1.0853" } med hver satellitt tegnet, og de globale dekningstallene.
 
-seg-b8f6321e9e0d = Tre sider fra kshana.dev side om side. Forsiden: navnelinjen Kshana · क्षण · det presise øyeblikket over overskriften Øv på minuttet GNSS går i svart, med oppdragskonsollen fra en ekte kjøring av motor v{ $version } (en globus og tre levende diagrammer: klokkens tidsfeil, bærebølge-til-støy-tetthet og beskyttelsesnivå). Evidens, Publisert forskning: de seks arXiv-artiklene bygget på den åpne motoren, den nyeste med et motortall. Utgaver, Kshana Pro, den samme motoren, forsterket: Free kjører ett scenario, Pro besvarer programmets spørsmål.
-
 seg-d3d6b030b588 = Senderregion
 
 seg-56eee3458645 = hvor, under oppgitte forutsetninger, en kilde til degraderte posisjonsrapporter kan befinne seg: regioner ved oppgitt konfidensnivå, et tyngdepunkt med sin ellipse, aldri et punkt (MODELLED; <c1/>)
@@ -1942,8 +1868,6 @@ seg-43bd621a1f5b = Hvordan en kjøring flyter. En scenario-TOML-fil (en type, en
 
 seg-fb8bcc54a31d = De { "93" } innebygde scenariotypene med beskrivelser og obligatoriske/valgfrie felt, slik at agenten kan bygge et gyldig scenario
 
-seg-2f38fc515db6 = hele den åpne motoren, alle { "93" } scenariotyper, ingen funksjonsbegrensning
-
 seg-5374f780c396 = Se <c1/> for minst ett gjennomarbeidet eksempel på hver type ({ "93" } typer, { "195" } scenario-<c2/>-filer + { "1" } suitemanifest – flere typer har mer enn ett eksempel). Ikke alle typer har en fil oppkalt etter seg: <c3/> → <c4/> og <c5/> → <c6/> er to av flere slike. Du kan når som helst liste de tilgjengelige typene med <c7/>-feil, Python-funksjonen <c8/> eller MCP-verktøyet <c9/>.
 
 seg-d106dd5461ed = <a1><c1/></a1> er en MCP-server: assistenten din kjører den faktiske motoren og leser tilbake JSON-en, i stedet for å gjette matematikken. Hvert av de { "53" } verktøyene er en tynn innpakning rundt en offentlig funksjon i biblioteket <c2/>, så ingen simuleringslogikk bor i serveren.
@@ -1968,6 +1892,61 @@ seg-903f40bceba8 = Verifikasjonsstatus for alle { "412" } funksjoner: { "176" } 
 
 seg-9bfd6ba56a18 = { "176" } validert · { "232" } modellert · { "4" } partner — <a1>SVG</a1>
 
-seg-74c21b004d86 = Kshanas arkitektur: én åpen motor i sentrum, kshana { $version } under AGPL-3.0, med api::run_toml, en typet dispatch over hver type, og verifikasjonsregisteret med { "412" } funksjoner ({ "176" } VALIDATED, { "232" } MODELLED, { "4" } PARTNER). Rundt den kjører hver flate den samme motoren: kommandolinje (cargo install kshana); Rust-bibliotek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-server (cargo install kshana-mcp); Docker-avbildning (ghcr.io/ashfordeou/kshana-mcp); JetBrains-programtillegg (Marketplace: "Kshana"). Under den ligger Kshana Pro, et proprietært overlegg som avhenger av den åpne motoren som bibliotek og aldri forgrener den, og som ikke legger til noen fysisk modell.
-
 seg-e6c6926110e6 = Kshanas arkitektur i lag. Fem innganger (kommandolinje, Python, JavaScript og WebAssembly, MCP-serveren og JetBrains-programtillegget) når én api::run_toml, en typet dispatch over { "93" } typer. Under ligger åtte domenelag: tid og referansesystemer, klokker og tidssynkronisering, treghet og fusjon, GNSS og integritet, astrodynamikk, LEO PNT, Månen, Mars og dypt rom, og oppdrag og studier, på en felles kjerne, alle kryssreferert av verifikasjonsmodulen, den maskinkontrollerte matrisen med { "412" } funksjoner som er den eneste kilden til sannhet for hver merkelapp.
+
+# text
+seg-c9f6ad7893ab = En kommersiell lisens er tilgjengelig fra Ashforde® OÜ, se Jobb med oss
+
+# text
+seg-07d354d49399 = <a1>Jobb med oss</a1>, <a2>Forskning</a2>, <a3>Siter</a3>, <a4>Lisens</a4>
+
+# text
+seg-478a2748c9fc = Resten av <a1>kshana.dev</a1> er bygget fra dette repositoriets egne filer og motorkjøringer: oppdrag, funksjoner, evidensregisteret, den publiserte forskningen og hvordan du kan jobbe med oss.
+
+# text
+seg-8ea5b070d2dc = Én åpen motor står i sentrum, og hvert grensesnitt kjører den: kommandolinjen, Rust-biblioteket, Python, WebAssembly og Kshana Studio, MCP-serveren, Docker-imaget og JetBrains-utvidelsen. Den samme scenariofilen gir de samme bytene på hver.
+
+# attr:alt
+seg-df61f795a36a = Kshanas arkitektur: én åpen motor i sentrum, kshana { $version } under AGPL-3.0, med api::run_toml, en typet fordeling over hver type, og verifikasjonsregisteret med { "413" } funksjoner ({ "176" } VALIDATED, { "233" } MODELLED, { "4" } PARTNER). Rundt den kjører hvert grensesnitt den samme motoren: Kommandolinje (cargo install kshana); Rust-bibliotek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-server (cargo install kshana-mcp); Docker-image (ghcr.io/ashfordeou/kshana-mcp); JetBrains-utvidelse (Marketplace: "Kshana").
+
+# text
+seg-a737b83f958c = Hele motoren er gratis: alle { "93" } scenariotyper, uten funksjonssperre, under AGPL-3.0. Når et program trenger mer enn den åpne motoren, finnes det to veier, og hver begynner med en melding. Det finnes ingen priser her.
+
+# text
+seg-4915d6a4e775 = Partnerskap
+
+# text
+seg-8b8054c08f6a = hele den åpne motoren
+
+# text
+seg-a05d2ffc4a85 = en MODELLED studie av PNT-robustheten til systemet ditt, gjort for deg med den åpne motoren
+
+# text
+seg-9c53e754810a = felles arbeid med data, maskinvare eller forskning som den åpne motoren kan kontrollere
+
+# text
+seg-1cff11aa6e61 = AGPL-3.0, eller en kommersiell lisens
+
+# text
+seg-372221e32df3 = avtale
+
+# text
+seg-70febf54e532 = foreslå et partnerskap
+
+# text
+seg-317a027b18e6 = <b>Skreddersydde studier.</b> Vi modellerer systemet, trusselen og oppdraget ditt med den åpne motoren og leverer scenariofilene, resultatene og en skriftlig rapport. Hvert tall kan kjøres på nytt fra filene du mottar. En studie er MODELLED analyse; den er ikke en sertifisering.
+
+# text
+# c1: kshana partner check
+# c2: docs/PARTNER-DATA.md
+seg-e26a0b92fa20 = <b>Datapartnere</b> deler opptak eller målinger; <c1/> kontrollerer formatet på en innsending og skårer ingenting (<a1><c2/></a1>).
+
+# text
+seg-7a45cbe96fd7 = <b>Maskinvarepartnere</b> eier funksjonene merket PARTNER i verifikasjonsmatrisen; Kshana har ingen uavhengig referanse for disse radene.
+
+# text
+seg-c43e7c27ee78 = <b>Forskningspartnere</b> bringer en uavhengig referanse som kan flytte en MODELLED rad mot VALIDATED, eller et scenario motoren bør dekke.
+
+# text
+# c1: LICENSING.md
+seg-1041f2e9220b = <b>Er det gratis for kommersiell bruk?</b> Ja — under AGPL-3.0, også i kommersielle sammenhenger, så lenge du respekterer AGPL-ens copyleft (særlig: hvis du endrer Kshana og tilbyr det over et nettverk, må du tilby disse brukerne den endrede kildekoden din). Hvis det ikke passer deg — f.eks. hvis du må bygge Kshana inn i et proprietært produkt eller drive en lukket nettverkstjeneste — er en kommersiell lisens tilgjengelig fra Ashforde® OÜ; se <a1><c1/></a1> og <a2>Jobb med oss</a2>.

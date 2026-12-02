@@ -2312,10 +2312,6 @@ seg-1d45f4717196 = Uit de repository
 
 seg-b366150de755 = Een studie aanvragen
 
-seg-ac7e1a5e344a = Pro
-
-seg-6d3d0f8c9b7c = Een Pro-evaluatie aanvragen
-
 seg-8f101c803442 = Elke mogelijkheid draagt <s1>haar bewijs.</s1>
 
 seg-4f6445e5dd61 = Verificatiematrix <b>v{ $version }</b>
@@ -2331,8 +2327,6 @@ seg-8a1cef0b9561 = Getoetst: een onafhankelijke externe referentie komt overeen
 seg-d5c32303297d = Lees het register
 
 seg-f6112ab2dfdf = Het register, de resultaten, het reproduceerbaarheidsstempel en de tests erachter zitten allemaal in de open engine.
-
-seg-69df15091cab = Verpakt het bewijs tot een reproduceerbaar bewijspakket van auditkwaliteit voor een beoordelingscommissie. <a1>Zie hieronder</a1>
 
 seg-9906d9824f3e = Beantwoordt uw eigen vraag met dezelfde labels, zonder certificering. <a1>Zie hieronder</a1>
 
@@ -3246,8 +3240,6 @@ seg-7091847e1c77 = Een gepubliceerd model of een gedocumenteerde modelkeuze, int
 
 seg-1d17589ad647 = Engineering van de ruimtevaartuigbus, navigatiepayload en antennehardware, hardware voor de kwantumpayload, en productborging van vluchthardware. Kshana claimt niets hiervan; een partner is er eigenaar van.
 
-seg-5af3d58e83fa = <b>Met Pro:</b> een <b>missiedossier</b> controleert elke eis aan de hand van echte runs en houdt deze labels bij in zijn verificatiematrix: een eis die op basis van MODELLED of PARTNER is gehaald, wordt gemarkeerd. <a1>Bekijk een echt dossier</a1>
-
 seg-400016e22379 = Validatieregister
 
 seg-20ec758fe328 = Elke rij noemt haar eis, haar status en de module die haar implementeert. Open een rij voor haar referentie en tests, of kies een domein om te versmallen.
@@ -3742,8 +3734,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 
 seg-17ab1aee875b = Gegenereerd uit de verificatiematrix van de engine en vastgezet door een test. Blader door de lijst, of open een rij voor de bijbehorende mogelijkheid, onafhankelijke referentie en tests. De volledige tabel, alle kolommen tegelijk, staat in de documentatie: <a1>Mogelijkhedenreferentie</a1>.
 
-seg-41da0459d87a = Dit register nodig als reproduceerbaar bewijspakket van auditkwaliteit voor een beoordelingscommissie? <a1>Kshana Pro verpakt het</a1>.
-
 seg-72a49f4a8a52 = Standaard reproduceerbaar
 
 seg-fa37e615f55e = Voer het opnieuw uit. Krijg dezelfde getallen.
@@ -3789,16 +3779,6 @@ seg-48fb720acd5b = Spreekt de formaten die u al indient.
 seg-4f2bf101ab05 = { "18" } standaarden en formaten die de engine implementeert. Een groen vinkje betekent dat het is gecontroleerd aan de hand van echte data, een gepubliceerd voorbeeld of een onafhankelijke referentie-implementatie.
 
 seg-4dbf9694677e = Wanneer een beoordeling meer nodig heeft
-
-seg-481e625b04be = Hetzelfde bewijs, verpakt of voor u gedaan.
-
-seg-d2c76b1353a9 = De engine en alles hierboven blijven gratis. Twee betaalde routes bouwen daarop voort, onder contract.
-
-seg-1e1e6d431868 = Kshana Pro: een missiedossier en een bewijspakket
-
-seg-20582558a93f = Kshana Pro verpakt het bewijs dat een beoordelings- of inkoopcommissie vraagt, reproduceerbaar. Waarop het voortbouwt: dit register, waarin elke mogelijkheid haar onafhankelijke referentie en haar test noemt, en het stempel dat elk resultaat draagt. Met één opdracht controleert een missiedossier elke eis aan de hand van echte runs en schrijft het een verificatiematrix met de openstaande punten en een pdf (Portable Document Format).
-
-seg-1c8effb9400a = Bekijk een echt dossier
 
 seg-c24f4ecd4d42 = Een maatwerkstudie: uw vraag, beantwoord
 
@@ -4197,3 +4177,21 @@ seg-c321a2dafd3e = Alle { "412" }
 seg-bc4726a0baf1 = Gemodelleerd { "232" }
 
 seg-40e80b22723c = Validatieregister, { "412" } rijen, scrollbaar
+
+# text
+seg-4915d6a4e775 = Partnerschap
+
+# text
+seg-44895841a3fe = Een partnerschap voorstellen
+
+# text
+seg-d1397785f2cd = Hetzelfde bewijs, voor u uitgevoerd of samen verder gebracht.
+
+# text
+seg-d054810dd301 = De engine en alles hierboven blijven gratis. Twee routes bouwen erop voort, en elk begint met een bericht.
+
+# text
+seg-8f03d481b909 = Een partnerschap: een onafhankelijke referentie die het register niet heeft
+
+# text
+seg-fb7eb4fc290a = Onderzoekspartners brengen een onafhankelijke referentie in die een MODELLED rij richting VALIDATED kan brengen, of een scenario dat de engine zou moeten dekken. Hardwarepartners zijn eigenaar van de rijen met het label PARTNER; Kshana heeft daarvoor geen onafhankelijke referentie.

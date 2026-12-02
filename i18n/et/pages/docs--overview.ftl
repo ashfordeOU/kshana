@@ -520,9 +520,6 @@ seg-6499faeb5966 = SonarQube Cloudi kvaliteedivärava staatus
 seg-ca94ec23de8d = <a1><s1>Litsents: AGPL-3.0-only</s1></a1> <br/> <a2><s2>DOI 10.5281/zenodo.20528627, Zenodo kontseptsioonikirje iga väljalaske kohta</s2></a2>
 
 # text
-seg-51c45cd1350f = Kommertslitsents on saadaval Ashforde® OÜ-lt, vt Väljaanded
-
-# text
 seg-a3d12dac7f28 = kshana crates.io-s, praegune avaldatud versioon
 
 # text
@@ -554,9 +551,6 @@ seg-c2064e375612 = <a1>Tõendid</a1>: register (ledger), <a2>võimekuse valdkonn
 
 # text
 seg-23e2c8d83f87 = <a1>Paigaldus</a1>, <a2>Arhitektuur</a2> (ja <a3>diagrammid</a3>), <a4>tehisintellekti assistent</a4>
-
-# text
-seg-aef054bb3ad9 = <a1>Väljaanded</a1>, <a2>Uuringud</a2>, <a3>Viita</a3>, <a4>Litsents</a4>
 
 # text
 seg-371775dc255d = <a1>Teatmik</a1>: kasutus, stsenaariumi vorming, väljund, repositooriumi paigutus, KKK, tõrkeotsing, versioonihaldus, teekaart, panustamine, dokumentatsioon
@@ -879,9 +873,6 @@ seg-6d955a8881fd = Studio lähtekood ja selle ehitusmärkmed on failis <a1><c1/>
 
 # text
 seg-655d43f8ee92 = Sait
-
-# text
-seg-8a4b804467d2 = Ülejäänud <a1>kshana.dev</a1> on ehitatud selle repositooriumi enda failidest ja mootori käitustest: missioonid, võimekused, tõendite register (ledger), avaldatud uuringud ja väljaanded.
 
 # text
 seg-921d30a36374 = kuidas segaja võtab GNSS-i L-riba, riba kaupa, sekund sekundi haaval
@@ -2075,9 +2066,6 @@ seg-58ea673e61fc = Lisaks käsule <c1/> pakub moodul <c2/> (JSON, SVG ja üherea
 seg-f589eb87e902 = npm-pakett on kogu mootor, kompileeritud WebAssemblyks. Node.js-is anna binaarfail käsule <c1/>; brauseris laeb selle <c2/> (vt <a1><c3/></a1>).
 
 # text
-seg-7488a0b0a215 = Keskmes on üks avatud mootor ja iga pind käivitab seda: käsurida, Rusti teek, Python, WebAssembly ja Kshana Studio, MCP server, Dockeri kujutis ja JetBrainsi pistikprogramm. Sama stsenaariumifail annab igaühel samad baidid. Kshana Pro asub selle peal eraldi pealisehitusena, mis sõltub mootorist ega harruta seda kunagi.
-
-# text
 seg-9ac1f9e2d1b1 = Mootori sees: valdkonnakihid ja kontrollregister (ledger)
 
 # text
@@ -2361,22 +2349,7 @@ seg-d95bbb38e253 = LunaNeti täiendatud edastatav signaal kontrollitud LNIS V5 A
 seg-d958c43ba8c1 = Allkirjastatud laboriringkäigu pakett: stsenaarium, <c1/> dokument, vastuvõtja logi ja skoor, seotud räsiga
 
 # text
-seg-22377c58ecb2 = Kogu mootor on tasuta. Kshana Pro ja kohandatud uuringud on mõeldud programmidele, mis vajavad rohkemat, ning iga tasuline tee algab sõnumiga: siin hindu pole.
-
-# text
 seg-a91762c0aabe = Tasuta
-
-# text
-seg-af56c940e13a = omandiõigusega pealisehitus samale mootorile, lepingu alusel
-
-# text
-seg-cd381d248ffb = süsteemi MODELLED PNT vastupidavuse uuring, mis tehakse tellija eest
-
-# text
-seg-c25a3f546887 = AGPL-3.0 (GNU Affero General Public License, versioon { "3" }) või kommertslitsents
-
-# text
-seg-985c916fc71f = omandiõigusega
 
 # text
 seg-3efb1ab7f428 = leping
@@ -2388,89 +2361,7 @@ seg-dddd771482a1 = Kuidas alustada
 seg-27546f4004b9 = <a1>paigalda</a1> või ava <a2>kshana.dev</a2>
 
 # text
-seg-ed09a7073af5 = taotle Pro hindamist
-
-# text
 seg-68340a1233ff = taotle uuringut
-
-# text
-# c1: docs/PRO.md
-seg-fedf4c64c70b = Mis on Pro, faili <a1><c1/></a1> sõnadega:
-
-# text
-seg-8e45f6fbb075 = <b>Avatud Kshana range ülemhulk.</b> Pro sõltub avatud mootorist teegina ega harruta seda kunagi. Iga avatud stsenaariumi liik töötab Pros muutmata kujul ja avatud stsenaarium töötab Pros ilma ühegi litsentsita.
-
-# text
-seg-feece95f1d76 = <b>Uut füüsikat pole.</b> Pro ei lisa ühtegi füüsikalist mudelit ega muuda ühtegi. Iga Pro arv tuleb avatud mootori käivitustest, seega on Pro näitaja sama usaldusväärne kui avatud stsenaariumi liik, millest see pärineb, ega kunagi usaldusväärsem.
-
-# text
-# c1: docs/PRO.md
-seg-0aca4bbd4ed5 = Pro vastab programmi järgmistele küsimustele: millist kavandit lennutada (kavandi optimeerija ja selle Pareto front), kui kindel vastus on (määramatus ja tundlikkus) ning kas missioon täidab oma nõudeid (missioonitoimik, nõuete jälgitavus, kompromissiuuringud, stsenaariumi regressioonikontroll, kella digitaalsed kaksikud, uuringutoimik ja kohapealne teenus). See ka jälgib näitajate kampaaniat ja kukutab torujuhtme, kui mõni neist halveneb, testib kandidaatsignaaliplaane avatud satelliitnavigatsioonisignaalide vastu mõlemas suunas (spektri kooseksisteerimine) ning paneb uuringud järjekorda kohapealses tööteenuses, kus on räsiahelaga tarnekirjete register (ledger). Igaüht kirjeldatakse, koos sellega, mida see toodab ja mida mitte, failis <a1><c1/></a1>. Miski, mida Pro toodab, ei ole sertifitseerimine, ja kohandatud uuring ei ole samuti sertifitseerimine.
-
-# text
-seg-bc8a7901a490 = Mida Kshana Pro avatud mootorist loeb ja tugi Ashforde® OÜ-lt
-
-# text
-seg-9a0afa43f0ea = <b>Millele Kshana Pro tugineb.</b> Iga Pro osa töötab avatud mootori põhjal ja jätab selle muutmata:
-
-# text
-seg-d128e5855929 = <b>Kavandi optimeerija, määramatuse uuring ja missioonitoimik</b> käivitavad avatud mootori stsenaariume mootori avaliku liidese kaudu ja arvutavad iga arvu käivituste tulemustest. Iga väljund säilitab tõendustaseme VALIDATED, MODELLED või PARTNER, mille avatud mootor iga näitaja jaoks andis, mitte kunagi kõrgemat.
-
-# text
-seg-8f709ba56eba = <b>Kella digitaalsed kaksikud</b> kasutavad avatud mootori kellamudelit ja selle Alani hälbe hindajat: kaksik kalibreeritakse seadme avaldatud Alani eelarvele, seejärel kontrollitakse kaksiku Alani hälvet avatud hindajaga hinnates.
-
-# text
-seg-8e962b95a07a = <b>Kompromissiuuringud</b> käivitavad iga arhitektuurivaliku avatud mootori stsenaariumina muutmata kujul ja järjestavad valikud iga käivituse tulemusest loetud kvaliteedinäitaja järgi.
-
-# text
-seg-26cb2b80149d = <b>Kampaania jälgimine</b> loeb oma näitajad paketi stsenaariumide avatud mootori käivituste tulemustest ja võrdleb neid eelmise läbinud käivitusega.
-
-# text
-# c1: leo-signal
-# c2: constellation-design
-seg-0d3fceebd2fa = <b>Spektri kooseksisteerimine</b> loeb iga füüsikalise arvu avatud mootori liikide <c1/> ja <c2/> käivitustest ning lisab ainult nähtavate satelliitide summa ja plaanide järjestuse.
-
-# text
-seg-3f5774536077 = <b>Kohapealne tööteenus</b> käivitab avatud ja Pro stsenaariume sama mootoriga ning salvestab iga tulemuse nii, nagu käivitus selle tagastas.
-
-# text
-seg-2ffc21f8dbf3 = <b>Tõendipaketid</b> salvestavad iga käivituse kohta stsenaariumi räsi, mille avatud mootor oma tulemusele sisse templib, nii et paketis oleva näitaja saab reprodutseerida selle stsenaariumi uuesti käivitades.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-8c7245384d50 = <b>Süsteemitehnika ja programmitööriistad.</b> Kshana Pro mudelipõhise süsteemitehnika (MBSE) ja programmitööriistad kontrollivad programmi nõudeid avatud mootori käivituste vastu: need impordivad nõuded komaeraldusega väärtustena (CSV) või Requirements Interchange Formati (ReqIF) dokumenteeritud alamhulgana või Systems Modeling Language versiooni { "2" } (SysML v2) tekstina, hindavad iga vastuvõtukriteeriumi koos selle ühikuga käivituse kirjutatud väärtuste vastu ning toodavad kontrolli ristviite maatriksi (VCRM), SysML v2 mudeli, muudatuse mõju aruande ja võrguühenduseta tõendipaketi. See ei käivita ega arvuta midagi uuesti ning loeb ainult seda, mida avatud mootor avaldab: iga käivituse <c1/> (väljad, mida kriteerium nimetab, nende ühikud, reprodutseeritavuse tempel stsenaariumi räsist, algväärtusest, mootori versioonist ja skeemi versioonist ning käivituse silt ja näitajate tasemed), selle <c2/> (liik, reprodutseeritavuse kirje ja võimekuse sildid), stsenaariumifail (selle räsi, liik, algväärtus ja parameetrid), väljaühikute skeem (iga välja ühik, päritolu ja tõendustase) ning kontrollmaatriks (iga võimekuse silt VALIDATED, MODELLED või PARTNER).
-
-# text
-seg-93911f432aa2 = Tugi ja professionaalsed teenused
-
-# text
-seg-5a793f457442 = Kshana on tasuta ja avatud lähtekoodiga AGPL-3.0 all ning <b>seda arendab ja haldab professionaalselt Ashforde® OÜ</b> (Eesti). Avatud mootor on täielik ja iseseisvalt kasutatav. Organisatsioonidele, kes vajavad rohkemat, pakub Ashforde® OÜ:
-
-# text
-seg-6e169de76fc6 = <b>Kommertstugi ja integreerimine</b> — Kshana põimimine tellija tööriistaahelasse, kohandatud stsenaariumid ja prioriteetsed parandused.
-
-# text
-seg-e41af701def5 = <b>Kohandatud andurimudelid</b> — kalibreeritud tellija riistvarale, sealhulgas ekspordipiirangutega vastupidavusmudelid, mida hoitakse privaatses pealisehituses.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-c90aa9512c01 = <b>Kshana Pro</b> — omandiõigusega mudelipõhise süsteemitehnika (MBSE) ja programmitööriistad, mis kontrollivad programmi nõudeid avatud mootori käivituste vastu ning toodavad kontrolli ristviite maatriksi (VCRM), Systems Modeling Language versiooni { "2" } (SysML v2) mudeli, muudatuse mõju aruande ja võrguühenduseta tõendipaketi. See ei käivita midagi uuesti ning loeb ainult mootori avaldatud väljundeid: iga käivituse <c1/> ja <c2/>, stsenaariumifaili, väljaühikute skeemi ja kontrollmaatriksi silte (täielik loend on jaotises <a1>Editions</a1>).
-
-# text
-# c1: docs/PRO.md
-seg-3ad44fe86fcf = <b>Kshana Pro kavandi, määramatuse ja missiooni tööriistad</b> — kavandiruumi Pareto front, määramatus ja tundlikkus tuhandete käivituste üle ning ühe käsuga missioonitoimik koos kontrollmaatriksi ja PDF-iga; vt <a1><c1/></a1>.
-
-# text
-# c1: docs/PRO.md
-seg-956b1bda368c = <b>Kshana Pro kampaania jälgimine, spektri kooseksisteerimine ja tööteenus</b> — torujuhe, mis kukub, kui jälgitav näitaja halveneb, signaaliplaanid, mida testitakse avatud satelliitnavigatsioonisignaalide vastu mõlemas suunas, ning kohapealne tööjärjekord räsiahelaga tarnekirjete registriga (ledger); vt <a1><c1/></a1>.
-
-# text
-seg-5745e72ae8f2 = <b>Koolitus ja nõustamine</b> kvant-/klassikalise PNT tulemuslikkuse analüüsi alal.
-
-# text
-seg-821dee6c4114 = See on avatud tuuma mudel: mootor on ja jääb avatud litsentsiga; jätkusuutlik äri on ekspertiis, tugi ja omandiõigusega laiendused — mitte litsentsitasud. Kontakt <b><a1>contact@ashforde.org</a1></b> · <a2>ashforde.org</a2>.
 
 # text
 seg-7b708eaa9ed7 = Avatud mootorile ehitatud uuringud avaldatakse arXivis. Igaüks nimetab mootori käsu, mis selle taga on, nii et selle arve saab uuesti genereerida kommitud stsenaariumi- või uuringunäite põhjal.
@@ -2988,10 +2879,6 @@ seg-b9cd5c5d1f4b = <b>Kas seda saab kasutada Pythonist või brauseris?</b> Jah �
 seg-ed251e142b29 = <b>Kuidas modelleerida oma andurit?</b> Kirjuta stsenaarium <c1/> anduri avaldatud arvudega väljadesse <c2/>. Vt <a1>Scenario format</a1> ja näiteid kataloogis <c3/>.
 
 # text
-# c1: LICENSING.md
-seg-f40679da402e = <b>Kas see on kommertskasutuseks tasuta?</b> Jah — AGPL-3.0 all, sealhulgas kommertskeskkonnas, kui järgitakse AGPL-i copyleft-nõuet (eelkõige: kui Kshanat muudetakse ja pakutakse võrgu kaudu, tuleb neile kasutajatele pakkuda muudetud lähtekoodi). Kui see ei sobi — nt Kshana põimimiseks omandiõigusega tootesse või suletud võrguteenuse käitamiseks —, on Ashforde® OÜ-lt saadaval kommertslitsents; vt <a1><c1/></a1> ja <a2>Support</a2>.
-
-# text
 seg-47e61b61094b = Tõrkeotsing
 
 # text
@@ -3200,12 +3087,6 @@ seg-90a7258f4d22 = hindajatele
 
 # text
 seg-b34c84423464 = kus Kshana asub RTKLIB/gLAB-i suhtes (täiendav) ja nullpaigaldusega brauseritase
-
-# text
-seg-b2296ef28d12 = hindajatele / programmijuhtidele
-
-# text
-seg-5a701a5ccf6a = mida omandiõigusega Pro pealisehitus samale mootorile lisab: kavandi optimeerija, määramatus ja tundlikkus, missioonitoimik, kampaania jälgimine, spektri kooseksisteerimine, kohapealne tööteenus, nõuete jälgitavus; mida iga toodab ja mida mitte
 
 # text
 seg-13b35332debb = <a1>Tehniline aruanne</a1> · <a2>JOSS-i artikkel</a2>
@@ -3531,8 +3412,6 @@ seg-69022d84094d = Kshana Studio, lihtne vaade, avaekraan, pealkirjaga What woul
 
 seg-5d3bb72c6490 = Kshana Studio, täpsem vaade, pärast kaasatud stsenaariumi constellation-multi-gnss-coverage (Four GNSS constellations, one map) käitust, mootor v{ $version } töötab kohapeal. Vasakul stsenaariumiteek, { "139" } stsenaariumi { "16" } valdkonnas. Viis sammu Choose, Set, Run, Read results ja Share or export, praegune on samm { "4" }. Põhiarvud: { "102" } satelliiti, kättesaadavus { "100" } % (PASS), mediaan asukoha täpsuse halvenemise tegur (PDOP) { "0.95" } (PASS), PDOP 95. protsentiil { "1.105" } (PASS), { "31.03" } satelliiti nähtaval keskmiselt ja { "22" } vähimalt. All paneelirida valitud Coverage-ga, taasesitusriba, maailmakaart keskmisest PDOP-ist vahemikus { "0.831" } kuni { "1.0853" } iga joonistatud satelliidiga ja ülemaailmse katvuse arvud.
 
-seg-b8f6321e9e0d = Kolm kshana.dev lehte kõrvuti. Avalehe hero: nimerida Kshana · क्षण · täpne hetk pealkirja Rehearse the minute GNSS goes dark kohal, koos tegeliku mootori v{ $version } käituse missioonikonsooliga (gloobus ja kolm reaalajas diagrammi: kella ajaviga, kandja ja müra tihedus ning kaitsetase). Tõendid, Published research: kuus arXivi artiklit, mis tuginevad avatud mootorile, uusim mootori arvuga. Väljaanded, Kshana Pro, sama mootor, võimendatud: Free käitab ühe stsenaariumi, Pro vastab programmi küsimusele.
-
 seg-d3d6b030b588 = Kiirgaja piirkond
 
 seg-56eee3458645 = kus nimetatud eelduste korral võib asuda halvenenud asukohateadete allikas: piirkonnad nimetatud usaldusnivool, tsentroid koos oma ellipsiga, mitte kunagi punkt (MODELLED; <c1/>)
@@ -3563,8 +3442,6 @@ seg-43bd621a1f5b = Kuidas käivitus kulgeb. Stsenaariumi TOML-fail (liik, algvä
 
 seg-fb8bcc54a31d = { "93" } sisseehitatud stsenaariumi liiki koos kirjelduste ning kohustuslike ja valikuliste väljadega, et agent saaks koostada kehtiva stsenaariumi
 
-seg-2f38fc515db6 = kogu avatud mootor, kõik { "93" } stsenaariumi liiki, ilma funktsioonipiiranguta
-
 seg-5374f780c396 = Vt <c1/>, kus on iga liigi kohta vähemalt üks läbitöötatud näide ({ "93" } liiki, { "195" } stsenaariumifaili (<c2/>) + { "1" } komplekti manifest — mitmel liigil on rohkem kui üks näide). Mitte igal liigil pole selle järgi nimetatud faili: <c3/> → <c4/> ja <c5/> → <c6/> on kaks mitmest sellisest. Käivitatavate liikide loendi saab igal ajal käsuga <c7/> vigade kaudu, Pythoni <c8/> või MCP tööriistaga <c9/>.
 
 seg-d106dd5461ed = <a1><c1/></a1> on MCP server: kasutaja assistent käivitab tegeliku mootori ja loeb tagasi selle JSON-i, mitte ei arva matemaatikat. Iga selle { "53" } tööriista on õhuke ümbris teegi <c2/> avaliku funktsiooni ümber, seega serveris ei asu simulatsioonilogikat.
@@ -3589,6 +3466,61 @@ seg-903f40bceba8 = Kontrolli olek kõigi { "412" } võimekuse lõikes: { "176" }
 
 seg-9bfd6ba56a18 = { "176" } valideeritud · { "232" } modelleeritud · { "4" } partneri oma — <a1>SVG</a1>
 
-seg-74c21b004d86 = Kshana arhitektuur: üks avatud mootor keskel, kshana { $version } litsentsi AGPL-3.0 all, koos ühe sissepääsuga api::run_toml (tüübitud jaotus üle iga liigi) ning { "412" } võimekuse kontrollregistriga ({ "176" } VALIDATED, { "232" } MODELLED, { "4" } PARTNER). Selle ümber käitab iga pind sama mootorit: käsurida (cargo install kshana); Rusti teek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-server (cargo install kshana-mcp); Dockeri tõmmis (ghcr.io/ashfordeou/kshana-mcp); JetBrainsi plugin (Marketplace: "Kshana"). Selle all on Kshana Pro, omandiline lisakiht, mis sõltub avatud mootorist teegina ega hargne sellest kunagi ning ei lisa ühtegi füüsikalist mudelit.
-
 seg-e6c6926110e6 = Kshana arhitektuur kihtidena. Viis sissepääsu (käsurida, Python, JavaScript ja WebAssembly, MCP-server ning JetBrainsi plugin) jõuavad ühe sissepääsuni api::run_toml, tüübitud jaotuseni üle { "93" } liigi. Selle all asub kaheksa valdkonnakihti: aeg ja tugisüsteemid, kellad ja ajastus, inertsiaal ja fusioon, GNSS ja terviklikkus, astrodünaamika, LEO PNT, Kuu, Marss ja süvakosmos ning missioonid ja uuringud, ühisel tuumal; neid kõiki seostab kontrollimoodul, masinkontrollitud { "412" } võimekuse maatriks, mis on iga sildi ainus tõeallikas.
+
+# text
+seg-c9f6ad7893ab = Ärilitsents on saadaval ettevõttelt Ashforde® OÜ, vt Tee meiega koostööd
+
+# text
+seg-07d354d49399 = <a1>Tee meiega koostööd</a1>, <a2>Uurimistöö</a2>, <a3>Viitamine</a3>, <a4>Litsents</a4>
+
+# text
+seg-478a2748c9fc = Ülejäänud <a1>kshana.dev</a1> on ehitatud selle hoidla enda failidest ja mootori käitamistest: missioonid, võimekused, tõendite register, avaldatud uurimistöö ja see, kuidas meiega koostööd teha.
+
+# text
+seg-8ea5b070d2dc = Keskel on üks avatud mootor ja iga pind käitab seda: käsurida, Rusti teek, Python, WebAssembly ja Kshana Studio, MCP-server, Dockeri tõmmis ja JetBrainsi pistikprogramm. Sama stsenaariumifail annab igaühel samad baidid.
+
+# attr:alt
+seg-df61f795a36a = Kshana arhitektuur: üks avatud mootor keskel, kshana { $version } AGPL-3.0 litsentsi all, koos api::run_toml-i, tüübitud jaotusega üle iga liigi ja { "413" } võimekuse kontrolliregistriga ({ "176" } VALIDATED, { "233" } MODELLED, { "4" } PARTNER). Selle ümber käitab iga pind sama mootorit: käsurida (cargo install kshana); Rusti teek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-server (cargo install kshana-mcp); Dockeri tõmmis (ghcr.io/ashfordeou/kshana-mcp); JetBrainsi pistikprogramm (Marketplace: "Kshana").
+
+# text
+seg-a737b83f958c = Kogu mootor on tasuta: kõik { "93" } stsenaariumiliiki, ilma funktsioonipiiranguteta, AGPL-3.0 litsentsi all. Kui programm vajab rohkemat kui avatud mootor, on kaks teed ja kumbki algab sõnumiga. Hindu siin ei ole.
+
+# text
+seg-4915d6a4e775 = Partnerlus
+
+# text
+seg-8b8054c08f6a = kogu avatud mootor
+
+# text
+seg-a05d2ffc4a85 = teie süsteemi MODELLED PNT-vastupidavuse uuring, tehtud teie eest avatud mootoriga
+
+# text
+seg-9c53e754810a = ühine töö andmete, riistvara või uurimistööga, mida avatud mootor saab kontrollida
+
+# text
+seg-1cff11aa6e61 = AGPL-3.0 või ärilitsents
+
+# text
+seg-372221e32df3 = kokkulepe
+
+# text
+seg-70febf54e532 = paku partnerlust
+
+# text
+seg-317a027b18e6 = <b>Tellimusuuringud.</b> Modelleerime teie süsteemi, ohu ja missiooni avatud mootoriga ning tarnime stsenaariumifailid, tulemused ja kirjaliku aruande. Iga arvu saab uuesti käitada teie saadud failidest. Uuring on MODELLED analüüs; see ei ole sertifitseerimine.
+
+# text
+# c1: kshana partner check
+# c2: docs/PARTNER-DATA.md
+seg-e26a0b92fa20 = <b>Andmepartnerid</b> jagavad salvestisi või mõõtmisi; <c1/> kontrollib esitatud andmete vormingut ega hinda midagi (<a1><c2/></a1>).
+
+# text
+seg-7a45cbe96fd7 = <b>Riistvarapartnerid</b> omavad võimekusi, mis on kontrollimaatriksis märgitud PARTNER; Kshanal pole nende ridade jaoks oraaklit.
+
+# text
+seg-c43e7c27ee78 = <b>Uurimispartnerid</b> toovad sõltumatu oraakli, mis võib viia MODELLED rea VALIDATED suunas, või stsenaariumi, mida mootor peaks katma.
+
+# text
+# c1: LICENSING.md
+seg-1041f2e9220b = <b>Kas see on ärikasutuseks tasuta?</b> Jah — AGPL-3.0 litsentsi all, ka ärilises kontekstis, kui järgite AGPL-i copylefti (eelkõige: kui muudate Kshanat ja pakute seda üle võrgu, peate pakkuma neile kasutajatele oma muudetud lähtekoodi). Kui see teile ei sobi — nt peate Kshana põimima omandiõigusega tootesse või käitama suletud võrguteenust —, on ärilitsents saadaval ettevõttelt Ashforde® OÜ; vt <a1><c1/></a1> ja <a2>Tee meiega koostööd</a2>.

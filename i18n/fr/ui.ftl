@@ -24,7 +24,6 @@ site-footer-benchmark = Banc d'essai comparatif
 site-footer-install = Installation
 site-footer-mcp = Serveur MCP
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · par Ashforde® OÜ · AGPL-3.0, avec une option de licence commerciale
 site-footer-provenance = Chaque graphique est tracé à partir d'une exécution enregistrée du moteur v{ $version } et indique son scénario, sa graine et la marche à suivre pour le reproduire.
 
@@ -826,11 +825,7 @@ studio-main-every-panel-and-field = Chaque panneau et chaque champ
 
 studio-main-the-advanced-view-is-the = La vue avancée est le tableau de bord complet : chaque panneau de cette exécution côte à côte, chaque champ du scénario, les balayages, les comparaisons et le rapport propre au moteur. Elle s'ouvre sur ce scénario, avec vos réglages.
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = Demander une évaluation
 
 studio-main-talk-to-us-about-a = Parlez-nous d'une licence commerciale
 

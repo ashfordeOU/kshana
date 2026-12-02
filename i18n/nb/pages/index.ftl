@@ -274,24 +274,6 @@ seg-b366150de755 = Be om en studie
 
 seg-12f050093898 = Hvorfor alle trenger den
 
-seg-d997b6a5a416 = Hvorfor Pro, enda mer
-
-seg-4ff013b472ff = Hvilken utforming skal vi fly?
-
-seg-f4eb65b9b27a = Lunar navigasjonskonstellasjon: færrest satellitter mot tilgjengelighet, hele Månen: { "608" } utforminger kjørt, en Pareto-front på { "12" } utforminger
-
-seg-c8ce2e4a6687 = Hvor sikre er vi, og hva driver resultatet?
-
-seg-049c503c23db = Klokkens holdover med usikkert støynivå: 5. til 95. persentil av { "2,000" } kjøringer mot grensen på { "20" } ns
-
-seg-3dd37275b448 = Innfrir oppdraget kravene sine, og kan vi levere det videre?
-
-seg-7fbde256debf = ikke oppfylt
-
-seg-f6ccb7a322b3 = åpne punkter
-
-seg-6d3d0f8c9b7c = Be om en Pro-evaluering
-
 seg-813d6d41b891 = Kopier kommandoen som gjenskaper det
 
 seg-a0ef302e2458 = Kopier kommando
@@ -329,8 +311,6 @@ seg-8b095f7254ed = Kopier installasjonskommandoen: cargo install kshana
 seg-f0e9de10d9ef = cargo install kshana<s1>Kopier</s1>
 
 seg-ec3957c0f5f1 = Trykk <c1/> for å søke i sider, scenarioer og dokumentasjon
-
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>Samme motor, forsterket: { "608" } utforminger, én Pareto-front</s2>
 
 seg-b807a8887172 = Telemetri avspilt fra den lenkede kampanjekjøringen
 
@@ -642,12 +622,6 @@ seg-548449af47a8 = vakt { "50" } ns
 
 seg-21e942dadf02 = Konstellasjonsforklaring
 
-seg-09d18cf767a7 = Åpen kjerne, Kshana Pro, skreddersydd studie
-
-seg-302606971c35 = Gratis for alle. Pro når svaret må holde i en gjennomgang.
-
-seg-27c12083529b = Kshana Pro er et proprietært lag som bygger på den åpne kjernen og aldri forker den, tilgjengelig under kontrakt. Ingen priser på en nettside: hver betalte vei starter med en melding til <a1>contact@ashforde.org</a1>.
-
 seg-43ceda17e71c = Åpen kjerne · gratis · AGPL-3.0
 
 seg-0230217b1110 = Alle som henter posisjon eller tid fra GNSS er utsatt: jamming, spoofing og signaltap rammer kjøretøy, nettverk, strømnett og romfartøy på samme måte.
@@ -656,43 +630,9 @@ seg-0af87a1caff4 = Den samme kjernen under en kommersiell lisens, for lukket int
 
 seg-f6406933eb77 = Installer motoren
 
-seg-6a74a165bfd0 = Kshana Pro · under kontrakt
-
-seg-298532756f74 = Pareto-fronten til et utformingsrom, med hver frontutforming som et scenario den gratis motoren kjører på nytt.
-
-seg-a699256db841 = Usikkerhet og sensitivitet over tusenvis av kjøringer.
-
-seg-665005551d84 = Et oppdragsdossier med én kommando, med en verifikasjonsmatrise og en PDF-fil (Portable Document Format).
-
-seg-455cb5040f80 = Bevispakker på revisjonsnivå som kan reproduseres; digitale tvillinger av klokker kalibrert mot enhetens publiserte Allan-budsjett; arkitekturavveininger rangert etter et kvalitetsmål; modellbasert systemutvikling (MBSE) og prosjektverktøy.
-
-seg-3e30593288a1 = Hva Pro inneholder
-
 seg-be42106ce1bc = Skreddersydd studie · gjort for deg
 
 seg-254836cd23af = Skreddersydd studie: svaret, ikke verktøyet
-
-seg-fb87be7dc462 = En modellert PNT-robusthetsstudie av systemet ditt, for eksempel en revisjon av optimismegapet. Ikke en sertifisering.
-
-seg-b9d62e7772a7 = Sensor- og robusthetsmodeller kalibrert mot maskinvaren din.
-
-seg-57320238c0f4 = Eksportkontrollert arbeid under riktig klarering og NDA (taushetserklæring).
-
-seg-e36049d768ce = Integrasjon, opplæring og rådgivning.
-
-seg-3303866fbf99 = Samme motor, forsterket: virkelig Kshana Pro-utdata
-
-seg-f5513a1750f1 = <a1><s1><c1/>Utformingsoptimerer</s1></a1>
-
-seg-2bbc6243b4b1 = <b>{ "608" } utforminger</b>, alle kjørt: Pareto-fronten og knekkpunktet
-
-seg-56e344605a3d = <a1><s1><c1/>Usikkerhet og sensitivitet</s1></a1>
-
-seg-a0b3c138f981 = <b>{ "2,000" } kjøringer</b>: et konfidensbånd mot en grense
-
-seg-6de95aaa8ba4 = <a1><s1><c1/>Oppdragsdossier</s1></a1>
-
-seg-905e5eef45e5 = <b>{ "12" } krav</b> kontrollert mot virkelige kjøringer, PDF på 21 sider (Portable Document Format)
 
 seg-7d9ee2bfbb90 = Finn ut hvor tidssynkroniseringen din svikter, før den gjør det.
 
@@ -725,3 +665,40 @@ seg-98ebce268546 = <b>Baner:</b> Motor v{ $version }, bygg <c1/> · <c2/> · det
 seg-bb2975f5a7dd = Motor v{ $version }, bygg <c1/> · <c2/> · seed { "20260928" }
 
 seg-ee04b167d80a = { "176" } av { "412" } funksjoner stemmer med uavhengige eksterne referanser; resten er merket modellert, høyt og tydelig.
+
+# text
+seg-44895841a3fe = Foreslå et partnerskap
+
+# text
+seg-e1095e1f9918 = En MODELLED studie av PNT-robustheten til systemet, trusselen og oppdraget ditt, gjort med den åpne motoren. Ikke en sertifisering.
+
+# text
+seg-f8a37c41d75f = Gratis, skreddersydd studie, partnerskap
+
+# text
+seg-7a7e3df52706 = Gratis for alle. Bare en melding unna når du trenger mer.
+
+# text
+seg-a3411a9e70ca = Hele motoren er gratis. Når et program trenger mer enn den åpne motoren, finnes det to veier, og hver begynner med en melding til <a1>contact@ashforde.org</a1>. Det finnes ingen priser her.
+
+# text
+seg-3af50393650c = Scenariofilene, resultatene og en skriftlig rapport.
+
+# text
+seg-47adcc97837f = Hvert tall kan kjøres på nytt fra filene du mottar.
+
+# text
+seg-50f3ab917561 = Partnerskap · avtale
+
+# text
+seg-5fe89852f384 = Partnerskap: arbeid den åpne motoren kan kontrollere
+
+# text
+# c1: kshana partner check
+seg-f49cc9fd3345 = Datapartnere deler opptak eller målinger; <c1/> kontrollerer formatet og skårer ingenting.
+
+# text
+seg-de4600015bea = Maskinvarepartnere eier funksjonene merket PARTNER i verifikasjonsmatrisen.
+
+# text
+seg-2ab85829a00f = Forskningspartnere bringer en uavhengig referanse som kan flytte en MODELLED rad mot VALIDATED, eller et scenario motoren bør dekke.

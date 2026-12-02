@@ -64,9 +64,6 @@ seg-32b1d38914fe = Ce que cette double licence <b>ne couvre pas</b>
 seg-27636d757dba = <b>Le module d'extension natif d'OpenCPN</b> (<c1/>) est sous licence <b>GPL-3.0-or-later</b> (voir le fichier <c2/> de ce répertoire), et non AGPL-3.0, et n'est <b>pas</b> proposé sous la licence commerciale. Il est chargé dans OpenCPN et construit avec l'en-tête de son API de modules d'extension sous GPL-2.0-or-later, ce qui est la base habituelle des modules d'extension d'OpenCPN. Le reste de <c3/> (le module d'extension Signal K et le relais TCP d'OpenCPN) reste sous AGPL-3.0-only.
 
 # text
-seg-f90c983e0ee3 = <b>Kshana Pro</b> et les autres surcouches propriétaires sont des produits <b>distincts, à code source fermé</b>, sous leurs propres conditions commerciales. Ils ne font pas partie de ce dépôt et ne sont pas proposés sous l'AGPL.
-
-# text
 # c1: deny.toml
 seg-e340445b7f17 = <b>Les dépendances</b> gardent leurs propres licences (permissives). Nous gardons délibérément l'arbre des dépendances permissif (Apache-2.0 / MIT / BSD / ISC / …) précisément pour que l'édition commerciale puisse être proposée proprement — une dépendance sous copyleft la contaminerait. Voir <a1><c1/></a1>.
 

@@ -1766,7 +1766,7 @@ dat-c369496b9023 = Cursor (one click)
 dat-b8bdd8b894a0 = Cursor users
 
 # data/search.json
-dat-6811a4880649 = Custom work and studies
+dat-393eed89bcea = Custom study
 
 # data/verification-matrix.json
 dat-d952e3662eb5 = CUSUM change-detection latency & ARL
@@ -2016,9 +2016,6 @@ dat-b6fd1a171082 = EASA's Safety Information Bulletin is informational, not mand
 
 # data/search.json
 dat-4e0e57ddc8bb = Ecosystem & readiness (tracked honestly, not a code capability)
-
-# data/search.json
-dat-cfd58acc63bb = Editions: free and Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Effective architectural diversity = inverse-Simpson / Hill-order-2 number 1/Σpᵢ² over per-independence-group source qualities (the diversity term in the resilience score)
@@ -2400,6 +2397,9 @@ dat-1be00e3f7219 = free inertial
 
 # data/verification-matrix.json
 dat-e910c86d9cbe = Free-space path loss, C/N₀, Eb/N₀, margin and closure over the CCSDS { "401" } / DSN 810-005 link equation for EIRP/G·T/range/rate/band against a required Eb/N₀. Runnable from the CLI/bindings as the `link-budget` scenario kind (scenarios/link-budget.toml)
+
+# data/search.json
+dat-2f4b45374fa5 = Free, custom study, partnership
 
 # data/verification-matrix.json, data/card-matrix-map.json
 dat-27e53cda32db = Frequency stability characterisation
@@ -3714,9 +3714,6 @@ dat-94631dd6553d = Kshana lunar-infrastructure scenario: od-consistency. MODELLE
 
 # data/search.json
 dat-d81c2d0b95b9 = Kshana lunar-infrastructure scenario: space-tie. MODELLED; the design, inputs and bars are
-
-# data/search.json
-dat-b8fc6290e9b9 = Kshana Pro
 
 # data/search.json
 dat-c3cf36041fa0 = kshana receiver-trust can score, for a moving vessel, a live 0-100 trust figure for every position fix, from…
@@ -5520,9 +5517,6 @@ dat-a679afae78ab = One-way link budget demonstrator (comms & link budgets, trade
 
 # data/search.json
 dat-54784c3151cf = One-way link budget over the CCSDS { "401" } / DSN 810-005 link equation: free-space path loss, C/N₀, Eb/N₀…
-
-# data/search.json
-dat-8b2ea1b38760 = Open core, Pro and custom study
 
 # studio/channels.json
 dat-b182bb36b35f = Open Kshana Studio
@@ -7428,9 +7422,6 @@ dat-550979cbd512 = Summarise how much of a route runs through degraded cells of 
 
 # data/verification-matrix.json
 dat-bd135aadc5cf = Sun, Moon, Mercury and Venus positions from the DE440 kernel at UTC epochs (KernelEphemeris)
-
-# data/search.json
-dat-3f341bceaa0e = Support & professional services
 
 # data/search.json
 dat-aeb9d7cea04c = Supported versions
@@ -9534,6 +9525,9 @@ dat-97c24222dad6 = with { "288" } low-orbit satellites
 
 # data/verification-matrix.json
 dat-d1c342fccbf1 = with_gravity_field (on Body, in src/gravity_pds.rs): attach any loaded spherical-harmonic field (for example GMM-3 or GL0660B) to a Body so the propagator evaluates it body-fixed; opt-in, default bodies unchanged
+
+# data/search.json
+dat-23b995a19c2b = Work with us
 
 # data/search.json
 dat-816a8275fb4c = Worked example — Kshana as the multi-tool mission-analysis glue layer

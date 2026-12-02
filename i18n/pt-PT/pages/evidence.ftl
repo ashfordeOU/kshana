@@ -3508,12 +3508,6 @@ seg-1d45f4717196 = Do repositório
 seg-b366150de755 = Pedir um estudo
 
 # text
-seg-ac7e1a5e344a = Pro
-
-# text
-seg-6d3d0f8c9b7c = Pedir uma avaliação do Pro
-
-# text
 seg-8f101c803442 = Cada capacidade traz consigo <s1>a sua evidência.</s1>
 
 # text
@@ -3536,9 +3530,6 @@ seg-d5c32303297d = Ler o registo
 
 # text
 seg-f6112ab2dfdf = O registo, os resultados, o carimbo de reprodutibilidade e os testes que os sustentam estão todos no motor aberto.
-
-# text
-seg-69df15091cab = Empacota a evidência num pacote de evidências reproduzível, de nível de auditoria, para um comité de revisão. <a1>Ver abaixo</a1>
 
 # text
 seg-9906d9824f3e = Responde à sua própria pergunta com os mesmos rótulos, não uma certificação. <a1>Ver abaixo</a1>
@@ -4918,9 +4909,6 @@ seg-7091847e1c77 = Um modelo publicado ou uma opção de modelação documentada
 # text
 seg-1d17589ad647 = Engenharia de plataformas de naves, carga útil de navegação e hardware de antenas, hardware de carga útil quântica e garantia de produto de hardware de voo. O Kshana não reivindica nenhuma delas; pertencem a um parceiro.
 
-# text
-seg-5af3d58e83fa = <b>Com o Pro:</b> um <b>dossiê de missão</b> verifica cada requisito face a execuções reais e mantém estas etiquetas na sua matriz de verificação: um requisito satisfeito numa base MODELLED ou PARTNER é assinalado. <a1>Ver um dossiê real</a1>
-
 # attr:aria-label, text
 seg-400016e22379 = Registo de validação
 
@@ -5663,9 +5651,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 seg-17ab1aee875b = Gerado a partir da matriz de verificação do motor e fixado por um teste. Percorra a lista, ou abra uma linha para ver a sua capacidade, referência independente e testes. A tabela completa, com todas as colunas de uma só vez, está na documentação: <a1>Referência de capacidades</a1>.
 
 # text
-seg-41da0459d87a = Precisa deste registo como um pacote de evidências reprodutível e de nível de auditoria para um conselho de revisão? <a1>O Kshana Pro empacota-o</a1>.
-
-# text
 seg-72a49f4a8a52 = Reprodutível por predefinição
 
 # text
@@ -5742,21 +5727,6 @@ seg-4f2bf101ab05 = { "18" } normas e formatos que o motor implementa. Uma marca 
 
 # attr:aria-label, text
 seg-4dbf9694677e = Quando uma revisão precisa de mais
-
-# text
-seg-481e625b04be = As mesmas evidências, empacotadas ou tratadas por nós.
-
-# text
-seg-d2c76b1353a9 = O motor e tudo o que está acima continuam gratuitos. Duas vias pagas assentam neles, sob contrato.
-
-# text
-seg-1e1e6d431868 = Kshana Pro: um dossiê de missão e um pacote de evidências
-
-# text
-seg-20582558a93f = O Kshana Pro empacota, de forma reprodutível, as evidências que uma revisão ou um comité de aquisições exige. Em que assenta: este registo, onde cada capacidade indica a sua referência independente e o seu teste, e o selo que cada resultado transporta. Com um único comando, um dossiê de missão verifica cada requisito com execuções reais e escreve uma matriz de verificação com os seus pontos em aberto e um PDF (Portable Document Format).
-
-# text
-seg-1c8effb9400a = Ver um dossiê real
 
 # text
 seg-c24f4ecd4d42 = Um estudo à medida: a sua pergunta, respondida
@@ -6376,3 +6346,21 @@ seg-c321a2dafd3e = Todas { "412" }
 seg-bc4726a0baf1 = Modeladas { "232" }
 
 seg-40e80b22723c = Registo de validação, { "412" } linhas, rolável
+
+# text
+seg-4915d6a4e775 = Parceria
+
+# text
+seg-44895841a3fe = Propor uma parceria
+
+# text
+seg-d1397785f2cd = As mesmas evidências, feitas por nós ou levadas mais longe em conjunto.
+
+# text
+seg-d054810dd301 = O motor e tudo o que está acima continuam gratuitos. Dois caminhos assentam neles, e cada um começa com uma mensagem.
+
+# text
+seg-8f03d481b909 = Uma parceria: uma referência independente que o registo não tem
+
+# text
+seg-fb7eb4fc290a = Parceiros de investigação trazem uma referência independente que pode fazer avançar uma linha MODELLED para VALIDATED, ou um cenário que o motor deveria cobrir. Parceiros de hardware detêm as linhas rotuladas PARTNER; o Kshana não tem referência independente para elas.

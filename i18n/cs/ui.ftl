@@ -24,7 +24,6 @@ site-footer-benchmark = Benchmark
 site-footer-install = Instalace
 site-footer-mcp = Server MCP
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · od Ashforde® OÜ · AGPL-3.0, s možností komerční licence
 site-footer-provenance = Každý graf je vykreslen ze zaznamenaného běhu enginu v{ $version } a uvádí svůj scénář, seed a postup, jak jej reprodukovat.
 
@@ -829,11 +828,7 @@ studio-main-every-panel-and-field = Každý panel a pole
 
 studio-main-the-advanced-view-is-the = Pokročilý pohled je úplný panel: každý panel tohoto běhu vedle sebe, každé pole scénáře, průchody, srovnání a vlastní zpráva enginu. Otevře se na tomto scénáři s vašimi nastaveními.
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = Požádat o hodnocení
 
 studio-main-talk-to-us-about-a = Promluvte si s námi o komerční licenci
 

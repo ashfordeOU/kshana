@@ -29,7 +29,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-3F4B67?style=flat-square&labelColor=0A1226" height="18" alt="ライセンス：AGPL-3.0-only"></a>
   <br>
   <a href="https://doi.org/10.5281/zenodo.20528627"><img src="https://img.shields.io/badge/DOI-zenodo.20528627-7E4B00?style=flat-square&labelColor=0A1226" height="18" alt="DOI 10.5281/zenodo.20528627、すべてのリリースをまとめた Zenodo のコンセプトレコード"></a>
-  <a href="#editions"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="Ashforde® OÜ から商用ライセンスを取得できます。エディションを参照してください"></a>
+  <a href="#work-with-us"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="Ashforde® OÜ から商用ライセンスを取得できます。「一緒に取り組む」を参照してください"></a>
   <a href="https://crates.io/crates/kshana"><img src="https://img.shields.io/crates/v/kshana?label=crates.io&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="crates.io 上の kshana の現在の公開バージョン"></a>
   <a href="https://pypi.org/project/kshana/"><img src="https://img.shields.io/pypi/v/kshana?label=PyPI&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="PyPI 上の kshana の現在の公開バージョン"></a>
   <a href="https://www.npmjs.com/package/kshana"><img src="https://img.shields.io/npm/v/kshana?label=npm&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="npm 上の kshana の現在の公開バージョン"></a>
@@ -86,7 +86,7 @@
 - [実行の仕組み](#how-a-run-works)、[ミッション](#missions)
 - [エビデンス](#evidence)：台帳（ledger）、[機能ドメイン](#capability-domains)
 - [インストール](#install)、[アーキテクチャ](#architecture)（および[図](#diagrams)）、[AI アシスタント](#ai-assistant)
-- [エディション](#editions)、[研究](#research)、[引用](#cite)、[ライセンス](#licence)
+- [一緒に取り組む](#work-with-us)、[研究](#research)、[引用](#cite)、[ライセンス](#licence)
 - [リファレンス](#reference)：使い方、シナリオ形式、出力、リポジトリ構成、FAQ、トラブルシューティング、バージョニング、ロードマップ、コントリビューション、ドキュメント
 
 </details>
@@ -600,13 +600,7 @@ Studio のソースとビルドの手順は [`web/README.md`](web/README.md) に
 
 [kshana.dev](https://kshana.dev) の残りの部分は、このリポジトリ自身のファイルと
 エンジンの実行から構築されています：ミッション、機能、エビデンスの台帳、公開された研究、
-エディション。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/site/site-strip-dark.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/site/site-strip-light.jpg">
-  <img src="docs/assets/readme/site/site-strip-light.jpg" alt="kshana.dev の 3 つのページを並べたもの。ホームのヒーロー：名前の行 Kshana · क्षण · 正確な瞬間 の下に見出し「GNSS が途絶える 1 分間をリハーサルする」があり、エンジン v0.40.0 の実際の実行のミッションコンソール（地球儀と 3 つのライブチャート：時計の時刻誤差、搬送波対雑音密度、保護レベル）。エビデンスの「公開された研究」：オープンなエンジンに基づく 6 本の arXiv 論文で、最新のものにはエンジンの図があります。エディションの「Kshana Pro、同じエンジンをさらに強化」：Free は 1 つのシナリオを実行し、Pro はプログラムの問いに答えます。" width="100%">
-</picture>
+そして一緒に取り組む方法。
 
 <a id="capabilities"></a>
 ## 機能
@@ -882,7 +876,7 @@ Kit）、Orekit を置き換えるものでもなく、それらの隣に位置�
 性能シミュレーションの層であり、置き換えではありません）。この範囲を自ら引き受けるのは意図的です。第一原理の冷却原子
 干渉計の誤差バジェット（例えば CARIOQA-PMP 級 — Cold Atom Rubidium Interferometry
 in Orbit for Quantum Accelerometry, Pathfinder Mission Preparation — や X-37B 型の検証）が必要な場合は、
-P2 のロードマップを参照し、協力のために[お問い合わせください](#support--professional-services)。
+P2 のロードマップを参照し、協力のために[お問い合わせください](#work-with-us)。
 
 </details>
 
@@ -1250,13 +1244,12 @@ console.log(summary(toml));
 
 1 つのオープンなエンジンが中心にあり、すべてのサーフェスがそれを実行します：コマンドライン、Rust
 ライブラリ、Python、WebAssembly と Kshana Studio、MCP サーバー、Docker イメージ、
-JetBrains プラグイン。同じシナリオファイルは、どのサーフェスでも同じバイト列を返します。Kshana Pro は
-その上に別のオーバーレイとして位置し、エンジンに依存しますが、決してフォークしません。
+JetBrains プラグイン。同じシナリオファイルは、どのサーフェスでも同じバイト列を返します。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/architecture-light.svg">
-  <img src="docs/assets/readme/architecture-light.svg" alt="Kshana のアーキテクチャ：中心に 1 つのオープンなエンジン、AGPL-3.0 の kshana 0.40.0 があり、api::run_toml、すべての種別にわたる型付きのディスパッチ、そして 413 の機能の検証台帳（VALIDATED 176、MODELLED 233、PARTNER 4）を備えます。その周りで、すべてのサーフェスが同じエンジンを実行します：コマンドライン（cargo install kshana）、Rust ライブラリ（cargo add kshana）、Python（pip install kshana）、WebAssembly + Kshana Studio（npm install kshana）、MCP サーバー（cargo install kshana-mcp）、Docker イメージ（ghcr.io/ashfordeou/kshana-mcp）、JetBrains プラグイン（Marketplace：&quot;Kshana&quot;）。その下に Kshana Pro があり、これはオープンなエンジンにライブラリとして依存し、決してフォークせず、物理モデルを追加しないプロプライエタリなオーバーレイです。" width="100%">
+  <img src="docs/assets/readme/architecture-light.svg" alt="Kshana のアーキテクチャ：中心に 1 つのオープンなエンジン、AGPL-3.0 の kshana 0.40.0 があり、api::run_toml、すべての種別にわたる型付きのディスパッチ、そして 413 の機能の検証台帳（VALIDATED 176、MODELLED 233、PARTNER 4）を備えます。その周りで、すべてのサーフェスが同じエンジンを実行します：コマンドライン（cargo install kshana）、Rust ライブラリ（cargo add kshana）、Python（pip install kshana）、WebAssembly + Kshana Studio（npm install kshana）、MCP サーバー（cargo install kshana-mcp）、Docker イメージ（ghcr.io/ashfordeou/kshana-mcp）、JetBrains プラグイン（Marketplace：&quot;Kshana&quot;）。" width="100%">
 </picture>
 
 <details>
@@ -1488,110 +1481,30 @@ OpenCPN の統合に入力されます：[`docs/MARINE-INTEGRATIONS.md`](docs/MA
 
 </details>
 
-<a id="editions"></a>
-## エディション
+<a id="work-with-us"></a>
+## 一緒に取り組む
 
-エンジン全体は無料です。Kshana Pro とカスタムの検討は、それ以上を必要とするプログラムのためのものであり、
-有料の道はすべてメッセージから始まります：ここに価格は掲載していません。
+エンジン全体は無償です：93 のシナリオ種別すべて、機能の制限なし、AGPL-3.0 の下で提供します。
+プログラムがオープンなエンジン以上のものを必要とするときは、二つの道があり、どちらも
+メッセージから始まります。ここに価格は掲載していません。
 
-| | Free | Kshana Pro | カスタムの検討 |
+| | 無償 | カスタムスタディ | パートナーシップ |
 |---|---|---|---|
-| 内容 | オープンなエンジン全体、92 のシナリオ種別すべて、機能の制限なし | 同じエンジンの上のプロプライエタリなオーバーレイ、契約に基づく | お客様のシステムの MODELLED な PNT レジリエンスの検討を、こちらで実施 |
-| ライセンス | AGPL-3.0（GNU Affero General Public License、バージョン 3）、または商用ライセンス | プロプライエタリ | 契約 |
-| 始め方 | [インストール](#install)するか [kshana.dev](https://kshana.dev) を開く | [Pro の評価を依頼](mailto:contact@ashforde.org?subject=Kshana%20Pro%20evaluation) | [検討を依頼](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) |
+| 内容 | オープンなエンジン全体 | お客様のシステムの MODELLED な PNT レジリエンスのスタディを、オープンなエンジンを使ってこちらで実施 | オープンなエンジンが確認できるデータ、ハードウェア、研究についての共同作業 |
+| ライセンス | AGPL-3.0、または商用ライセンス | 契約 | 合意書 |
+| 始め方 | [インストール](#install)するか [kshana.dev](https://kshana.dev) を開く | [スタディを依頼する](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) | [パートナーシップを提案する](mailto:contact@ashforde.org?subject=Kshana%20partnership) |
 
-Pro とは何か、[`docs/PRO.md`](docs/PRO.md) の言葉で：
+**カスタムスタディ。** お客様のシステム、脅威、ミッションをオープンなエンジンでモデル化し、
+シナリオファイル、結果、報告書をお届けします。すべての数値は、お受け取りになったファイルから
+再実行できます。スタディは MODELLED な解析であり、認証ではありません。
 
-> **オープンな Kshana の厳密な上位集合。** Pro はオープンなエンジンにライブラリとして依存し、
-> 決してフォークしません。オープンなシナリオ種別はすべて Pro でそのまま動作し、オープンなシナリオは
-> ライセンスなしで Pro で動作します。
->
-> **新しい物理はありません。** Pro は物理モデルを追加せず、変更もしません。Pro のすべての数値は
-> オープンなエンジンの実行から得られるため、Pro の数値の信頼性は、それが由来するオープンなシナリオ種別と同じであり、
-> それを上回ることは決してありません。
-
-Pro は、プログラムの次の問いに答えます：どの設計で飛ばすか（設計最適化器とその
-パレートフロント）、答えがどれだけ確かか（不確かさと感度）、そしてミッションが
-要求を満たすかどうか（ミッションドシエ、要求のトレーサビリティ、トレードスタディ、
-シナリオの回帰チェック、時計のデジタルツイン、検討ドシエ、オンプレミスの
-サービス）。また、一連の数値のキャンペーンを監視して、いずれかが悪化した場合にパイプラインを失敗させ、
-候補の信号計画をオープンな衛星航法信号に対して双方向で試験し（スペクトルの共存）、
-ハッシュチェーンの納品台帳を備えたオンプレミスのジョブサービスに検討をキューイングします。それぞれについて、何を生成し、何をしないかを
-[`docs/PRO.md`](docs/PRO.md) に記載しています。Pro が生成するものはいずれも認証ではなく、カスタムの検討も
-認証ではありません。
-
-<details>
-<summary>Kshana Pro がオープンなエンジンから読み取るもの、そして Ashforde® OÜ によるサポート</summary>
-
-<br>
-
-**Kshana Pro の土台。** Pro のすべての部分はオープンなエンジンを基に動作し、
-エンジンを変更しません：
-
-- **設計最適化器、不確かさの検討、ミッションドシエ** は、オープンなエンジンの
-  シナリオをエンジンの公開インターフェースを通じて実行し、すべての数値を実行の
-  結果から計算します。各出力は、オープンなエンジンが各数値に与えた VALIDATED、MODELLED、PARTNER の
-  ティアを保持し、それより高いティアを付けることは決してありません。
-- **時計のデジタルツイン** は、オープンなエンジンの時計モデルとその Allan 偏差の
-  推定器を使います：ツインは機器の公表された Allan のバジェットにキャリブレーションされ、その後
-  オープンな推定器でツインの Allan 偏差を推定して確認されます。
-- **トレードスタディ** は、各アーキテクチャの選択肢をオープンなエンジンのシナリオとして変更せずに実行し、
-  各実行の結果から読み取った性能指標で選択肢を順位付けします。
-- **キャンペーンの監視** は、パック内のシナリオのオープンなエンジンによる実行の結果から
-  数値を読み取り、前回合格した実行と比較します。
-- **スペクトルの共存** は、すべての物理的な数値を `leo-signal` と `constellation-design` の
-  種別のオープンなエンジンによる実行から読み取り、可視衛星にわたる総和と
-  計画の順位付けだけを加えます。
-- **オンプレミスのジョブサービス** は、オープンと Pro のシナリオを同じエンジンで実行し、
-  各結果を実行が返したとおりに保存します。
-- **エビデンスパック** は、各実行について、オープンなエンジンが結果に刻むシナリオのハッシュを
-  記録するため、パック内の数値はそのシナリオを再実行して再現できます。
-- **システムズエンジニアリングとプログラムのツール。** Kshana Pro のモデルベース
-  システムズエンジニアリング（MBSE）とプログラムのツールは、プログラムの要求を
-  オープンなエンジンの実行に対して確認します：要求をカンマ区切り値（CSV）として、
-  あるいは Requirements Interchange Format（ReqIF）または
-  Systems Modeling Language バージョン 2（SysML v2）のテキストの文書化されたサブセットとして取り込み、各受け入れ
-  基準を、その単位とともに、実行が書き出した値に対して評価し、検証相互参照
-  マトリクス（VCRM）、SysML v2 モデル、変更影響レポート、オフラインの
-  エビデンスパックを生成します。何も再実行・再計算せず、オープンなエンジンが
-  公開するものだけを読み取ります：各実行の `result.json`（基準が名指しするフィールド、その単位、
-  シナリオのハッシュ、シード、エンジンのバージョン、スキーマのバージョンからなる再現性のスタンプ、そして
-  実行のラベルと数値のティア）、`report.json`（種別、再現性の記録、
-  機能のラベル）、シナリオファイル（そのハッシュ、種別、シード、パラメーター）、
-  フィールド単位のスキーマ（各フィールドの単位、来歴、エビデンスのティア）、そして
-  検証マトリクス（各機能の VALIDATED、MODELLED、PARTNER のラベル）。
-
-<a id="support--professional-services"></a>
-### サポートとプロフェッショナルサービス
-
-Kshana は AGPL-3.0 の下で無料のオープンソースであり、**Ashforde® OÜ**（エストニア）**が専門的に開発・
-保守しています**。オープンなエンジンはそれだけで完結しており、単独で使えます。
-それ以上を必要とする組織向けに、Ashforde® OÜ は次のものを提供しています：
-
-- **商用サポートと統合** — お客様のツールチェーンへの Kshana の組み込み、カスタムの
-  シナリオ、優先的な修正。
-- **カスタムのセンサーモデル** — お客様のハードウェアにキャリブレーションしたもので、プライベートなオーバーレイで
-  保守する輸出規制に関わるレジリエンスのモデルを含みます。
-- **Kshana Pro** — プロプライエタリなモデルベースシステムズエンジニアリング（MBSE）とプログラムの
-  ツールで、プログラムの要求をオープンなエンジンの実行に対して確認し、
-  検証相互参照マトリクス（VCRM）、Systems Modeling Language
-  バージョン 2（SysML v2）のモデル、変更影響レポート、オフラインのエビデンスパックを生成します。
-  何も再実行せず、エンジンが公開する出力だけを読み取ります：各実行の `result.json`
-  と `report.json`、シナリオファイル、フィールド単位のスキーマ、検証
-  マトリクスのラベル（完全な一覧は[エディション](#editions)にあります）。
-- **Kshana Pro の設計、不確かさ、ミッションのツール** — 設計空間のパレートフロント、
-  数千回の実行にわたる不確かさと感度、検証マトリクスと PDF を備えた 1 コマンドのミッション
-  ドシエ。[`docs/PRO.md`](docs/PRO.md) を参照。
-- **Kshana Pro のキャンペーン監視、スペクトルの共存、ジョブサービス** — 監視している数値が悪化すると
-  失敗するパイプライン、オープンな衛星航法信号に対して双方向で試験する信号計画、
-  ハッシュチェーンの納品台帳を備えたオンプレミスのジョブキュー。[`docs/PRO.md`](docs/PRO.md) を参照。
-- 量子/古典の PNT 性能解析に関する**トレーニングとコンサルティング**。
-
-これはオープンコアのモデルです：エンジンはオープンなライセンスであり、今後もそうあり続けます。事業を支えるのは
-専門知識、サポート、プロプライエタリな拡張であり、ライセンス料ではありません。
-連絡先 **contact@ashforde.org** · [ashforde.org](https://ashforde.org)。
-
-</details>
+**パートナーシップ。**
+- **データパートナー**は記録や測定値を共有します。`kshana partner check` は提出物の形式を
+  確認するだけで、何も採点しません（[`docs/PARTNER-DATA.md`](docs/PARTNER-DATA.md)）。
+- **ハードウェアパートナー**は、検証マトリクスで PARTNER とラベル付けされた機能を担当します。
+  それらの行について、Kshana はオラクルを持ちません。
+- **研究パートナー**は、MODELLED の行を VALIDATED へ進めうる独立したオラクル、
+  またはエンジンが扱うべきシナリオを持ち込みます。
 
 <a id="research"></a>
 ## 研究
@@ -2256,7 +2169,7 @@ kshana/
 その利用者に変更したソースを提供しなければなりません）。それが合わない場合 — 例えば
 Kshana をプロプライエタリな製品に組み込む必要がある場合や、クローズドなネットワークサービスを運用する場合 — は、
 Ashforde® OÜ から商用ライセンスを取得できます。[`LICENSING.md`](LICENSING.md) と
-[サポート](#support--professional-services)を参照してください。
+[一緒に取り組む](#work-with-us)を参照してください。
 
 </details>
 
@@ -2396,7 +2309,6 @@ TLE による実際のコンステレーションの幾何配置、HTML のス�
 | [再現性と来歴](docs/REPRODUCIBILITY.md) | レビュアー / パッケージャー | 決定論性の保証、ゴールデンによる固定、SBOM（ソフトウェア部品表）、ビルドの来歴 |
 | [Wheel のプラットフォームタグ](docs/WHEEL_TAGS.md) | パッケージャー | abi3 の Python の wheel のマトリクス — `pip install kshana` がどのプラットフォームタグに解決されるか |
 | [位置付け](docs/POSITIONING.md) | 評価者 | RTKLIB/gLAB に対する Kshana の位置付け（相補的）と、インストール不要のブラウザーの層 |
-| [Kshana Pro](docs/PRO.md) | 評価者 / プログラムマネージャー | プロプライエタリな Pro のオーバーレイが同じエンジンに加えるもの：設計最適化器、不確かさと感度、ミッションドシエ、キャンペーンの監視、スペクトルの共存、オンプレミスのジョブサービス、要求のトレーサビリティ。それぞれが何を生成し、何をしないか |
 | [技術報告書](paper/kshana-technical-report.md) · [JOSS 論文](paper/paper.md) | レビュアー / 引用者 / 評価者 | 完全な拡張版の研究論文 — アーキテクチャ、ドメインごとのモデル、検証、ケーススタディ、限界 — と、簡潔な JOSS（Journal of Open Source Software）への投稿 |
 | [SGP4 の検証](docs/SGP4-VALIDATION.md) | レビュアー / 引用者 | AIAA 2006-6753 の参照との一致（666 の状態、約 4 mm）**と**、独立した `sgp4` クレートとの直接比較（マイクロメートル未満 / 4.12 mm で一致） |
 | [力学モデルの検証](docs/AGENCY-ORBIT-VALIDATION.md) | レビュアー / 引用者 | 機関のエフェメリスにフィットしたフルフォースのエンジン（`src/precise_od.rs`）— 方法論と検証済みの残差 |

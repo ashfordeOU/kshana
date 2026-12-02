@@ -1736,7 +1736,7 @@ seg-65bab13d3eb4 = Open in JetBrains Marketplace
 seg-8b49f6477e8f = Open core
 
 # text
-seg-3a199156b86e = Every surface on this page is the free open core, under the AGPL-3.0 or a commercial licence for closed integration. Need it integrated into your toolchain, or a study done for you? <a1>Custom study</a1>. Evidence packs and calibrated models: <a2>Kshana Pro</a2>.
+seg-df11763708b5 = Every surface on this page is the free open core, under the AGPL-3.0 or a commercial licence for closed integration. Need it integrated into your toolchain, or a study done for you? <a1>Custom study</a1>. Data, hardware or research to check together? <a2>Partnership</a2>.
 
 # attr:aria-label
 seg-c9844e6afd41 = Run the benchmark

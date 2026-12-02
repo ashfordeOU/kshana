@@ -14,8 +14,6 @@ js-site-action-launch = Starta { $name }
 
 js-site-action-licence = Prata med oss om en kommersiell licens
 
-js-site-action-pro-eval = Begär en utvärdering av Kshana Pro
-
 js-site-action-study = Begär en studie
 
 js-site-action-theme = Växla mellan ljust och mörkt tema
@@ -491,8 +489,6 @@ js-site-editions-kind-validated = { $v } av { $tot } registerrader validerade
 js-site-editions-pause = Pausa ringarna
 
 js-site-editions-play = Spela upp ringarna
-
-js-site-editions-ring-pro = Kshana Pro
 
 js-site-editions-ring-study = Anpassad studie
 
@@ -1198,32 +1194,6 @@ js-site-palette-none = Inga resultat
 
 js-site-palette-results = { $count } resultat
 
-js-site-pro-band-at = Vid { $minutes } minuter: 5:e till 95:e percentilen
-
-js-site-pro-band-range = { $lo } till { $hi } { $unit }
-
-js-site-pro-band-runs-within = av { $n } körningar inom ±{ $limit } { $unit }
-
-js-site-pro-design-readout = { $sat } satelliter, { $av } % tillgänglighet · { $planes } plan på { $alt } km, { $incl }°
-
-js-site-pro-front-design = Frontutformning { $id }
-
-js-site-pro-front-design-knee = Frontutformning { $id } · knä
-
-js-site-pro-more-designs =
-    { $n ->
-        [one] (+{ $n } frontutformning till vid den här punkten)
-       *[other] (+{ $n } frontutformningar till vid den här punkten)
-    }
-
-js-site-pro-not-rerun = inte körd om
-
-js-site-pro-rerun-free = körd om i den kostnadsfria motorn:
-
-js-site-pro-same-sha = samma SHA-256 { $sha }…
-
-js-site-pro-same-sha-index = samma resultat-SHA-256 som indexet
-
 js-site-toast-copied = Kopierat: { $text }
 
 js-site-toast-data-failed = Datafilen kunde inte läsas in
@@ -1347,3 +1317,6 @@ js-site-waterfall-who-cursor = Band under markören
 js-site-waterfall-who-selected = Valt band
 
 js-site-waterfall-who-worst = Sämsta band
+
+# src/site.js:375
+js-site-action-partnership = Föreslå ett partnerskap

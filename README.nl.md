@@ -29,7 +29,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-3F4B67?style=flat-square&labelColor=0A1226" height="18" alt="Licentie: AGPL-3.0-only"></a>
   <br>
   <a href="https://doi.org/10.5281/zenodo.20528627"><img src="https://img.shields.io/badge/DOI-zenodo.20528627-7E4B00?style=flat-square&labelColor=0A1226" height="18" alt="DOI 10.5281/zenodo.20528627, het Zenodo-conceptrecord van elke release"></a>
-  <a href="#editions"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="Een commerciële licentie is verkrijgbaar bij Ashforde® OÜ, zie Edities"></a>
+  <a href="#work-with-us"><img src="https://img.shields.io/badge/commercial-available-B8288F?style=flat-square&labelColor=0A1226" height="18" alt="Een commerciële licentie is verkrijgbaar bij Ashforde® OÜ, zie Werk met ons samen"></a>
   <a href="https://crates.io/crates/kshana"><img src="https://img.shields.io/crates/v/kshana?label=crates.io&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana op crates.io, de huidige gepubliceerde versie"></a>
   <a href="https://pypi.org/project/kshana/"><img src="https://img.shields.io/pypi/v/kshana?label=PyPI&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana op PyPI, de huidige gepubliceerde versie"></a>
   <a href="https://www.npmjs.com/package/kshana"><img src="https://img.shields.io/npm/v/kshana?label=npm&color=066A86&cacheSeconds=3600&style=flat-square&labelColor=0A1226" height="18" alt="kshana op npm, de huidige gepubliceerde versie"></a>
@@ -86,7 +86,7 @@
 - [Hoe een run werkt](#how-a-run-works), [Missies](#missions)
 - [Bewijs](#evidence): het register, [mogelijkhedendomeinen](#capability-domains)
 - [Installeren](#install), [Architectuur](#architecture) (en de [diagrammen](#diagrams)), [AI-assistent](#ai-assistant)
-- [Edities](#editions), [Onderzoek](#research), [Citeren](#cite), [Licentie](#licence)
+- [Werk met ons samen](#work-with-us), [Onderzoek](#research), [Citeren](#cite), [Licentie](#licence)
 - [Naslag](#reference): gebruik, scenarioformaat, uitvoer, indeling van de repository, veelgestelde vragen, probleemoplossing, versiebeheer, roadmap, bijdragen, documentatie
 
 </details>
@@ -602,14 +602,8 @@ De broncode van de Studio en de bouwnotities staan in [`web/README.md`](web/READ
 ### De site
 
 De rest van [kshana.dev](https://kshana.dev) wordt gebouwd uit de eigen bestanden en
-engine-runs van deze repository: missies, mogelijkheden, het bewijsregister, het gepubliceerde onderzoek en de
-edities.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/site/site-strip-dark.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/site/site-strip-light.jpg">
-  <img src="docs/assets/readme/site/site-strip-light.jpg" alt="Drie pagina's van kshana.dev naast elkaar. De hero van de startpagina: de naamregel Kshana · क्षण · the precise instant boven de kop Rehearse the minute GNSS goes dark, met de missieconsole van een echte run van engine v0.40.0 (een globe en drie live grafieken: tijdfout van de klok, draaggolf-ruisdichtheid en beschermingsniveau). Bewijs, Gepubliceerd onderzoek: de zes arXiv-artikelen gebouwd op de open engine, het nieuwste met een figuur van de engine. Edities, Kshana Pro, dezelfde engine, versterkt: Free draait één scenario, Pro beantwoordt de vraag van het programma." width="100%">
-</picture>
+engine-runs van deze repository: missies, mogelijkheden, het bewijsregister, het gepubliceerde onderzoek en
+hoe u met ons samenwerkt.
 
 <a id="capabilities"></a>
 ## Mogelijkheden
@@ -888,7 +882,7 @@ manoeuvres / baanbepaling, maar is de laag voor prestatiesimulatie
 *boven* GMAT (General Mission Analysis Tool)/Orekit, geen vervanging). Deze afbakening is bewust. Als u foutbudgetten
 voor koude-atoominterferometers vanuit eerste principes nodig hebt (bijv. van CARIOQA-PMP-niveau — Cold Atom Rubidium Interferometry
 in Orbit for Quantum Accelerometry, Pathfinder Mission Preparation — of validatie in X-37B-stijl), zie
-de P2-roadmap en [neem contact op](#support--professional-services) om samen te werken.
+de P2-roadmap en [neem contact op](#work-with-us) om samen te werken.
 
 </details>
 
@@ -1256,13 +1250,12 @@ console.log(summary(toml));
 
 Eén open engine staat in het midden, en elk oppervlak draait haar: de opdrachtregel, de Rust-
 bibliotheek, Python, WebAssembly en Kshana Studio, de MCP-server, het Docker-image en de
-JetBrains-plug-in. Hetzelfde scenariobestand geeft op elk ervan dezelfde bytes. Kshana Pro ligt
-erbovenop als een afzonderlijke laag die van de engine afhangt en haar nooit forkt.
+JetBrains-plug-in. Hetzelfde scenariobestand geeft op elk ervan dezelfde bytes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/architecture-light.svg">
-  <img src="docs/assets/readme/architecture-light.svg" alt="De architectuur van Kshana: één open engine in het midden, kshana 0.40.0 onder de AGPL-3.0, met api::run_toml, een getypeerde dispatch over elk type, en het verificatieregister van 413 mogelijkheden (176 VALIDATED, 233 MODELLED, 4 PARTNER). Eromheen draait elk oppervlak dezelfde engine: opdrachtregel (cargo install kshana); Rust-bibliotheek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-server (cargo install kshana-mcp); Docker-image (ghcr.io/ashfordeou/kshana-mcp); JetBrains-plug-in (Marketplace: &quot;Kshana&quot;). Daaronder Kshana Pro, een propriëtaire laag die van de open engine afhangt als bibliotheek en haar nooit forkt, en geen fysisch model toevoegt." width="100%">
+  <img src="docs/assets/readme/architecture-light.svg" alt="De architectuur van Kshana: één open engine in het midden, kshana 0.40.0 onder de AGPL-3.0, met api::run_toml, een getypeerde dispatch over elk type, en het verificatieregister van 413 mogelijkheden (176 VALIDATED, 233 MODELLED, 4 PARTNER). Eromheen draait elk oppervlak dezelfde engine: opdrachtregel (cargo install kshana); Rust-bibliotheek (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP-server (cargo install kshana-mcp); Docker-image (ghcr.io/ashfordeou/kshana-mcp); JetBrains-plug-in (Marketplace: &quot;Kshana&quot;)." width="100%">
 </picture>
 
 <details>
@@ -1495,112 +1488,30 @@ in het officiële MCP-register als `io.github.ashfordeOU/kshana-mcp`.
 
 </details>
 
-<a id="editions"></a>
-## Edities
+<a id="work-with-us"></a>
+## Werk met ons samen
 
-De hele engine is gratis. Kshana Pro en maatwerkstudies zijn voor programma's die meer nodig hebben,
-en elke betaalde route begint met een bericht: hier staan geen prijzen.
+De hele engine is gratis: alle 93 scenariosoorten, zonder afgeschermde functies, onder de AGPL-3.0.
+Wanneer een programma meer nodig heeft dan de open engine, zijn er twee routes, en elk begint
+met een bericht. Er staan hier geen prijzen.
 
-| | Free | Kshana Pro | Maatwerkstudie |
+| | Gratis | Studie op maat | Partnerschap |
 |---|---|---|---|
-| Wat het is | de hele open engine, alle 92 scenariotypen, geen functiepoort | een propriëtaire laag op dezelfde engine, onder contract | een MODELLED studie van de PNT-weerbaarheid van uw systeem, voor u uitgevoerd |
-| Licentie | AGPL-3.0 (GNU Affero General Public License, versie 3), of een commerciële licentie | propriëtair | contract |
-| Hoe te beginnen | [installeren](#install) of open [kshana.dev](https://kshana.dev) | [een Pro-evaluatie aanvragen](mailto:contact@ashforde.org?subject=Kshana%20Pro%20evaluation) | [een studie aanvragen](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) |
+| Wat het is | de hele open engine | een MODELLED studie van de PNT-weerbaarheid van uw systeem, voor u uitgevoerd met de open engine | gezamenlijk werk aan data, hardware of onderzoek dat de open engine kan controleren |
+| Licentie | AGPL-3.0, of een commerciële licentie | contract | overeenkomst |
+| Hoe te beginnen | [installeer](#install) of open [kshana.dev](https://kshana.dev) | [een studie aanvragen](mailto:contact@ashforde.org?subject=Kshana%20custom%20study) | [een partnerschap voorstellen](mailto:contact@ashforde.org?subject=Kshana%20partnership) |
 
-Wat Pro is, in de woorden van [`docs/PRO.md`](docs/PRO.md):
+**Studies op maat.** Wij modelleren uw systeem, dreiging en missie met de open engine en
+leveren de scenariobestanden, de resultaten en een geschreven rapport. Elk cijfer kan opnieuw worden
+gedraaid vanuit de bestanden die u ontvangt. Een studie is een MODELLED analyse; het is geen certificering.
 
-> **Een strikte bovenverzameling van open Kshana.** Pro hangt af van de open engine als bibliotheek en
-> forkt haar nooit. Elk open scenariotype draait ongewijzigd in Pro, en een open scenario draait
-> in Pro helemaal zonder licentie.
->
-> **Geen nieuwe fysica.** Pro voegt geen fysisch model toe en verandert er geen. Elk Pro-getal komt
-> uit runs van de open engine, dus een Pro-cijfer is even betrouwbaar als het open scenariotype
-> waar het uit komt, en nooit meer.
-
-Pro beantwoordt de volgende vragen van een programma: welk ontwerp te vliegen (een ontwerpoptimalisator en zijn
-Pareto-front), hoe zeker het antwoord is (onzekerheid en gevoeligheid), en of de missie
-haar eisen haalt (een missiedossier, traceerbaarheid van eisen, afwegingsstudies, een
-regressiecontrole van scenario's, digitale tweelingen van klokken, een studiedossier en een on-premises
-dienst). Het bewaakt ook een campagne van cijfers en laat een pipeline falen wanneer er een verslechtert,
-test kandidaat-signaalplannen tegen de open satellietnavigatiesignalen in beide
-richtingen (spectrumcoëxistentie), en zet studies in een wachtrij in een on-premises taakdienst met een
-afleveringsregister met hashketen. Elk ervan wordt beschreven, met wat het produceert en wat het niet doet, in
-[`docs/PRO.md`](docs/PRO.md). Niets wat Pro produceert is een certificering, en een maatwerkstudie is
-evenmin een certificering.
-
-<details>
-<summary>Wat Kshana Pro uit de open engine leest, en ondersteuning door Ashforde® OÜ</summary>
-
-<br>
-
-**Waarop Kshana Pro voortbouwt.** Elk onderdeel van Pro werkt vanuit de open engine en laat
-die ongewijzigd:
-
-- **De ontwerpoptimalisator, de onzekerheidsstudie en het missiedossier** draaien scenario's van de open engine
-  via de openbare interface van de engine en berekenen elk getal uit de resultaten
-  van de runs. Elke uitvoer behoudt het niveau VALIDATED, MODELLED of PARTNER dat de open engine aan
-  elk cijfer gaf, nooit een hoger.
-- **Digitale tweelingen van klokken** gebruiken het klokmodel van de open engine en de Allan-deviatie-
-  schatter ervan: een tweeling wordt gekalibreerd op het gepubliceerde Allan-budget van het apparaat en daarna gecontroleerd door
-  de Allan-deviatie van de tweeling te schatten met de open schatter.
-- **Afwegingsstudies** draaien elke architectuuroptie als scenario van de open engine, ongewijzigd,
-  en rangschikken de opties op een prestatiecijfer dat uit het resultaat van elke run wordt gelezen.
-- **Campagnebewaking** leest haar cijfers uit de resultaten van runs van de open engine van de
-  scenario's in een pakket, en vergelijkt ze met de vorige geslaagde run.
-- **Spectrumcoëxistentie** leest elk fysisch getal uit runs van de open engine van de
-  typen `leo-signal` en `constellation-design`, en voegt alleen de som over de zichtbare satellieten
-  en de rangschikking van de plannen toe.
-- **De on-premises taakdienst** draait open en Pro-scenario's via dezelfde engine en
-  slaat elk resultaat op zoals de run het teruggaf.
-- **Bewijspakketten** leggen voor elke run de scenariohash vast die de open engine op
-  zijn resultaat stempelt, zodat een cijfer in een pakket kan worden gereproduceerd door het scenario opnieuw te draaien.
-- **Systems-engineering- en programmatooling.** De tooling voor modelgebaseerde
-  systems engineering (MBSE) en programma's van Kshana Pro controleert de eisen van een programma
-  tegen runs van de open engine: het importeert eisen als door komma's gescheiden waarden
-  (CSV), of als een gedocumenteerde subset van het Requirements Interchange Format (ReqIF) of van
-  tekst in Systems Modeling Language versie 2 (SysML v2), evalueert elk acceptatie-
-  criterium, met zijn eenheid, tegen de waarden die een run schreef, en produceert een verificatie-
-  kruisverwijzingsmatrix (VCRM), een SysML v2-model, een rapport over de impact van wijzigingen en een offline
-  bewijspakket. Het draait en herberekent niets opnieuw, en leest alleen wat de open engine
-  publiceert: de `result.json` van elke run (de velden die een criterium noemt, hun eenheden, de
-  reproduceerbaarheidsstempel van scenariohash, seed, engineversie en schemaversie, en
-  het label en de cijferniveaus van de run), de `report.json` (type, reproduceerbaarheidsrecord en
-  mogelijkhedenlabels), het scenariobestand (de hash, het type, de seed en de parameters), het
-  schema van veldeenheden (eenheid, herkomst en bewijsniveau van elk veld) en de
-  verificatiematrix (het label VALIDATED, MODELLED of PARTNER van elke mogelijkheid).
-
-<a id="support--professional-services"></a>
-### Ondersteuning en professionele diensten
-
-Kshana is gratis en open source onder de AGPL-3.0 en wordt **professioneel ontwikkeld en
-onderhouden door Ashforde® OÜ** (Estland). De open engine is compleet en op zichzelf
-bruikbaar. Voor organisaties die meer nodig hebben, biedt Ashforde® OÜ:
-
-- **Commerciële ondersteuning en integratie** — Kshana inbedden in uw toolchain, maatwerk-
-  scenario's en fixes met voorrang.
-- **Maatwerk-sensormodellen** — gekalibreerd op uw hardware, inclusief exportgevoelige
-  weerbaarheidsmodellen die in een privélaag worden onderhouden.
-- **Kshana Pro** — propriëtaire tooling voor modelgebaseerde systems engineering (MBSE) en programma's
-  die de eisen van een programma controleert tegen runs van de open engine en
-  een verificatiekruisverwijzingsmatrix (VCRM), een model in Systems Modeling Language
-  versie 2 (SysML v2), een rapport over de impact van wijzigingen en een offline bewijspakket produceert. Het
-  draait niets opnieuw en leest alleen de gepubliceerde uitvoer van de engine: de `result.json`
-  en `report.json` van elke run, het scenariobestand, het schema van veldeenheden en de verificatie-
-  matrix (de volledige lijst staat onder [Edities](#editions)).
-- **Ontwerp-, onzekerheids- en missietooling van Kshana Pro** — het Pareto-front van een ontwerp-
-  ruimte, onzekerheid en gevoeligheid over duizenden runs, en een missie-
-  dossier met één opdracht met een verificatiematrix en een PDF; zie [`docs/PRO.md`](docs/PRO.md).
-- **Campagnebewaking, spectrumcoëxistentie en taakdienst van Kshana Pro** — een pipeline die
-  faalt wanneer een bewaakt cijfer verslechtert, signaalplannen getest tegen de open
-  satellietnavigatiesignalen in beide richtingen, en een on-premises takenwachtrij met een
-  afleveringsregister met hashketen; zie [`docs/PRO.md`](docs/PRO.md).
-- **Training en advies** over prestatieanalyse van kwantum-/klassieke PNT.
-
-Dit is het open-coremodel: de engine heeft, en houdt, een open licentie; het bedrijf dat
-het in stand houdt, draait op expertise, ondersteuning en de propriëtaire uitbreidingen — niet op licentiekosten.
-Contact **contact@ashforde.org** · [ashforde.org](https://ashforde.org).
-
-</details>
+**Partnerschappen.**
+- **Datapartners** delen opnamen of metingen; `kshana partner check` controleert het
+  formaat van een inzending en scoort niets ([`docs/PARTNER-DATA.md`](docs/PARTNER-DATA.md)).
+- **Hardwarepartners** zijn eigenaar van de mogelijkheden met het label PARTNER in de verificatiematrix;
+  Kshana heeft voor die rijen geen onafhankelijke referentie.
+- **Onderzoekspartners** brengen een onafhankelijke referentie in die een MODELLED rij richting
+  VALIDATED kan brengen, of een scenario dat de engine zou moeten dekken.
 
 <a id="research"></a>
 ## Onderzoek
@@ -2268,7 +2179,7 @@ copyleft van de AGPL respecteert (met name: als u Kshana wijzigt en via een netw
 die gebruikers uw gewijzigde broncode aanbieden). Als dat niet bij u past — bijv. omdat u
 Kshana in een propriëtair product moet inbedden of een gesloten netwerkdienst draait — is een commerciële
 licentie verkrijgbaar bij Ashforde® OÜ; zie [`LICENSING.md`](LICENSING.md) en
-[Ondersteuning](#support--professional-services).
+[Werk met ons samen](#work-with-us).
 
 </details>
 
@@ -2409,7 +2320,6 @@ voor elke voor gebruikers zichtbare wijziging. Deelname valt onder onze
 | [Reproduceerbaarheid en herkomst](docs/REPRODUCIBILITY.md) | beoordelaars / packagers | determinismegaranties, vastleggen van referentie-uitvoer, SBOM (software bill of materials), bouwherkomst |
 | [Platformtags van wheels](docs/WHEEL_TAGS.md) | packagers | de matrix van abi3-Python-wheels — welke platformtag `pip install kshana` oplost |
 | [Positionering](docs/POSITIONING.md) | evaluatoren | waar Kshana staat ten opzichte van RTKLIB/gLAB (aanvullend), en de browserlaag zonder installatie |
-| [Kshana Pro](docs/PRO.md) | evaluatoren / programmamanagers | wat de propriëtaire Pro-laag toevoegt bovenop dezelfde engine: ontwerpoptimalisator, onzekerheid en gevoeligheid, missiedossier, campagnebewaking, spectrumcoëxistentie, on-premises taakdienst, traceerbaarheid van eisen; wat elk ervan produceert en wat het niet doet |
 | [Technisch rapport](paper/kshana-technical-report.md) · [JOSS-artikel](paper/paper.md) | beoordelaars / citeerders / evaluatoren | het volledige uitgebreide onderzoeksartikel — architectuur, modellen per domein, validatie, casestudies en beperkingen — plus de beknopte JOSS-inzending (Journal of Open Source Software) |
 | [SGP4-validatie](docs/SGP4-VALIDATION.md) | beoordelaars / citeerders | overeenstemming met de AIAA 2006-6753-referentie (666 toestanden, ~4 mm) **en** een rechtstreekse vergelijking met de onafhankelijke `sgp4`-crate (overeenstemming tot onder een micron / 4.12 mm) |
 | [Validatie van het krachtmodel](docs/AGENCY-ORBIT-VALIDATION.md) | beoordelaars / citeerders | de engine met volledig krachtmodel (`src/precise_od.rs`) gefit op efemeriden van agentschappen — methodologie en gevalideerde residuen |

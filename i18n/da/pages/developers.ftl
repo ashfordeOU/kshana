@@ -788,8 +788,6 @@ seg-65bab13d3eb4 = Åbn i JetBrains Marketplace
 
 seg-8b49f6477e8f = Åben kerne
 
-seg-3a199156b86e = Hver flade på denne side er den gratis åbne kerne under AGPL-3.0 eller en kommerciel licens til lukket integration. Skal den integreres i din værktøjskæde, eller skal et studie udføres for dig? <a1>Skræddersyet studie</a1>. Bevispakker og kalibrerede modeller: <a2>Kshana Pro</a2>.
-
 seg-c9844e6afd41 = Kør benchmarken
 
 seg-bd7b70852d88 = Kør benchmarken.
@@ -803,3 +801,6 @@ seg-56bf1281e330 = En optaget session med kshana-mcp-serveren (Model Context Pro
 seg-19751efb1461 = <b>{ "53" } værktøjer</b> over den offentlige Kshana-API (programmeringsgrænseflade), i det officielle MCP-register som <c1/>. Orbit-eksporter: SP3 (Standard Product { "3" }) og CCSDS (Consultative Committee for Space Data Systems) OMM og OEM (meddelelser om middelelementer og efemeride for baner, TEME: True Equator, Mean Equinox-system). Registrér den under <b>AI-assistent (MCP-server)</b> eller <b>Docker-image</b>. <a1>Dokumentation af MCP-serveren</a1>
 
 seg-1b9e5d8ce426 = { "53" } værktøjer, en AI-assistent kan kalde, hvert et tyndt lag over det offentlige API
+
+# text
+seg-df11763708b5 = Hver flade på denne side er den gratis åbne kerne, under AGPL-3.0 eller en kommerciel licens til lukket integration. Skal den integreres i din værktøjskæde, eller skal et studie udføres for dig? <a1>Skræddersyet studie</a1>. Data, hardware eller forskning, der skal kontrolleres sammen? <a2>Partnerskab</a2>.

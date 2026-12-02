@@ -141,9 +141,6 @@ seg-26c2c51a2409 = Jeux d'éléments à deux lignes, collés ici : lus dans cet
 # geometry/index.html
 seg-277e0df0547c = Réglages
 
-# advanced/index.html
-seg-280926ba03ec = Besoin d'un jumeau numérique d'horloge calibré sur votre appareil, d'une étude comparative avec un paquet de preuves de qualité d'audit, ou d'une intégration en code fermé ? C'est Kshana Pro, disponible sous contrat. <a1>Demander une évaluation</a1> · <a2>Nous parler d'une licence commerciale</a2> · <a3>Demander une étude</a3>
-
 # index.html
 seg-2a56e1f52830 = Outils
 
@@ -793,9 +790,6 @@ seg-bbdd5511b2d4 = Choisir un itinéraire…
 seg-bd17501804af = Exemple synthétique
 
 # advanced/index.html
-seg-bdb4733dec65 = Éditions
-
-# advanced/index.html
 seg-bdf48a0aa8ee = Santé du filtre <s1>autocohérence de Kalman</s1>
 
 # training/index.html
@@ -822,9 +816,6 @@ seg-c7d4820fefdf = non observée
 
 # trust/index.html
 seg-c822f981cfcf = Barrière
-
-# index.html
-seg-ca95c1e1237a = Besoin d'un jumeau numérique calibré de votre propre appareil, d'un paquet de preuves de qualité d'audit ou d'une intégration en code fermé ? C'est <a1>Kshana Pro</a1>, sous contrat.
 
 # training/index.html
 seg-cae10fb9bff8 = Scénario
@@ -1044,12 +1035,21 @@ seg-fd4e582c272e = Choisissez un ou plusieurs fichiers <c1/> ou <c2/>. Les fichi
 # geometry/index.html
 seg-fd600e95e731 = <b>Le skyplot</b> est le ciel vu depuis le lieu : chaque repère est un satellite à son azimut (relèvement au compas) et à son élévation (angle au-dessus de l'horizon). La couleur et la forme indiquent toutes deux à quelle constellation il appartient.
 
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1> : un jumeau numérique d'horloge calibré sur votre appareil, une étude comparative avec un paquet de preuves de qualité d'audit, ou une intégration en code fermé, disponibles sous contrat. <a2>Demander une évaluation</a2> · <a3>Nous parler d'une licence commerciale</a3> · <a4>Demander une étude</a4>
-
 # advanced/index.html
 seg-fdb067cc01c0 = Ouvrir le registre de validation
 
 # observatory/index.html
 # c1: docs/observatory/METHOD.md
 seg-ff19c890942d = Chaque chiffre est MODELLED : il n'y a ni vérité terrain ni référence indépendante externe. La note de méthode est <c1/> dans le dépôt.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Travailler avec nous</a1> : une étude MODELLED de votre propre système, réalisée avec le moteur ouvert, ou un partenariat sur des données, du matériel ou une recherche. <a2>Demander une étude</a2> · <a3>Proposer un partenariat</a3> · <a4>Nous parler d'une licence commerciale</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Besoin d'une étude MODELLED de votre propre système, ou d'un partenariat sur des données, du matériel ou une recherche ? <a1>Travailler avec nous</a1>. <a2>Demander une étude</a2> · <a3>Proposer un partenariat</a3> · <a4>Nous parler d'une licence commerciale</a4>
+
+# index.html
+seg-b3ff5760ecfb = Besoin d'une étude MODELLED de votre propre système, ou d'un partenariat sur des données, du matériel ou une recherche ? <a1>Travailler avec nous</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Travailler avec nous

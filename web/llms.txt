@@ -12,7 +12,7 @@ Kshana is a deterministic Rust engine for PNT (positioning, navigation and timin
 - [Evidence: validation against external oracles](https://kshana.dev/evidence): Which Kshana capabilities are validated against independent oracles and which are modelled: verification matrix, validation ledger, papers and citation.
 - [Install Kshana: CLI, Rust, Python, npm and MCP server](https://kshana.dev/developers): Install Kshana as a command-line tool, Rust crate, Python or npm package, Model Context Protocol (MCP) server, container or JetBrains plugin.
 - [Benchmark: GNSS interference detection](https://kshana.dev/benchmark): kshana-bench: fixed tasks, splits and metrics for GNSS interference detection and timing holdover, pre-registered baselines and a board of result files.
-- [Editions: open source and Kshana Pro](https://kshana.dev/editions): Kshana is free and open source under the AGPL-3.0 licence. Kshana Pro adds a design optimiser, uncertainty and sensitivity studies and a mission dossier.
+- [Work with us](https://kshana.dev/editions): Kshana is free and open source under the AGPL-3.0 licence, with no feature gate. When a programme needs more, there are two routes: a custom study or a partnership.
 - [Kshana Studio](https://kshana.dev/studio/): Run GNSS jamming, spoofing, holdover and integrity scenarios in your browser. The open-source engine runs locally as WebAssembly; nothing is uploaded.
 
 ## Install

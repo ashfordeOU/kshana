@@ -1362,8 +1362,6 @@ dat-c369496b9023 = Cursor（一键）
 
 dat-b8bdd8b894a0 = Cursor 用户
 
-dat-6811a4880649 = 定制工作与研究
-
 dat-d952e3662eb5 = CUSUM 变化检测延迟与 ARL
 
 dat-c6597b7a006c = L1 上的连续波单音
@@ -1525,8 +1523,6 @@ dat-252abe5c1b08 = EASA 关于航空 GNSS 干扰的指南：Kshana 为哪些内�
 dat-b6fd1a171082 = EASA 的安全信息公告是信息性的，不是强制性的，面向主管部门、航空公司……
 
 dat-4e0e57ddc8bb = 生态系统与就绪度（如实跟踪，不是代码能力）
-
-dat-cfd58acc63bb = 版本：免费版与 Pro
 
 dat-865e3b207760 = 有效架构多样性 = 逆辛普森/Hill 2 阶数 1/Σpᵢ²，对各独立组的信源质量求得（韧性得分中的多样性项）
 
@@ -2390,8 +2386,6 @@ dat-94631dd6553d = Kshana 月球基础设施场景：od-consistency。MODELLED�
 
 dat-d81c2d0b95b9 = Kshana 月球基础设施场景：space-tie。MODELLED；其设计、输入和判据为
 
-dat-b8fc6290e9b9 = Kshana Pro
-
 dat-c3cf36041fa0 = kshana receiver-trust 可以为一艘移动船舶的每个定位给出实时的 0-100 信任度数值，依据…
 
 dat-355baa93b96b = kshana receiver-trust 读取来自真实全球导航卫星系统（GNSS）接收机的日志，运行信任…
@@ -2589,8 +2583,6 @@ dat-082eb06535a4 = 单向链路预算（通信/链路设计）
 dat-a679afae78ab = 单向链路预算演示器（通信与链路预算，权衡研究层级）。
 
 dat-54784c3151cf = 基于 CCSDS { "401" } / DSN 810-005 链路方程的单向链路预算：自由空间路径损耗、C/N₀、Eb/N₀…
-
-dat-8b2ea1b38760 = 开源核心、Pro 和定制研究
 
 dat-b182bb36b35f = 打开 Kshana Studio
 
@@ -3849,8 +3841,6 @@ dat-dc9b25bfd526 = 研究套件
 dat-550979cbd512 = 汇总某条路线有多少路段穿过一张或多张干扰地图中的降级单元（`kshana route-exposure`）：对每张地图（每个来源每个 UTC 日一张，即 `build_interference_map` 返回的 GeoJSON），给出路线长度，以及其长度中位于降级单元、未降级单元、样本太少而无法评估的单元，以及未观测到的单元的所占比例。
 
 dat-bd135aadc5cf = 来自 DE440 星历核、UTC 历元上的太阳、月球、水星和金星位置（KernelEphemeris）
-
-dat-3f341bceaa0e = 支持与专业服务
 
 dat-aeb9d7cea04c = 受支持的版本
 
@@ -6431,3 +6421,12 @@ dat-286487acb3db = 测试中的天顶和对跖点几何检查，以及远处目�
 dat-b8b659cbbefa = 每个随附的场景文件（{ "193" }个），按类型分组，附其关键设置。
 
 dat-23cef21a3ad4 = 一条仅凭二进制文件即可运行的简短任务线程：发射与上升、一次近地轨道交会、一天的
+
+# data/search.json
+dat-393eed89bcea = 定制研究
+
+# data/search.json
+dat-2f4b45374fa5 = 免费、定制研究、合作伙伴关系
+
+# data/search.json
+dat-23b995a19c2b = 与我们合作

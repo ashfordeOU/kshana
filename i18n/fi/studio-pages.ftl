@@ -95,8 +95,6 @@ seg-26c2c51a2409 = Kaksirivisiä rataelementtejä, liitetty tähän: luetaan tä
 
 seg-277e0df0547c = Asetukset
 
-seg-280926ba03ec = Tarvitsetko laitteellesi kalibroidun kellon digitaalisen kaksosen, tarkastustason todistepaketin sisältävän vertailututkimuksen tai suljetun lähdekoodin integraation? Se on Kshana Pro, saatavana sopimuksella. <a1>Pyydä arviointia</a1> · <a2>Keskustele kanssamme kaupallisesta lisenssistä</a2> · <a3>Pyydä tutkimusta</a3>
-
 seg-2a56e1f52830 = Työkalut
 
 seg-2a9012fd4d5f = Suoja-aika aikavälin ympärillä, s
@@ -542,8 +540,6 @@ seg-bbdd5511b2d4 = Valitse reitti…
 
 seg-bd17501804af = Synteettinen esimerkki
 
-seg-bdb4733dec65 = Versiot
-
 seg-bdf48a0aa8ee = Suodattimen terveys <s1>Kalmanin itsejohdonmukaisuus</s1>
 
 seg-bfb10aedf165 = Luo
@@ -562,8 +558,6 @@ seg-c7c10225eaf2 = Mitään ei ole vielä avattu. Tiedostojen tekeminen: <c1/>.
 seg-c7d4820fefdf = ei havaittu
 
 seg-c822f981cfcf = Portti
-
-seg-ca95c1e1237a = Tarvitsetko oman laitteesi kalibroidun digitaalisen kaksosen, tarkastustason todistepaketin tai suljetun lähdekoodin integraation? Se on <a1>Kshana Pro</a1>, sopimuksella.
 
 seg-cae10fb9bff8 = Skenaario
 
@@ -714,9 +708,19 @@ seg-fd4e582c272e = Valitse yksi tai useampi <c1/>- tai <c2/>-tiedosto. ADS-B- ja
 
 seg-fd600e95e731 = <b>Taivaskartta</b> on paikasta nähty taivas: jokainen merkki on satelliitti atsimuutissaan (kompassisuunta) ja korkeuskulmassaan (kulma horisontin yläpuolella). Väri ja muoto kertovat kumpikin, mihin tähdistöön se kuuluu.
 
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: laitteellesi kalibroitu kellon digitaalinen kaksonen, tarkastustason todistepaketin sisältävä vertailututkimus tai suljetun lähdekoodin integraatio, saatavana sopimuksella. <a2>Pyydä arviointia</a2> · <a3>Keskustele kanssamme kaupallisesta lisenssistä</a3> · <a4>Pyydä tutkimusta</a4>
-
 seg-fdb067cc01c0 = Avaa validointikirjanpito
 
 # c1: docs/observatory/METHOD.md
 seg-ff19c890942d = Jokainen luku on MODELLED: totuusdataa ei ole eikä ulkoista oraakkelia. Menetelmämuistio on <c1/> repositoriossa.
+
+# index.html
+seg-10ad6ea2c729 = <a1>Työskentele kanssamme</a1>: oman järjestelmäsi MODELLED-tutkimus, tehty avoimella moottorilla, tai kumppanuus datan, laitteiston tai tutkimuksen parissa. <a2>Pyydä tutkimus</a2> · <a3>Ehdota kumppanuutta</a3> · <a4>Kysy meiltä kaupallisesta lisenssistä</a4>
+
+# advanced/index.html
+seg-21f26f375b43 = Tarvitsetko oman järjestelmäsi MODELLED-tutkimuksen tai kumppanuuden datan, laitteiston tai tutkimuksen parissa? <a1>Työskentele kanssamme</a1>. <a2>Pyydä tutkimus</a2> · <a3>Ehdota kumppanuutta</a3> · <a4>Kysy meiltä kaupallisesta lisenssistä</a4>
+
+# index.html
+seg-b3ff5760ecfb = Tarvitsetko oman järjestelmäsi MODELLED-tutkimuksen tai kumppanuuden datan, laitteiston tai tutkimuksen parissa? <a1>Työskentele kanssamme</a1>.
+
+# advanced/index.html
+seg-f3a2a8f80c51 = Työskentele kanssamme

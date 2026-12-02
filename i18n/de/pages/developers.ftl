@@ -1631,9 +1631,6 @@ seg-6b24b242333a = Das Plugin „Kshana — PNT simulator“: Klicken Sie mit de
 # text
 seg-8b49f6477e8f = Offener Kern
 
-# text
-seg-3a199156b86e = Jede Oberfläche auf dieser Seite ist der freie offene Kern, unter der AGPL-3.0 oder einer kommerziellen Lizenz für geschlossene Integration. Brauchen Sie ihn in Ihre Werkzeugkette integriert oder eine Studie für Sie erledigt? <a1>Individuelle Studie</a1>. Nachweispakete und kalibrierte Modelle: <a2>Kshana Pro</a2>.
-
 # attr:aria-label
 seg-c9844e6afd41 = Den Benchmark ausführen
 
@@ -1690,3 +1687,6 @@ seg-56bf1281e330 = Eine aufgezeichnete Sitzung mit dem kshana-mcp-Server (Model 
 seg-19751efb1461 = <b>{ "53" } Werkzeuge</b> über die öffentliche Kshana-API (Programmierschnittstelle), im offiziellen MCP-Register als <c1/>. Orbit-Exporte: SP3 (Standard Product { "3" }) sowie CCSDS (Consultative Committee for Space Data Systems) OMM und OEM (Nachrichten mit mittleren Bahnelementen und Ephemeriden, TEME: True Equator, Mean Equinox frame). Registrieren Sie es unter <b>KI-Assistent (MCP-Server)</b> oder <b>Docker-Image</b>. <a1>Dokumentation des MCP-Servers</a1>
 
 seg-1b9e5d8ce426 = { "53" } Werkzeuge, die ein KI-Assistent aufrufen kann, jedes ein dünner Wrapper über die öffentliche API
+
+# text
+seg-df11763708b5 = Jede Oberfläche auf dieser Seite ist der kostenlose offene Kern, unter der AGPL-3.0 oder einer kommerziellen Lizenz für die geschlossene Integration. Soll er in Ihre Werkzeugkette integriert oder eine Studie für Sie erstellt werden? <a1>Individuelle Studie</a1>. Daten, Hardware oder Forschung, die wir gemeinsam prüfen sollen? <a2>Partnerschaft</a2>.

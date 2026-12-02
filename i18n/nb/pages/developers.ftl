@@ -788,8 +788,6 @@ seg-65bab13d3eb4 = Åpne i JetBrains Marketplace
 
 seg-8b49f6477e8f = Åpen kjerne
 
-seg-3a199156b86e = Alle flatene på denne siden er den gratis åpne kjernen, under AGPL-3.0 eller en kommersiell lisens for lukket integrasjon. Trenger du den integrert i verktøykjeden din, eller en studie utført for deg? <a1>Skreddersydd studie</a1>. Bevispakker og kalibrerte modeller: <a2>Kshana Pro</a2>.
-
 seg-c9844e6afd41 = Kjør benchmarken
 
 seg-bd7b70852d88 = Kjør benchmarken.
@@ -803,3 +801,6 @@ seg-56bf1281e330 = En registrert økt med kshana-mcp-serveren (Model Context Pro
 seg-19751efb1461 = <b>{ "53" } verktøy</b> over det offentlige Kshana-API-et (programmeringsgrensesnitt), i det offisielle MCP-registeret som <c1/>. Baneeksporter: SP3 (Standard Product { "3" }) og CCSDS (Consultative Committee for Space Data Systems) OMM og OEM (meldinger om banemiddelelementer og efemerider, TEME: True Equator, Mean Equinox-referansesystemet). Registrer den under <b>KI-assistent (MCP-server)</b> eller <b>Docker-image</b>. <a1>Dokumentasjon for MCP-serveren</a1>
 
 seg-1b9e5d8ce426 = { "53" } verktøy en KI-assistent kan kalle, hvert av dem en tynn omslutning rundt det offentlige API-et
+
+# text
+seg-df11763708b5 = Hvert grensesnitt på denne siden er den gratis åpne kjernen, under AGPL-3.0 eller en kommersiell lisens for lukket integrasjon. Trenger du den integrert i verktøykjeden din, eller en studie gjort for deg? <a1>Skreddersydd studie</a1>. Data, maskinvare eller forskning å kontrollere sammen? <a2>Partnerskap</a2>.

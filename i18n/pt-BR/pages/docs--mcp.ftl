@@ -141,9 +141,6 @@ seg-ef90bf1e0b51 = <c1/> é um servidor de <a1>Model Context Protocol</a1> (MCP)
 # text
 seg-1fddef4e9a49 = A matemática para a qual o Kshana é validado é exatamente onde um modelo de linguagem adivinha mal: propagação de órbita SGP4 (Simplified General Perturbations { "4" }), referenciais da IAU (União Astronômica Internacional), desvios de Allan, disponibilidade de GNSS (sistema global de navegação por satélite) e DOP (diluição da precisão), níveis de proteção ARAIM (monitoramento avançado de integridade autônomo do receptor), fusão de GNSS e INS (sistema de navegação inercial) e modelos de sensores quânticos. Faça uma pergunta; o assistente executa um cenário real e obtém figuras de mérito com sua proveniência e seu rótulo VALIDATED ou MODELLED.
 
-# attr:alt
-seg-d51681f30e8f = Um motor aberto no centro, com o servidor MCP como uma de suas superfícies ao lado da linha de comando, da biblioteca Rust, do Python, do WebAssembly e do Kshana Studio, da imagem Docker e do plugin JetBrains; todas as superfícies executam o mesmo motor, e o Kshana Pro depende dele sem fazer um fork
-
 # text
 seg-2a56e1f52830 = Ferramentas
 
@@ -644,3 +641,6 @@ seg-a4a0e399a31e = <c1/> coloca <c2/> no seu <c3/> (normalmente <c4/>). O servid
 seg-0757e15070d4 = O servidor é um <b>crate independente, excluído do workspace</b>, com seu próprio <c1/>, de modo que o SDK oficial de MCP em Rust (kit de desenvolvimento de software) <c2/> e seu runtime assíncrono nunca entram no grafo de dependências do crate <c3/> publicado: quem usa a biblioteca ou o Python não compila um servidor que não executa. (Ele foi separado primeiro porque <c4/> é <b>edition { "2024" }</b>, exigindo rustc ≥ { "1.85" }, enquanto o crate principal então prometia { "1.75" }. A biblioteca e este servidor agora declaram ambos { "1.88" }, o piso do <c5/> { "2" }.x corrigido quanto à segurança e dos crates RustCrypto atualizados.) A integração contínua (CI) controla este crate por conta própria — testes e <c6/> contra o seu lockfile. A árvore de licenças do rmcp está limpa (Apache-2.0/MIT/BSD), de modo que, ao contrário do crate de validação cruzada <c7/>, que ele de resto espelha, a separação não tem a ver com licenciamento.
 
 seg-b873b39a4921 = Os { "93" } tipos de cenário incorporados com descrições + campos obrigatórios/opcionais — para que o agente possa montar um cenário válido.
+
+# attr:alt
+seg-b41be8bf8792 = Um motor aberto no centro, com o servidor MCP como uma de suas superfícies, ao lado da linha de comando, da biblioteca Rust, do Python, do WebAssembly e do Kshana Studio, da imagem Docker e do plugin JetBrains; todas as superfícies executam o mesmo motor

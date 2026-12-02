@@ -64,9 +64,6 @@ seg-32b1d38914fe = Was von dieser doppelten Lizenzierung <b>nicht</b> erfasst wi
 seg-27636d757dba = <b>Das native OpenCPN-Plugin</b> (<c1/>) ist unter <b>GPL-3.0-or-later</b> lizenziert (siehe die Datei <c2/> in diesem Verzeichnis), nicht unter AGPL-3.0, und wird <b>nicht</b> unter der kommerziellen Lizenz angeboten. Es wird in OpenCPN geladen und gegen dessen Plugin-API-Header unter GPL-2.0-or-later gebaut, was die übliche Grundlage für OpenCPN-Plugins ist. Der Rest von <c3/> (das Signal-K-Plugin und das OpenCPN-TCP-Relay) bleibt AGPL-3.0-only.
 
 # text
-seg-f90c983e0ee3 = <b>Kshana Pro</b> und andere proprietäre Erweiterungen sind <b>getrennte Produkte mit geschlossenem Quelltext</b> unter eigenen kommerziellen Bedingungen. Sie sind nicht Teil dieses Repositorys und werden nicht unter der AGPL angeboten.
-
-# text
 # c1: deny.toml
 seg-e340445b7f17 = <b>Abhängigkeiten</b> behalten ihre eigenen (permissiven) Lizenzen. Wir halten den Abhängigkeitsbaum bewusst permissiv (Apache-2.0 / MIT / BSD / ISC / …), gerade damit die kommerzielle Ausgabe sauber angeboten werden kann — eine Copyleft-Abhängigkeit würde sie belasten. Siehe <a1><c1/></a1>.
 

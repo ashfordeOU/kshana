@@ -1737,9 +1737,6 @@ dat-c369496b9023 = Cursor (ett klick)
 # studio/channels.json
 dat-b8bdd8b894a0 = Cursor-användare
 
-# data/search.json
-dat-6811a4880649 = Beställningsarbete och studier
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = Latens och ARL för CUSUM-ändringsdetektering
 
@@ -1982,9 +1979,6 @@ dat-b6fd1a171082 = EASA:s Safety Information Bulletin är informativt, inte obli
 
 # data/search.json
 dat-4e0e57ddc8bb = Ekosystem och beredskap (följs upp ärligt, inte en kodförmåga)
-
-# data/search.json
-dat-cfd58acc63bb = Utgåvor: gratis och Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Effektiv arkitekturell diversitet = inversa Simpson- / Hill-ordning-2-talet 1/Σpᵢ² över källkvaliteter per oberoendegrupp (diversitetstermen i resiliensvärdet)
@@ -3091,8 +3085,6 @@ dat-f72ee9ad542b = Kshanas infrastrukturscenario för månen: konsistens vid ban
 dat-94631dd6553d = Kshanas infrastrukturscenario för månen: konsistens vid banbestämning. MODELLED; utformningen, indata och trösklarna är
 
 dat-d81c2d0b95b9 = Kshanas infrastrukturscenario för månen: koppling i rymden. MODELLED; utformningen, indata och trösklarna är
-
-dat-b8fc6290e9b9 = Kshana Pro
 
 dat-c3cf36041fa0 = kshana receiver-trust kan för ett fartyg i rörelse poängsätta ett levande förtroendetal på 0-100 för varje positionsbestämning, utifrån…
 
@@ -4549,9 +4541,6 @@ dat-a679afae78ab = Demonstrator för enkelriktad länkbudget (kommunikation och 
 
 # data/search.json
 dat-54784c3151cf = Enkelriktad länkbudget över länkekvationen i CCSDS { "401" } / DSN 810-005: fri rymdutbredningsdämpning, C/N₀, Eb/N₀…
-
-# data/search.json
-dat-8b2ea1b38760 = Öppen kärna, Pro och skräddarsydd studie
 
 # studio/channels.json
 dat-b182bb36b35f = Öppna Kshana Studio
@@ -6439,9 +6428,6 @@ dat-550979cbd512 = Sammanfatta hur stor del av en rutt som går genom degraded c
 
 # data/verification-matrix.json
 dat-bd135aadc5cf = Positioner för solen, månen, Merkurius och Venus från DE440-kärnan vid UTC-epoker (KernelEphemeris)
-
-# data/search.json
-dat-3f341bceaa0e = Support och professionella tjänster
 
 # data/search.json
 dat-aeb9d7cea04c = Versioner som stöds
@@ -8737,3 +8723,12 @@ dat-09d31ea90146 = Trans-lunar injektion och färd i cislunart rum: propagerat m
 dat-b8b659cbbefa = Varje medföljande scenariofil ({ "193" }), grupperad efter typ, med dess viktigaste inställningar.
 
 dat-23cef21a3ad4 = Ett kort uppdragsflöde som körs enbart från en binärfil: uppskjutning och uppstigning, ett rendezvous i låg omloppsbana runt jorden, en dag av
+
+# data/search.json
+dat-393eed89bcea = Skräddarsydd studie
+
+# data/search.json
+dat-2f4b45374fa5 = Gratis, skräddarsydd studie, partnerskap
+
+# data/search.json
+dat-23b995a19c2b = Arbeta med oss

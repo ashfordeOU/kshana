@@ -18,9 +18,6 @@ js-site-action-launch = 启动 { $name }
 # src/site.js:375
 js-site-action-licence = 洽谈商业许可
 
-# src/site.js:374
-js-site-action-pro-eval = 申请 Kshana Pro 评估
-
 # src/site.js:376
 js-site-action-study = 申请研究服务
 
@@ -722,9 +719,6 @@ js-site-editions-pause = 暂停环
 
 # src/js/editions.mjs:98
 js-site-editions-play = 播放环
-
-# src/js/editions.mjs:48
-js-site-editions-ring-pro = Kshana Pro
 
 # src/js/editions.mjs:49
 js-site-editions-ring-study = 定制研究
@@ -1764,42 +1758,6 @@ js-site-palette-none = 无结果
 # src/site.js:417
 js-site-palette-results = { $count } 项结果
 
-# src/js/pro-power.mjs:147
-js-site-pro-band-at = 在 { $minutes } 分钟时：第 5 至第 95 百分位
-
-# src/js/pro-power.mjs:147
-js-site-pro-band-range = { $lo } 至 { $hi } { $unit }
-
-# src/js/pro-power.mjs:148
-js-site-pro-band-runs-within = 次运行中，在 ±{ $limit } { $unit } 以内的共 { $n } 次
-
-# src/js/pro-power.mjs:92
-js-site-pro-design-readout = { $sat } 颗卫星，可用性 { $av } % · { $planes } 个轨道面，高度 { $alt } km，{ $incl }°
-
-# src/js/pro-power.mjs:91
-js-site-pro-front-design = 前沿设计 { $id }
-
-# src/js/pro-power.mjs:91
-js-site-pro-front-design-knee = 前沿设计 { $id } · 拐点
-
-# src/js/pro-power.mjs:90
-js-site-pro-more-designs =
-    { $n ->
-       *[other] （此点另有 { $n } 个前沿设计）
-    }
-
-# src/js/pro-power.mjs:94
-js-site-pro-not-rerun = 未重新运行
-
-# src/js/pro-power.mjs:93
-js-site-pro-rerun-free = 在免费引擎中重新运行：
-
-# src/js/pro-power.mjs:94
-js-site-pro-same-sha = 相同的 SHA-256 { $sha }…
-
-# src/js/pro-power.mjs:94
-js-site-pro-same-sha-index = 结果的 SHA-256 与索引相同
-
 # src/site.js:41
 js-site-toast-copied = 已复制：{ $text }
 
@@ -1985,3 +1943,6 @@ js-site-waterfall-who-selected = 所选频带
 
 # src/js/home-waterfall.mjs:341
 js-site-waterfall-who-worst = 最差频带
+
+# src/site.js:375
+js-site-action-partnership = 提议合作

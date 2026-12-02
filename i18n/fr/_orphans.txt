@@ -246,10 +246,6 @@ seg-1af317b46992 = Kshana Studio, vue Simple, écran d'ouverture, intitulé Que 
 # attr:alt
 seg-3fed18478b21 = Kshana Studio, vue Avancée, après une exécution du scénario fourni constellation-multi-gnss-coverage (Quatre constellations GNSS, une carte), moteur { "v0.38.0" } en exécution locale. À gauche, la bibliothèque de scénarios, { "139" } scénarios dans { "16" } domaines. Les cinq étapes Choisir, Régler, Exécuter, Lire les résultats et Partager ou exporter, avec l'étape { "4" } en cours. Chiffres clés : { "102" } satellites, disponibilité { "100" } % (PASS), dilution de précision de position (PDOP) médiane { "0.95" } (PASS), 95e centile du PDOP { "1.105" } (PASS), { "31.03" } satellites en vue en moyenne et { "22" } au minimum. En dessous, la rangée de panneaux avec Couverture sélectionnée, la barre de relecture, une carte du monde du PDOP moyen de { "0.831" } à { "1.0853" } avec chaque satellite tracé, et les chiffres de couverture globale.
 
-# Three pages of kshana.dev side by side. The Home hero: the name line Kshana · क्षण · the precise instant above the headline Rehearse the minute GNSS goes dark, with the mission console of a real run of engine { "v0.38.0" } (a globe and three live charts: clock time error, carrier-to-noise density and protection level). Evidence, Published research: the five arXiv papers built on the open engine, the newest with an engine figure. Editions, Kshana Pro, the same engine, amplified: Free runs one scenario, Pro answers the programme's question.
-# attr:alt
-seg-88302efebc1a = Trois pages de kshana.dev côte à côte. L'en-tête d'accueil : la ligne de nom Kshana · क्षण · l'instant précis au-dessus du titre Répétez la minute où le GNSS s'éteint, avec la console de mission d'une exécution réelle du moteur { "v0.38.0" } (un globe et trois graphiques en direct : erreur de temps de l'horloge, densité porteuse sur bruit et niveau de protection). Preuves, Recherche publiée : les cinq articles arXiv construits sur le moteur ouvert, le plus récent avec une figure du moteur. Éditions, Kshana Pro, le même moteur, amplifié : Free exécute un scénario, Pro répond à la question du programme.
-
 # One engine covers the whole failure chain, from the first jammed satellite to the last nanosecond of clock holdover. The engine has { "87" } scenario kinds; <c1/> lists them and <a1><c2/></a1> documents every field.
 # text
 # c1: kshana kinds
@@ -362,10 +358,6 @@ seg-faadba4f1f85 = État de vérification sur l'ensemble des { "388" } capacité
 # text
 seg-6c1edff3e035 = { "176" } validées · { "208" } modélisées · { "4" } du partenaire — <a1>SVG</a1>
 
-# Kshana's architecture: one open engine at the centre, kshana { $version } under the AGPL-3.0, with api::run_toml, a typed dispatch over every kind, and the verification ledger of { "388" } capabilities ({ "176" } VALIDATED, { "208" } MODELLED, { "4" } PARTNER). Around it, every surface runs the same engine: Command line (cargo install kshana); Rust library (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); MCP server (cargo install kshana-mcp); Docker image (ghcr.io/ashfordeou/kshana-mcp); JetBrains plugin (Marketplace: "Kshana"). Below it, Kshana Pro, a proprietary overlay that depends on the open engine as a library and never forks it, and adds no physical model.
-# attr:alt
-seg-9d69cf43cd40 = L'architecture de Kshana : un moteur ouvert au centre, kshana { $version } sous l'AGPL-3.0, avec api::run_toml, une répartition typée sur chaque type de scénario, et le registre de vérification de { "388" } capacités ({ "176" } VALIDATED, { "208" } MODELLED, { "4" } PARTNER). Autour, chaque surface exécute le même moteur : ligne de commande (cargo install kshana) ; bibliothèque Rust (cargo add kshana) ; Python (pip install kshana) ; WebAssembly + Kshana Studio (npm install kshana) ; serveur MCP (cargo install kshana-mcp) ; image Docker (ghcr.io/ashfordeou/kshana-mcp) ; module d'extension JetBrains (Marketplace : « Kshana »). En dessous, Kshana Pro, une surcouche propriétaire qui dépend du moteur ouvert comme bibliothèque, ne le fait jamais diverger et n'ajoute aucun modèle physique.
-
 # Kshana's architecture in layers. Five front doors (command line, Python, JavaScript and WebAssembly, the MCP server and the JetBrains plugin) reach one api::run_toml, a typed dispatch over { "87" } kinds. Beneath it sit eight domain layers: time and frames, clocks and timing, inertial and fusion, GNSS and integrity, astrodynamics, LEO PNT, Moon, Mars and deep space, and missions and studies, on a shared core, all cross-referenced by the verification module, the machine-checked matrix of { "388" } capabilities that is the single source of truth for every label.
 # attr:alt
 seg-9bc9a971bdb4 = L'architecture de Kshana en couches. Cinq portes d'entrée (ligne de commande, Python, JavaScript et WebAssembly, le serveur MCP et le module d'extension JetBrains) atteignent un seul api::run_toml, une répartition typée sur { "87" } types de scénario. En dessous se trouvent huit couches de domaine : temps et référentiels, horloges et synchronisation temporelle, inertiel et fusion, GNSS et intégrité, astrodynamique, PNT LEO, Lune, Mars et espace lointain, et missions et études, sur un cœur partagé, le tout recoupé par le module de vérification, la matrice vérifiée par machine de { "388" } capacités qui est la source unique de vérité pour chaque étiquette.
@@ -419,16 +411,6 @@ seg-4cb1d67922ed = Le registre de preuves complet, vérifié par machine : <b>{ 
 # { "388" } rows: { "176" } externally validated, { "208" } modelled, { "4" } partner-owned.
 # text
 seg-af826b47d00e = { "388" } lignes : { "176" } validées en externe, { "208" } modélisées, { "4" } relevant du partenaire.
-
-# The open engine at the centre: one mark per scenario kind ({ "87" }), filled where the kind has validated ledger rows, hollow where its rows are Modelled, a dash where no ledger module matches it by name. Kshana Pro and the custom study sit around it and connect to the kinds they build on.
-# text
-seg-0adcadeb3854 = Le moteur ouvert au centre : une marque par type de scénario ({ "87" }), pleine lorsque le type a des lignes de registre validées, creuse lorsque ses lignes sont modélisées, un tiret lorsqu'aucun module du registre ne lui correspond par son nom. Kshana Pro et l'étude sur mesure l'entourent et se relient aux types sur lesquels ils s'appuient.
-
-# Engine v{ $version } · { "87" } kinds from <c1/> · ledger status from <c2/> · what Pro and a study build on: the site's editions register · no scenario or seed
-# text
-# c1: src/api.rs
-# c2: web/data/verification-matrix.json
-seg-9e896ee62ea0 = Moteur v{ $version } · { "87" } types issus de <c1/> · état du registre issu de <c2/> · ce sur quoi s'appuient Pro et une étude : le registre des éditions du site · aucun scénario ni graine
 
 # All { "87" } scenario kinds and { "173" } bundled scenarios: native, Python, JavaScript, in the browser and over MCP (Model Context Protocol)
 # text

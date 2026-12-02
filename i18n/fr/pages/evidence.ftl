@@ -3799,12 +3799,6 @@ seg-1d45f4717196 = Depuis le dépôt
 seg-b366150de755 = Demander une étude
 
 # text
-seg-ac7e1a5e344a = Pro
-
-# text
-seg-6d3d0f8c9b7c = Demander une évaluation de Pro
-
-# text
 seg-8f101c803442 = Chaque capacité porte <s1>sa preuve.</s1>
 
 # text
@@ -3827,9 +3821,6 @@ seg-d5c32303297d = Lire le registre
 
 # text
 seg-f6112ab2dfdf = Le registre, les résultats, l'estampille de reproductibilité et les tests qui les sous-tendent se trouvent tous dans le moteur ouvert.
-
-# text
-seg-69df15091cab = Conditionne les preuves en un paquet de preuves reproductible de qualité audit pour une commission de revue. <a1>Voir ci-dessous</a1>
 
 # text
 seg-9906d9824f3e = Répond à votre propre question avec les mêmes étiquettes, et non une certification. <a1>Voir ci-dessous</a1>
@@ -5209,9 +5200,6 @@ seg-7091847e1c77 = Un modèle publié ou un choix de modélisation documenté, t
 # text
 seg-1d17589ad647 = Ingénierie de la plateforme du vaisseau spatial, charge utile de navigation et matériel d'antenne, matériel de charge utile quantique, et assurance produit du matériel de vol. Kshana n'en revendique aucun ; un partenaire en est responsable.
 
-# text
-seg-5af3d58e83fa = <b>Avec Pro :</b> un <b>dossier de mission</b> vérifie chaque exigence par rapport à de vraies exécutions et conserve ces étiquettes dans sa matrice de vérification : une exigence satisfaite sur une base MODELLED ou PARTNER est signalée. <a1>Voir un vrai dossier</a1>
-
 # attr:aria-label, text
 seg-400016e22379 = Registre de validation
 
@@ -5651,9 +5639,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 seg-17ab1aee875b = Généré à partir de la matrice de vérification du moteur et figé par un test. Faites défiler la liste, ou ouvrez une ligne pour voir sa capacité, sa référence indépendante et ses essais. Le tableau complet, toutes les colonnes à la fois, se trouve dans la documentation : <a1>Référence des capacités</a1>.
 
 # text
-seg-41da0459d87a = Besoin de ce registre sous forme de paquet de preuves reproductible, de qualité audit, pour un comité d'examen ? <a1>Kshana Pro le met en forme</a1>.
-
-# text
 seg-72a49f4a8a52 = Reproductible par défaut
 
 # text
@@ -5730,21 +5715,6 @@ seg-4f2bf101ab05 = { "18" } normes et formats que le moteur implémente. Une coc
 
 # attr:aria-label, text
 seg-4dbf9694677e = Quand un examen demande davantage
-
-# text
-seg-481e625b04be = Les mêmes éléments de preuve, mis en forme ou réalisés pour vous.
-
-# text
-seg-d2c76b1353a9 = Le moteur et tout ce qui précède restent gratuits. Deux voies payantes s'appuient dessus, sous contrat.
-
-# text
-seg-1e1e6d431868 = Kshana Pro : un dossier de mission et un paquet de preuves
-
-# text
-seg-20582558a93f = Kshana Pro met en forme, de façon reproductible, les éléments de preuve que demande un comité d'examen ou d'achat. Ce sur quoi il s'appuie : ce registre, où chaque capacité nomme sa référence indépendante et son essai, et l'estampille que porte chaque résultat. En une seule commande, un dossier de mission vérifie chaque exigence par rapport à de vraies exécutions et écrit une matrice de vérification avec ses points ouverts et un PDF (Portable Document Format).
-
-# text
-seg-1c8effb9400a = Voir un vrai dossier
 
 # text
 seg-c24f4ecd4d42 = Une étude sur mesure : votre question, traitée
@@ -6294,3 +6264,21 @@ seg-c321a2dafd3e = Toutes { "412" }
 seg-bc4726a0baf1 = Modélisées { "232" }
 
 seg-40e80b22723c = Registre de validation, { "412" } lignes, défilable
+
+# text
+seg-4915d6a4e775 = Partenariat
+
+# text
+seg-44895841a3fe = Proposer un partenariat
+
+# text
+seg-d1397785f2cd = Les mêmes preuves, réalisées pour vous ou avancées ensemble.
+
+# text
+seg-d054810dd301 = Le moteur et tout ce qui précède restent gratuits. Deux voies s'appuient dessus, et chacune commence par un message.
+
+# text
+seg-8f03d481b909 = Un partenariat : une référence que le registre n'a pas
+
+# text
+seg-fb7eb4fc290a = Les partenaires de recherche apportent une référence indépendante qui peut faire passer une ligne MODELLED vers VALIDATED, ou un scénario que le moteur devrait couvrir. Les partenaires matériels sont propriétaires des lignes étiquetées PARTNER ; Kshana ne détient aucune référence pour celles-ci.

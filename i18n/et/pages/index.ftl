@@ -469,30 +469,6 @@ seg-b366150de755 = Telli uuring
 seg-12f050093898 = Miks seda kõik vajavad
 
 # text
-seg-d997b6a5a416 = Miks Pro, veel enam
-
-# text
-seg-4ff013b472ff = Millist kujundust peaks lennutama?
-
-# attr:aria-label
-seg-f4eb65b9b27a = Kuu navigatsioonikonstellatsioon: vähim satelliite vs kättesaadavus, terve Kuu: { "608" } kujundust käivitatud, { "12" } kujunduse Pareto front
-
-# text
-seg-c8ce2e4a6687 = Kui kindlad me oleme ja mis tulemust juhib?
-
-# attr:aria-label
-seg-049c503c23db = Kella holdover ebakindla müratasemega: { "2,000" } jooksu 5. kuni 95. protsentiil vs piir { "20" } ns
-
-# text
-seg-3dd37275b448 = Kas missioon täidab oma nõuded ja kas seda saab üle anda?
-
-# text
-seg-7fbde256debf = täitmata
-
-# text
-seg-f6ccb7a322b3 = avatud punktid
-
-# text
 seg-6df96ca25c68 = Miks ja kellele see on mõeldud
 
 # attr:aria-label
@@ -543,10 +519,6 @@ seg-f0e9de10d9ef = cargo install kshana<s1>Kopeeri</s1>
 # text
 # c1: ⌘K
 seg-ec3957c0f5f1 = Vajuta <c1/>, et otsida lehti, stsenaariume ja dokumente
-
-# text
-# c1: 
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>Sama mootor võimendatuna: { "608" } kavandit, üks Pareto front</s2>
 
 # attr:aria-label
 seg-b807a8887172 = Telemeetria, mis on taasesitatud aheldatud kampaania jooksutusest
@@ -715,9 +687,6 @@ seg-dfe6a1451d36 = algväärtus (seed) { "7" }
 
 # text
 seg-e6df43ef3bcc = Segamine<s1>T+{ "00" }:{ "10" }:{ "00" }</s1>
-
-# text
-seg-6d3d0f8c9b7c = Taotle Pro hindamist
 
 # attr:title
 seg-813d6d41b891 = Kopeeri käsk, mis seda reprodutseerib
@@ -1032,15 +1001,6 @@ seg-548449af47a8 = valve { "50" } ns
 seg-21e942dadf02 = Konstellatsiooni legend
 
 # text
-seg-09d18cf767a7 = Avatud tuum, Kshana Pro, eriuuring
-
-# text
-seg-302606971c35 = Tasuta kõigile. Pro, kui vastus peab ülevaatusel vastu pidama.
-
-# text
-seg-27c12083529b = Kshana Pro on omandiline pealiskiht, mis sõltub avatud tuumast ega hargne sellest kunagi, saadaval lepingu alusel. Hindu veebilehel ei ole: iga tasuline tee algab kirjaga aadressil <a1>contact@ashforde.org</a1>.
-
-# text
 seg-43ceda17e71c = Avatud tuum · tasuta · AGPL-3.0
 
 # text
@@ -1053,64 +1013,10 @@ seg-0af87a1caff4 = Sama tuum kommertslitsentsi all, suletud integreerimiseks.
 seg-f6406933eb77 = Paigalda mootor
 
 # text
-seg-6a74a165bfd0 = Kshana Pro · lepingu alusel
-
-# text
-seg-298532756f74 = Disainiruumi Pareto rinne, kus iga rinde disain on stsenaarium, mille tasuta mootor uuesti jooksutab.
-
-# text
-seg-a699256db841 = Määramatus ja tundlikkus tuhandete jooksutuste üle.
-
-# text
-seg-665005551d84 = Ühe käsuga missioonidosjee kontrollimaatriksi ja PDF-failiga (Portable Document Format).
-
-# text
-seg-455cb5040f80 = Auditikvaliteediga reprodutseeritavad tõendipaketid; kella digitaalsed kaksikud, mis on kalibreeritud teie seadme avaldatud Alani bilansi järgi; arhitektuuri kompromissiuuringud, mis on järjestatud kvaliteedinäitaja alusel; mudelipõhine süsteemitehnika (MBSE) ja programmitööriistad.
-
-# text
-seg-3e30593288a1 = Mida Pro sisaldab
-
-# text
 seg-be42106ce1bc = Eriuuring · tehtud teie eest
 
 # text
 seg-254836cd23af = Eriuuring: vastus, mitte tööriist
-
-# text
-seg-fb87be7dc462 = Teie süsteemi PNT-vastupidavuse modelleeritud uuring, näiteks optimismilõhe audit. Mitte sertifitseerimine.
-
-# text
-seg-b9d62e7772a7 = Teie riistvarale kalibreeritud andur- ja vastupidavusmudelid.
-
-# text
-seg-57320238c0f4 = Ekspordikontrolli all olev töö sobiva juurdepääsuloa ja NDA (konfidentsiaalsusleping) alusel.
-
-# text
-seg-e36049d768ce = Integreerimine, koolitus ja konsulteerimine.
-
-# text
-seg-3303866fbf99 = Sama mootor, võimendatud: tegelik Kshana Pro väljund
-
-# text
-# c1: 
-seg-f5513a1750f1 = <a1><s1><c1/>Disaini optimeerija</s1></a1>
-
-# text
-seg-2bbc6243b4b1 = <b>{ "608" } disaini</b>, kõik jooksutatud: Pareto rinne ja selle põlv
-
-# text
-# c1: 
-seg-56e344605a3d = <a1><s1><c1/>Määramatus ja tundlikkus</s1></a1>
-
-# text
-seg-a0b3c138f981 = <b>{ "2,000" } jooksutust</b>: usaldusriba piiri vastu
-
-# text
-# c1: 
-seg-6de95aaa8ba4 = <a1><s1><c1/>Missioonidosjee</s1></a1>
-
-# text
-seg-905e5eef45e5 = <b>{ "12" } nõuet</b> kontrollitud tegelike jooksutuste vastu, 21-leheküljeline PDF (Portable Document Format)
 
 # text
 seg-7d9ee2bfbb90 = Leia, kus teie ajastus puruneb, enne kui see seda teeb.
@@ -1144,3 +1050,40 @@ seg-98ebce268546 = <b>Orbiidid:</b> Mootor v{ $version }, järk <c1/> · <c2/> �
 seg-bb2975f5a7dd = Mootor v{ $version }, ehitus <c1/> · <c2/> · algväärtus (seed) { "20260928" }
 
 seg-ee04b167d80a = { "176" } võimekust { "412" }-st nõustub sõltumatute väliste etalonidega; ülejäänud on märgitud modelleeritud, valjusti öeldes.
+
+# text
+seg-44895841a3fe = Paku partnerlust
+
+# text
+seg-e1095e1f9918 = Teie süsteemi, ohu ja missiooni MODELLED PNT-vastupidavuse uuring, tehtud avatud mootoriga. Ei ole sertifitseerimine.
+
+# text
+seg-f8a37c41d75f = Tasuta, tellimusuuring, partnerlus
+
+# text
+seg-7a7e3df52706 = Tasuta kõigile. Sõnumi kaugusel, kui vajate rohkemat.
+
+# text
+seg-a3411a9e70ca = Kogu mootor on tasuta. Kui programm vajab rohkemat kui avatud mootor, on kaks teed ja kumbki algab sõnumiga aadressile <a1>contact@ashforde.org</a1>. Hindu siin ei ole.
+
+# text
+seg-3af50393650c = Stsenaariumifailid, tulemused ja kirjalik aruanne.
+
+# text
+seg-47adcc97837f = Iga arvu saab uuesti käitada teie saadud failidest.
+
+# text
+seg-50f3ab917561 = Partnerlus · kokkulepe
+
+# text
+seg-5fe89852f384 = Partnerlus: töö, mida avatud mootor saab kontrollida
+
+# text
+# c1: kshana partner check
+seg-f49cc9fd3345 = Andmepartnerid jagavad salvestisi või mõõtmisi; <c1/> kontrollib vormingut ega hinda midagi.
+
+# text
+seg-de4600015bea = Riistvarapartnerid omavad võimekusi, mis on kontrollimaatriksis märgitud PARTNER.
+
+# text
+seg-2ab85829a00f = Uurimispartnerid toovad sõltumatu oraakli, mis võib viia MODELLED rea VALIDATED suunas, või stsenaariumi, mida mootor peaks katma.

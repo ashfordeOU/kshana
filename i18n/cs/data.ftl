@@ -1737,9 +1737,6 @@ dat-c369496b9023 = Cursor (jedním kliknutím)
 # studio/channels.json
 dat-b8bdd8b894a0 = Uživatelé Cursoru
 
-# data/search.json
-dat-6811a4880649 = Zakázková práce a studie
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = Latence detekce změny CUSUM a ARL
 
@@ -1982,9 +1979,6 @@ dat-b6fd1a171082 = Safety Information Bulletin EASA je informativní, nikoli zá
 
 # data/search.json
 dat-4e0e57ddc8bb = Ekosystém a připravenost (sledováno poctivě, nikoli schopnost kódu)
-
-# data/search.json
-dat-cfd58acc63bb = Edice: free a Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Efektivní architektonická rozmanitost = inverzní Simpsonovo číslo / Hillovo číslo řádu 2 1/Σpᵢ² přes kvality zdrojů podle skupin nezávislosti (člen rozmanitosti ve skóre odolnosti)
@@ -3625,9 +3619,6 @@ dat-94631dd6553d = Scénář lunární infrastruktury { -brand }: konzistence OD
 dat-d81c2d0b95b9 = Scénář lunární infrastruktury { -brand }: space-tie. MODELLED; návrh, vstupy a prahy jsou
 
 # data/search.json
-dat-b8fc6290e9b9 = { -brand } Pro
-
-# data/search.json
 dat-c3cf36041fa0 = kshana receiver-trust umí pro pohybující se plavidlo hodnotit živé číslo důvěry 0–100 pro každou polohovou fixaci, z…
 
 # data/search.json
@@ -5257,8 +5248,6 @@ dat-a679afae78ab = Demonstrátor jednosměrného rozpočtu spoje (komunikace a r
 
 dat-54784c3151cf = Jednosměrný rozpočet spoje podle spojové rovnice CCSDS { "401" } / DSN 810-005: útlum volným prostorem, C/N₀, Eb/N₀…
 
-dat-8b2ea1b38760 = Otevřené jádro, Pro a studie na míru
-
 dat-b182bb36b35f = Otevřít { -brand } Studio
 
 dat-98730cf6a0bd = Otevřené otázky pro koordinátora
@@ -6520,8 +6509,6 @@ dat-dc9b25bfd526 = Sady studií
 dat-550979cbd512 = Shrne, jak velká část trasy vede degradovanými buňkami jedné nebo více map interference (`kshana route-exposure`): pro každou mapu (jednu na zdroj a den UTC, GeoJSON, který vrací `build_interference_map`) délku trasy a podíly její délky v degradovaných buňkách, v buňkách, které nebyly degradované, v buňkách s příliš malým vzorkem k hodnocení a v nepozorovaných buňkách.
 
 dat-bd135aadc5cf = Polohy Slunce, Měsíce, Merkuru a Venuše z jádra DE440 v epochách UTC (KernelEphemeris)
-
-dat-3f341bceaa0e = Podpora a profesionální služby
 
 dat-aeb9d7cea04c = Podporované verze
 
@@ -8130,3 +8117,12 @@ dat-ed7ff984ba53 = Soustavy a časové škály
 dat-b8b659cbbefa = Každý přibalený soubor scénáře ({ "193" }), seskupený podle druhu, s jeho klíčovými nastaveními.
 
 dat-23cef21a3ad4 = Krátké vlákno mise, které běží jen z binárního souboru: start a výstup, jedno setkání na nízké oběžné dráze Země, jeden den
+
+# data/search.json
+dat-393eed89bcea = Studie na zakázku
+
+# data/search.json
+dat-2f4b45374fa5 = Zdarma, studie na zakázku, partnerství
+
+# data/search.json
+dat-23b995a19c2b = Spolupráce s námi

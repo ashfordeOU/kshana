@@ -146,9 +146,6 @@ seg-ea7fba14ee58 = Noyau libre
 seg-b3f3fc0fd6ff = Tout ce qui est montré sur cette page : chaque type de scénario, fichier de scénario, bande, horloge et corps s'exécute dans le moteur ouvert sous AGPL-3.0 (GNU Affero General Public License, version { "3" }), sans restriction de fonctionnalité.
 
 # text
-seg-311e7a7d55dc = Signalé là où il s'appuie sur une capacité : l'optimiseur de conception, l'incertitude et la sensibilité, le dossier de mission, les jumeaux d'horloge calibrés et les études comparatives classées. <a1>Ce qu'apporte Pro</a1>
-
-# text
 seg-a613a7447e3f = Étude sur mesure
 
 # text
@@ -725,10 +722,6 @@ seg-982938fe53bc = Classe d'oscillateur embarqué ultra-stable/optique, FM blanc
 seg-2adc3374e996 = Chaque identifiant de modèle et sa provenance sont lus dans les fichiers de scénario.
 
 # text
-# c1: clock
-seg-0aa1e4562dac = Kshana Pro calibre un <b>jumeau numérique d'horloge</b> sur le budget d'Allan publié de votre appareil, en s'appuyant sur le type <c1/> et les classes ci-dessus. <a1>Ce qu'apporte Pro</a1>
-
-# text
 seg-0d9353d25bc6 = GNSS perdu. Où en est chaque horloge après <s1>{ "10" } min</s1> ?
 
 # text
@@ -861,9 +854,6 @@ seg-91e8a9dca129 = Horloge d'équipement Ethernet synchrone améliorée (eEEC), 
 seg-f6f1b242019f = Les deux tableaux sont lus dans <c1/> ; le type <c2/> vérifie une horloge par rapport à n'importe quel gabarit.
 
 # text
-seg-b291c1ae1f5c = Kshana Pro calibre un jumeau numérique d'horloge sur le budget d'Allan publié d'un appareil et le vérifie avec l'estimateur de déviation d'Allan du moteur ouvert ; un jumeau de votre propre appareil est construit sous contrat. <a1>Ce qu'apporte Pro</a1>
-
-# text
 # c1: telecom-timing
 seg-f65bf4f57e2f = Holdover de télécoms : MTIE et TDEV d'un Microchip 8040C, performance standard <c1/>
 
@@ -980,9 +970,6 @@ seg-aa924d59476b = Métrique de la carte
 
 # text
 seg-59a109b36eea = T+{ "00" }:{ "00" }
-
-# text
-seg-e5f00e27b617 = <b>Avec Pro :</b> l'optimiseur de conception renvoie le <b>front de Pareto</b> de tout un espace de conception de constellations autour de la Terre, de la Lune ou de Mars, chaque conception du front étant écrite sous forme de fichier de scénario simple, et une <b>étude comparative classée</b> compare des architectures selon un critère de mérite. <a1>Voir un front réel</a1>
 
 # text
 seg-2d6cfb3452e3 = Le système solaire · type solar-system
@@ -1318,9 +1305,6 @@ seg-ff2823b929b3 = Événements de l'exécution enchaînée
 
 # text
 seg-17c200a01fea = Kshana Studio rejoue chaque campagne dans votre navigateur ; la commande et le fichier de scénario reproduisent chaque exécution, et le rapport propre à l'exécution enchaînée est publié.
-
-# text
-seg-dd2809ea9a6a = <b>Avec Pro :</b> des incertitudes d'entrée déclarées donnent des <b>bandes de confiance</b>, la probabilité de respecter une limite et un classement des entrées qui déterminent le résultat, sur des milliers d'exécutions qui peuvent être arrêtées et reprises. <a1>Voir une vraie bande</a1>
 
 # text
 seg-2b2aa3298f26 = Adaptez-le à vos besoins · Kshana Studio
@@ -2464,53 +2448,8 @@ seg-16cf26093bf0 = <c1/><a1>quantum-pnt-demonstrator.suite</a1>
 seg-6cb4a75cb2f0 = Rien ne correspond à ce filtre.
 
 # text
-# c1: clock
-# c2: lunar-time-offset
-# c3: timetransfer
-# c4: quantum-time-transfer
-# c5: lunar-time-budget
-# c6: telecom-timing
-# c7: slot-timing
-seg-ec1a22002e13 = <b>Pro : jumeau d'horloge calibré</b> s'appuie sur <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>, <c7/>. <a1>Voir ce que cela apporte</a1>
-
-# text
-# c1: sweep
-# c2: sweep-nd
-# c3: combined-altpnt
-# c4: quantum-trade
-# c5: hybrid-optical-rf
-# c6: conflict-resilience
-seg-cc88295c3e2e = <b>Pro : étude comparative classée</b> s'appuie sur <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>. <a1>Voir ce que cela apporte</a1>
-
-# text
 # c1: impairment-eval
 seg-62942b0a2127 = <b>Étude sur mesure</b> s'appuie sur <c1/>. <a1>Voir ce que cela apporte</a1>
-
-# text
-# c1: constellation-design
-seg-8cec53de04c5 = <b>Pro : optimiseur de conception</b> s'appuie sur <c1/>. <a1>Voir ce que cela apporte</a1>
-
-# text
-# c1: clock
-# c2: leo-pnt-chain
-seg-4bdca619acb5 = <b>Pro : incertitude et sensibilité</b> s'appuie sur <c1/>, <c2/>. <a1>Voir ce que cela apporte</a1>
-
-# text
-# c1: body-pnt
-# c2: campaign
-# c3: constellation-design
-# c4: leo-pnt-chain
-# c5: spectrum
-seg-35d8381e7605 = <b>Pro : dossier de mission</b> s'appuie sur <c1/>, <c2/>, <c3/>, <c4/>, <c5/>. <a1>Voir ce que cela apporte</a1>
-
-# text
-# c1: campaign
-seg-08d3c155a74d = <b>Pro : veille de campagne</b> s'appuie sur <c1/>. <a1>Voir ce que cela apporte</a1>
-
-# text
-# c1: constellation-design
-# c2: leo-signal
-seg-ff9c1f190eb6 = <b>Pro : coexistence spectrale</b> s'appuie sur <c1/>, <c2/>. <a1>Voir ce que cela apporte</a1>
 
 # text
 seg-219302489147 = Le type a des lignes de registre validées

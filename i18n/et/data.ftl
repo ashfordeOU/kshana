@@ -1737,9 +1737,6 @@ dat-c369496b9023 = Cursor (üks klõps)
 # studio/channels.json
 dat-b8bdd8b894a0 = Cursori kasutajad
 
-# data/search.json
-dat-6811a4880649 = Tellimustööd ja uuringud
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = CUSUM muutuse tuvastamise viivitus ja ARL
 
@@ -1982,9 +1979,6 @@ dat-b6fd1a171082 = EASA ohutusteabe bülletään on informatiivne, mitte kohustu
 
 # data/search.json
 dat-4e0e57ddc8bb = Ökosüsteem ja valmidus (jälgitud ausalt, mitte koodivõimekus)
-
-# data/search.json
-dat-cfd58acc63bb = Väljaanded: tasuta ja Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Efektiivne arhitektuurne mitmekesisus = pöördSimpsoni / Hilli järgu 2 arv 1/Σpᵢ² sõltumatusrühmade allikakvaliteetide üle (mitmekesisuse liige vastupidavusskooris)
@@ -3201,8 +3195,6 @@ dat-94631dd6553d = Kshana Kuu taristu stsenaarium: orbiidi määramise kooskõla
 
 dat-d81c2d0b95b9 = Kshana Kuu taristu stsenaarium: kosmoseside. MODELLED; disain, sisendid ja läved on
 
-dat-b8fc6290e9b9 = Kshana Pro
-
 dat-c3cf36041fa0 = kshana receiver-trust oskab liikuva laeva jaoks hinnata iga asukohafiksi jaoks reaalajas 0-100 usaldusnäitaja, mis tuleneb…
 
 dat-355baa93b96b = kshana receiver-trust loeb päris ülemaailmse satelliitnavigatsioonisüsteemi (GNSS) vastuvõtja logi, käivitab usalduse…
@@ -4346,8 +4338,6 @@ dat-082eb06535a4 = Ühesuunaline lingieelarve (side / lingi kavandamine)
 dat-a679afae78ab = Ühesuunalise lingieelarve demonstraator (side ja lingieelarved, kompromissiuuringu tase).
 
 dat-54784c3151cf = Ühesuunaline lingieelarve CCSDS { "401" } / DSN 810-005 lingivõrrandi kohta: vabaruumi levikuhajumine, C/N₀, Eb/N₀…
-
-dat-8b2ea1b38760 = Avatud tuum, Pro ja kohandatud uuring
 
 dat-b182bb36b35f = Ava Kshana Studio
 
@@ -5847,8 +5837,6 @@ dat-550979cbd512 = Võta kokku, kui suur osa marsruudist läbib ühe või mitme 
 
 dat-bd135aadc5cf = Päikese, Kuu, Merkuuri ja Veenuse asukohad DE440 kernelist UTC epohhidel (KernelEphemeris)
 
-dat-3f341bceaa0e = Tugi ja professionaalsed teenused
-
 dat-aeb9d7cea04c = Toetatud versioonid
 
 dat-6574be41c5d5 = Pinnamajaka täiendus Kuu orbitaalsele navigatsiooniteenusele, käivitatava enne/pärast tabelina.
@@ -7216,3 +7204,12 @@ dat-286487acb3db = Seniidi ja antipoodi geomeetria kontrollid ning kauge sihtmä
 dat-b8b659cbbefa = Iga kaasasolev stsenaariumifail ({ "193" }), liikide kaupa, koos selle põhiseadetega.
 
 dat-23cef21a3ad4 = Lühike missiooniahel, mis töötab ainult binaarfailist: start ja tõus, üks kohtumine madalal Maa orbiidil, üks päev
+
+# data/search.json
+dat-393eed89bcea = Tellimusuuring
+
+# data/search.json
+dat-2f4b45374fa5 = Tasuta, tellimusuuring, partnerlus
+
+# data/search.json
+dat-23b995a19c2b = Tee meiega koostööd

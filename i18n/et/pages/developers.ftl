@@ -1673,9 +1673,6 @@ seg-65bab13d3eb4 = Ava JetBrains Marketplace'is
 # text
 seg-8b49f6477e8f = Avatud tuum
 
-# text
-seg-3a199156b86e = Iga selle lehe pind on tasuta avatud tuum, litsentsi AGPL-3.0 all või ärilitsentsiga suletud integratsiooniks. Vajate selle integreerimist oma tööriistaahelasse või uuringu tegemist teie eest? <a1>Kohandatud uuring</a1>. Tõendipaketid ja kalibreeritud mudelid: <a2>Kshana Pro</a2>.
-
 # attr:aria-label
 seg-c9844e6afd41 = Käivita bench
 
@@ -1695,3 +1692,6 @@ seg-56bf1281e330 = Salvestatud seanss kshana-mcp serveriga (Model Context Protoc
 seg-19751efb1461 = <b>{ "53" } tööriista</b> Kshana avaliku API (rakendusliides) kohal, ametlikus MCP registris kujul <c1/>. Orbiidi ekspordid: SP3 (Standard Product { "3" }) ning CCSDS (Consultative Committee for Space Data Systems) OMM ja OEM (orbiidi keskmiste elementide ja efemeriidi sõnumid, TEME: True Equator, Mean Equinox tugisüsteem). Registreeri see jaotises <b>AI assistant (MCP server)</b> või <b>Docker image</b>. <a1>MCP serveri dokumentatsioon</a1>
 
 seg-1b9e5d8ce426 = { "53" } tööriista, mida AI assistent saab kutsuda, igaüks õhuke ümbris avaliku API ümber
+
+# text
+seg-df11763708b5 = Kõik selle lehe pinnad kuuluvad tasuta avatud tuuma, AGPL-3.0 litsentsi all või ärilitsentsi all suletud integreerimiseks. Kas vajate seda integreerituna oma tööriistaahelasse või uuringut, mis tehakse teie eest? <a1>Tellimusuuring</a1>. Kas on andmeid, riistvara või uurimistööd, mida koos kontrollida? <a2>Partnerlus</a2>.

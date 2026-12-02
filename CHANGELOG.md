@@ -3903,7 +3903,7 @@ animation, a full report and a set of interoperability files for other tools.
 Around the engine: a redesigned kshana.dev (a multi-page site, and a new Kshana Studio
 dashboard that runs every capability in the browser), a rewritten README, fourteen tools
 on the Model Context Protocol (MCP) server, a browser build that gives the same numbers as
-the native one, and a public page for Kshana Pro.
+the native one.
 
 | | 0.28.0 | 0.29.0 |
 | --- | --- | --- |
@@ -4702,12 +4702,6 @@ had misread, mis-rounded or outlived it.
   (2606.22054, 2606.24210, 2607.02566, 2607.05415 and 2607.06212), each with a summary,
   a figure computed by this engine, the command that reproduces it, a Studio link and
   BibTeX, beside how to cite the software. The README gains the same Research section.
-- **A public page for Kshana Pro.** `docs/PRO.md` and the site's Editions page say what
-  the proprietary Pro overlay adds over the same engine (design optimiser, uncertainty and
-  sensitivity, mission dossier, campaign watch, spectrum coexistence, on-premises job
-  service, requirements traceability), what each produces and what it does not do. Every
-  Pro figure the site shows is stated in that public page. Pro adds no physical model, and
-  the open engine stays whole and free.
 - **A rewritten README.** Short sections, one image per section, the Kshana mark, two
   badge rows, generated architecture, scenario-flow, low-Earth-orbit-chain and
   verification images (`tools/gen_readme_assets.py`, which fails on a stale image), and
@@ -4722,13 +4716,6 @@ had misread, mis-rounded or outlived it.
   it replaced is unchanged as `RunOutput::html_report()`, which the Python and WebAssembly
   bindings still return. `OracleKind::modelled_reason()` exposes the sentence
   `docs/MODELLED-RATIONALE.md` prints for each MODELLED row; that document is unchanged.
-- **The README says what Kshana Pro builds on.** The Editions section and the Kshana Pro
-  line under "Support & professional services" now state what Pro's model-based
-  systems-engineering (MBSE) and programme tooling does and which of the open engine's
-  published outputs it reads (each run's `result.json` and `report.json`, the scenario
-  file, the field-units schema and the verification matrix's labels), and what the clock
-  digital twins, trade studies and evidence packs rest on in the open engine. Wording
-  only: no engine output and no published number changes.
 - **Compatibility.** The public enum `navsignal::Modulation` gains an `Mboc` variant,
   which is a breaking change for a caller that matches it exhaustively. The
   `ephemeris` kind's `gcrs_r_m` and `gcrs_v_m_s` columns change (see "Revisions to

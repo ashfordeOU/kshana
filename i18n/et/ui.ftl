@@ -24,7 +24,6 @@ site-footer-benchmark = Benchmark
 site-footer-install = Paigaldamine
 site-footer-mcp = MCP-server
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · Ashforde® OÜ · AGPL-3.0, kaubandusliku litsentsi võimalusega
 site-footer-provenance = Iga diagramm on joonistatud mootori v{ $version } salvestatud käigust ning nimetab oma stsenaariumi, algväärtuse ja tee selle taasloomiseks.
 
@@ -823,11 +822,7 @@ studio-main-every-panel-and-field = Iga paneel ja väli
 
 studio-main-the-advanced-view-is-the = Täiustatud vaade on täielik töölaud: selle käigu iga paneel kõrvuti, stsenaariumi iga väli, pühkimised, võrdlused ja mootori enda aruanne. See avaneb sellel stsenaariumil, sinu seadetega.
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = Telli hindamine
 
 studio-main-talk-to-us-about-a = Räägi meiega kaubanduslikust litsentsist
 

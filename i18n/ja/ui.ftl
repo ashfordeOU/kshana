@@ -24,7 +24,6 @@ site-footer-benchmark = ベンチマーク
 site-footer-install = インストール
 site-footer-mcp = MCP サーバー
 site-footer-github = GitHub
-site-footer-kshana-pro = { -brand } Pro
 site-footer-licence = { -brand } v{ $version } · Ashforde® OÜ · AGPL-3.0（商用ライセンスも選択可能）
 site-footer-provenance = すべてのグラフは、エンジン v{ $version } の記録済みの実行から描画されており、再現のためのシナリオ、シード、手順を明記しています。
 
@@ -811,11 +810,7 @@ studio-main-every-panel-and-field = すべてのパネルとフィールド
 
 studio-main-the-advanced-view-is-the = 詳細ビューは完全なダッシュボードです。この実行のすべてのパネルを並べて表示し、シナリオのすべてのフィールド、掃引、比較、エンジン自身のレポートを備えています。このシナリオを、ご自身の設定で開きます。
 
-studio-main-kshana-pro = Kshana Pro
-
 studio-main-kshana-studio = Kshana Studio
-
-studio-main-request-an-evaluation = 評価を依頼
 
 studio-main-talk-to-us-about-a = 商用ライセンスについて相談する
 

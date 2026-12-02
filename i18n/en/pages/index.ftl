@@ -56,10 +56,6 @@ seg-f0e9de10d9ef = cargo install kshana<s1>Copy</s1>
 # c1: ⌘K
 seg-ec3957c0f5f1 = Press <c1/> to search pages, scenarios and docs
 
-# text
-# c1: 
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>Same engine, amplified: { "608" } designs, one Pareto front</s2>
-
 # attr:aria-label
 seg-b807a8887172 = Telemetry replayed from the chained campaign run
 
@@ -1056,13 +1052,13 @@ seg-548449af47a8 = guard { "50" } ns
 seg-21e942dadf02 = Constellation legend
 
 # text
-seg-09d18cf767a7 = Open core, Kshana Pro, custom study
+seg-f8a37c41d75f = Free, custom study, partnership
 
 # text
-seg-302606971c35 = Free for everyone. Pro when the answer has to stand up in a review.
+seg-7a7e3df52706 = Free for everyone. A message away when you need more.
 
 # text
-seg-27c12083529b = Kshana Pro is a proprietary overlay that depends on the open core and never forks it, available under contract. No prices on a web page: every paid route starts with a message to <a1>contact@ashforde.org</a1>.
+seg-a3411a9e70ca = The whole engine is free. When a programme needs more than the open engine, there are two routes, and each starts with a message to <a1>contact@ashforde.org</a1>. There are no prices here.
 
 # text
 seg-43ceda17e71c = Open core · free · AGPL-3.0
@@ -1086,46 +1082,19 @@ seg-0af87a1caff4 = The same core under a commercial licence, for closed integrat
 seg-f6406933eb77 = Install the engine
 
 # text
-seg-6a74a165bfd0 = Kshana Pro · under contract
-
-# text
-seg-d997b6a5a416 = Why Pro, even more
-
-# text
-seg-298532756f74 = The Pareto front of a design space, with every front design as a scenario the free engine re-runs.
-
-# text
-seg-a699256db841 = Uncertainty and sensitivity over thousands of runs.
-
-# text
-seg-665005551d84 = A one-command mission dossier with a verification matrix and a PDF (Portable Document Format) file.
-
-# text
-seg-455cb5040f80 = Audit-grade, reproducible evidence packs; clock digital twins calibrated to your device's published Allan budget; architecture trade studies ranked on a figure of merit; model-based systems-engineering (MBSE) and programme tooling.
-
-# text
-seg-6d3d0f8c9b7c = Request a Pro evaluation
-
-# text
-seg-3e30593288a1 = What Pro includes
-
-# text
 seg-be42106ce1bc = Custom study · done for you
 
 # text
 seg-254836cd23af = Custom study: the answer, not the tool
 
 # text
-seg-fb87be7dc462 = A Modelled PNT-resilience study of your system, for example an optimism-gap audit. Not a certification.
+seg-e1095e1f9918 = A MODELLED PNT-resilience study of your system, threat and mission, done with the open engine. Not a certification.
 
 # text
-seg-b9d62e7772a7 = Sensor and resilience models calibrated to your hardware.
+seg-3af50393650c = The scenario files, the results and a written report.
 
 # text
-seg-57320238c0f4 = Export-controlled work under the appropriate clearance and NDA (non-disclosure agreement).
-
-# text
-seg-e36049d768ce = Integration, training and consulting.
+seg-47adcc97837f = Every figure can be re-run from the files you receive.
 
 # text
 seg-b366150de755 = Request a study
@@ -1134,52 +1103,26 @@ seg-b366150de755 = Request a study
 seg-6df96ca25c68 = Why and who it is for
 
 # text
-seg-3303866fbf99 = Same engine, amplified: real Kshana Pro output
+seg-50f3ab917561 = Partnership · agreement
 
 # text
-# c1: 
-seg-f5513a1750f1 = <a1><s1><c1/>Design optimiser</s1></a1>
+seg-5fe89852f384 = Partnership: work the open engine can check
 
 # text
-seg-4ff013b472ff = Which design should we fly?
-
-# attr:aria-label
-seg-f4eb65b9b27a = Lunar navigation constellation: fewest satellites against availability, whole Moon: { "608" } designs run, a Pareto front of { "12" } designs
+# c1: kshana partner check
+seg-f49cc9fd3345 = Data partners share recordings or measurements; <c1/> checks the format and scores nothing.
 
 # text
-seg-2bbc6243b4b1 = <b>{ "608" } designs</b>, all run: the Pareto front and its knee
+seg-de4600015bea = Hardware partners own the capabilities labelled PARTNER in the verification matrix.
 
 # text
-# c1: 
-seg-56e344605a3d = <a1><s1><c1/>Uncertainty and sensitivity</s1></a1>
+seg-2ab85829a00f = Research partners bring an independent oracle that can move a MODELLED row toward VALIDATED, or a scenario the engine should cover.
 
 # text
-seg-c8ce2e4a6687 = How sure are we, and what drives the result?
-
-# attr:aria-label
-seg-049c503c23db = Clock holdover with an uncertain noise level: the 5th to 95th percentile of { "2,000" } runs against the limit of { "20" } ns
-
-# text
-seg-a0b3c138f981 = <b>{ "2,000" } runs</b>: a confidence band against a limit
-
-# text
-# c1: 
-seg-6de95aaa8ba4 = <a1><s1><c1/>Mission dossier</s1></a1>
-
-# text
-seg-3dd37275b448 = Does the mission meet its requirements, and can we hand that over?
+seg-44895841a3fe = Propose a partnership
 
 # text
 seg-2192262e26c1 = met
-
-# text
-seg-7fbde256debf = not met
-
-# text
-seg-f6ccb7a322b3 = open items
-
-# text
-seg-905e5eef45e5 = <b>{ "12" } requirements</b> checked against real runs, 21-page PDF (Portable Document Format)
 
 # text
 seg-7d9ee2bfbb90 = Find where your timing breaks, before it does.

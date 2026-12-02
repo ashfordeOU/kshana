@@ -1734,9 +1734,6 @@ dat-c369496b9023 = Cursor (un clic)
 # studio/channels.json
 dat-b8bdd8b894a0 = Usuarios de Cursor
 
-# data/search.json
-dat-6811a4880649 = Trabajos y estudios a medida
-
 # data/verification-matrix.json
 dat-d952e3662eb5 = Latencia de detección de cambios por CUSUM y ARL
 
@@ -1979,9 +1976,6 @@ dat-b6fd1a171082 = El Safety Information Bulletin de EASA es informativo, no obl
 
 # data/search.json
 dat-4e0e57ddc8bb = Ecosistema y preparación (con seguimiento honesto, no una capacidad del código)
-
-# data/search.json
-dat-cfd58acc63bb = Ediciones: gratuita y Pro
 
 # data/verification-matrix.json
 dat-865e3b207760 = Diversidad arquitectónica efectiva = número de Simpson inverso / de orden 2 de Hill 1/Σpᵢ² sobre las calidades de fuente por grupo de independencia (el término de diversidad de la puntuación de resiliencia)
@@ -3088,8 +3082,6 @@ dat-f72ee9ad542b = Escenario de infraestructura lunar de Kshana: consistencia de
 dat-94631dd6553d = Escenario de infraestructura lunar de Kshana: consistencia de OD. MODELLED; el diseño, las entradas y los umbrales están
 
 dat-d81c2d0b95b9 = Escenario de infraestructura lunar de Kshana: enlace espacial. MODELLED; el diseño, las entradas y los umbrales están
-
-dat-b8fc6290e9b9 = Kshana Pro
 
 dat-c3cf36041fa0 = kshana receiver-trust puede puntuar, para un buque en movimiento, una cifra de confianza de 0 a 100 en vivo para cada posición, a partir de…
 
@@ -4548,9 +4540,6 @@ dat-a679afae78ab = Demostrador de presupuesto de enlace unidireccional (comunica
 
 # data/search.json
 dat-54784c3151cf = Presupuesto de enlace unidireccional sobre la ecuación de enlace CCSDS { "401" } / DSN 810-005: pérdida de trayecto en espacio libre, C/N₀, Eb/N₀…
-
-# data/search.json
-dat-8b2ea1b38760 = Núcleo abierto, Pro y estudio a medida
 
 # studio/channels.json
 dat-b182bb36b35f = Abrir Kshana Studio
@@ -6438,9 +6427,6 @@ dat-550979cbd512 = Resume qué parte de una ruta atraviesa celdas degradadas de 
 
 # data/verification-matrix.json
 dat-bd135aadc5cf = Posiciones del Sol, la Luna, Mercurio y Venus a partir del kernel DE440 en épocas UTC (KernelEphemeris)
-
-# data/search.json
-dat-3f341bceaa0e = Soporte y servicios profesionales
 
 # data/search.json
 dat-aeb9d7cea04c = Versiones compatibles
@@ -8736,3 +8722,12 @@ dat-286487acb3db = Comprobaciones de geometría de cenit y antípoda y la visibi
 dat-b8b659cbbefa = Cada archivo de escenario incluido ({ "193" }), agrupado por tipo de escenario, con sus ajustes principales.
 
 dat-23cef21a3ad4 = Un hilo de misión corto que se ejecuta a partir de un único binario: lanzamiento y ascenso, un encuentro en órbita terrestre baja, un día de
+
+# data/search.json
+dat-393eed89bcea = Estudio a medida
+
+# data/search.json
+dat-2f4b45374fa5 = Gratis, estudio a medida, colaboración
+
+# data/search.json
+dat-23b995a19c2b = Trabajar con nosotros

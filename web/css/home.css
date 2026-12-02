@@ -47,12 +47,6 @@
 .btn .arr{transition:transform .25s var(--obs-ease)}
 .btn:hover .arr{transform:translateX(3px)}
 .hero-hint{margin-top:12px;font-size:13px;color:var(--ink-3);display:flex;gap:8px;align-items:center}
-.pro-line{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding-block:7px;padding-inline:7px 12px;white-space:nowrap;border-radius:12px;border:1px solid color-mix(in oklab,var(--magenta) 32%,transparent);background:var(--magenta-soft);color:var(--ink-2);font-size:13px;text-decoration:none;max-width:100%;transition:border-color .2s}
-.pro-line:hover{border-color:color-mix(in oklab,var(--magenta) 60%,transparent);color:var(--ink)}
-.pro-tag{font:500 10.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:7px;background:var(--magenta);color:var(--bg);flex:none}
-.pro-line .arr{flex:none}
-.pro-line .pro-mini{color:var(--magenta)} /* the real Pareto front of the Pro design study (build.py front_mini_hero) */
-.pro-line{white-space:normal;line-height:1.35}.pro-line>span:not(.pro-tag):not(.arr){min-width:0}
 
 .hero-panels{grid-column:3;grid-row:2/4;display:flex;flex-direction:column;gap:14px;align-self:center}
 .chart-panel{padding:14px 14px 10px;min-width:0}
@@ -355,23 +349,23 @@ section.block.asst{padding:clamp(44px,4vw,60px) 0}
 .stat-link:hover .stat-go,.stat-link:focus-visible .stat-go{text-decoration-thickness:2px}
 .stat .n i{font-style:normal;color:var(--ink-3);font-size:20px}
 
-/* ------------------------------------------------------------------ Pro band, in the Observatory panels (Home only) */
-body[data-page="index"] .pro-band{--s-itg:var(--lime);--s-spf:var(--magenta);--s-nav:var(--amber);--s-tim:var(--tim);--s-orb:var(--cyan);--s-int:var(--coral);background:none;color:var(--ink);padding:clamp(88px,10vw,140px) 0 clamp(40px,5vw,60px)}
-body[data-page="index"] .pro-band .eyebrow-d{color:var(--ink-3)}
-body[data-page="index"] .pro-band .h2-d{color:var(--ink)}
-body[data-page="index"] .pro-band .lede-d{color:var(--ink-2)}
-body[data-page="index"] .pro-band .lede-d b{color:var(--ink)}
-body[data-page="index"] .pro-band .lede a{color:var(--cyan)}
+/* ------------------------------------------------------------------ work-with-us band, in the Observatory panels (Home only) */
+body[data-page="index"] .work-band{--s-itg:var(--lime);--s-spf:var(--magenta);--s-nav:var(--amber);--s-tim:var(--tim);--s-orb:var(--cyan);--s-int:var(--coral);background:none;color:var(--ink);padding:clamp(88px,10vw,140px) 0 clamp(40px,5vw,60px)}
+body[data-page="index"] .work-band .eyebrow-d{color:var(--ink-3)}
+body[data-page="index"] .work-band .h2-d{color:var(--ink)}
+body[data-page="index"] .work-band .lede-d{color:var(--ink-2)}
+body[data-page="index"] .work-band .lede-d b{color:var(--ink)}
+body[data-page="index"] .work-band .lede a{color:var(--cyan)}
 body[data-page="index"] .pb-col,body[data-page="index"] .dv{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%)}
 body[data-page="index"] .pb-col{border-top:2px solid var(--c)}
-body[data-page="index"] .pb-pro{background:linear-gradient(180deg,var(--magenta-soft),var(--panel) 60%);border-color:color-mix(in oklab,var(--magenta) 30%,transparent)}
+body[data-page="index"] .pb-part{background:linear-gradient(180deg,var(--magenta-soft),var(--panel) 60%);border-color:color-mix(in oklab,var(--magenta) 30%,transparent)}
 body[data-page="index"] .pb-col h3,body[data-page="index"] .dv h3,body[data-page="index"] .pb-dh{font-family:var(--sans);font-weight:600;color:var(--ink);letter-spacing:-.02em}
 body[data-page="index"] .pb-col li,body[data-page="index"] .dv>p{color:var(--ink-2)}
 body[data-page="index"] .pb-more{color:var(--ink-2)}
-body[data-page="index"] .dv-honest,body[data-page="index"] .pro-band .prov{color:var(--ink-3)}
-body[data-page="index"] .pro-band .prov code{color:var(--ink-2)}
-body[data-page="index"] .pro-band .prov-open{color:var(--cyan)}
-body[data-page="index"] .pro-band .prov-x{border-color:var(--line-2);color:var(--ink-2)}
+body[data-page="index"] .dv-honest,body[data-page="index"] .work-band .prov{color:var(--ink-3)}
+body[data-page="index"] .work-band .prov code{color:var(--ink-2)}
+body[data-page="index"] .work-band .prov-open{color:var(--cyan)}
+body[data-page="index"] .work-band .prov-x{border-color:var(--line-2);color:var(--ink-2)}
 body[data-page="index"] .pb-plug,body[data-page="index"] .evi{background:var(--panel-2);box-shadow:0 0 0 1px var(--line)}
 body[data-page="index"] .pb-plug .tags code,body[data-page="index"] .pb-reads code{background:var(--panel);border-color:var(--line-2);color:var(--ink)}
 body[data-page="index"] .pb-reads li{color:var(--ink-2)}
@@ -448,7 +442,6 @@ body[data-page="index"] .pb-plug-h{color:var(--ink-3)}
   .story.no-pin .beats{grid-template-columns:minmax(0,1fr)}
   .hold-v{font-size:48px}
 }
-@media (max-width:560px){.hero .pro-line{display:none}}
 /* narrow: phase labels would clip ("SPO", "HOL"); number them instead, the header names the phase */
 @media (max-width:420px){.hero-copy .ver{white-space:normal;line-height:1.35}.console-bar .live{font-size:0;gap:0}.console-bar .cb-mis{font-size:0}.console-bar .cb-mis b{font-size:10.5px}}
 @media (max-width:760px){.scrub-labels .nm{display:none}.scrub-labels span::before{content:attr(data-n);font:500 10px/1.3 var(--mono)}}

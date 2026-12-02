@@ -404,8 +404,6 @@ seg-65bab13d3eb4 = Otwórz w JetBrains Marketplace
 
 seg-8b49f6477e8f = Otwarty rdzeń
 
-seg-3a199156b86e = Każda powierzchnia na tej stronie to bezpłatny otwarty rdzeń, na licencji AGPL-3.0 lub licencji komercyjnej do zamkniętej integracji. Potrzebujesz integracji ze swoim łańcuchem narzędzi albo badania wykonanego za Ciebie? <a1>Badanie na zamówienie</a1>. Pakiety dowodowe i skalibrowane modele: <a2>Kshana Pro</a2>.
-
 seg-c9844e6afd41 = Uruchom benchmark
 
 seg-bd7b70852d88 = Uruchom benchmark.
@@ -803,3 +801,6 @@ seg-56bf1281e330 = Nagrana sesja z serwerem kshana-mcp (Model Context Protocol, 
 seg-19751efb1461 = <b>{ "53" } narzędzi</b> w publicznym API (interfejs programowania aplikacji) { -brand }, w oficjalnym rejestrze MCP jako <c1/>. Eksporty orbit: SP3 (Standard Product { "3" }) oraz CCSDS (Konsultacyjny Komitet ds. Systemów Danych Kosmicznych) OMM i OEM (komunikaty elementów średnich orbity i efemeryd, TEME: układ True Equator, Mean Equinox). Zarejestruj go w sekcji <b>Asystent AI (serwer MCP)</b> lub <b>Obraz Dockera</b>. <a1>Dokumentacja serwera MCP</a1>
 
 seg-1b9e5d8ce426 = { "53" } narzędzi, które może wywołać asystent AI, każde jako cienka nakładka na publiczne API
+
+# text
+seg-df11763708b5 = Każda powierzchnia na tej stronie to darmowy otwarty rdzeń, na licencji AGPL-3.0 lub na licencji komercyjnej do zamkniętej integracji. Potrzebujesz go zintegrowanego z Twoim zestawem narzędzi albo studium wykonanego za Ciebie? <a1>Studium na zamówienie</a1>. Masz dane, sprzęt lub badania do wspólnego sprawdzenia? <a2>Partnerstwo</a2>.

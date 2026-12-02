@@ -175,18 +175,12 @@ seg-e21e9bb02d00 = <b>Campanhas</b>: uma missão encadeada, uma varredura ou um 
 # text
 seg-ba5057da54e4 = <b>Relatórios, animação e exportações</b>: cada valor com a sua unidade e etiqueta; um desenho animado de uma execução; ficheiros SP3 (Standard Product { "3" }), mensagens de órbita CCSDS (Consultative Committee for Space Data Systems), CZML (Cesium Language), KML (Keyhole Markup Language), GeoJSON, STK (Systems Tool Kit) e SigMF (Signal Metadata Format).
 
-# attr:alt
-seg-6b43a8c3031e = Um motor aberto ao centro, kshana { $version }, com um despacho tipado sobre { "75" } tipos de cenário; à sua volta a linha de comandos, a biblioteca Rust, o Python, o WebAssembly e o Kshana Studio, o servidor MCP, a imagem Docker e o plugin JetBrains; por baixo o Kshana Pro, uma camada proprietária que depende do motor aberto e nunca o bifurca
-
 # text
 # c1: kshana-mcp
 seg-ea6f46d62e7b = O mesmo ficheiro de cenário dá os mesmos bytes em todas as superfícies. MCP é o Model Context Protocol: <a1><c1/></a1> permite a um assistente de IA (inteligência artificial) executar o motor.
 
 # text
 seg-f51b0a8cd30e = Seis artigos no arXiv assentam no motor aberto, cada um com o comando que está por trás: <a1>arXiv:{ "2606.22054" }</a1> (a lacuna de otimismo dos detetores de interferência), <a2>arXiv:{ "2606.24210" }</a2> (um nível de proteção de temporização condicional), <a3>arXiv:{ "2607.05415" }</a3> (quão estável é uma pontuação de resiliência de PNT), <a4>arXiv:{ "2607.02566" }</a4> (observabilidade de estações à superfície lunar com interferometria de base muito longa), <a5>arXiv:{ "2607.06212" }</a5> (geometria polar sul lunar e faróis de superfície) e <a6>arXiv:{ "2610.23871" }</a6> (navegação cisluar como um problema de observabilidade: comprimento do arco, condicionamento do Gramiano e a alavanca do Doppler). Ver <a7>Investigação</a7>.
-
-# text
-seg-dad7832bf2d2 = O motor completo é gratuito sob a AGPL-3.0. O Kshana Pro, uma camada proprietária que depende do motor aberto e nunca o bifurca, e estudos à medida estão disponíveis por contrato com a Ashforde® OÜ: <a1>contact@ashforde.org</a1>. Não há preços; ver <a2>docs/PRO.md</a2>.
 
 # text
 seg-d217f23af0c2 = Saber mais
@@ -225,3 +219,9 @@ seg-fd6daa52df11 = { "176" } de { "412" } capacidades validadas face a referênc
 seg-4a3ebec6d011 = <b>{ "176" } de { "412" }</b> capacidades validadas face a referências independentes externas; { "232" } etiquetadas com honestidade como modeladas, { "4" } pertencentes a parceiros. Cada capacidade traz uma única etiqueta num registo verificado por máquina: VALIDATED (uma referência independente externa concorda: dados reais, uma implementação independente ou vetores de referência publicados), MODELLED (internamente consistente, e dito em voz alta) ou PARTNER (um parceiro de hardware é o responsável). Entre as verificações: todos os { "666" } vetores SGP4 (Simplified General Perturbations { "4" }) do AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 até { "4.12" } mm, e o modelo de forças de Cowell até { "0.08" } m face ao Orekit { "12.2" }.
 
 seg-d69651a71fbe = Como uma capacidade obtém a sua etiqueta: capacidade, referência independente, teste, etiqueta no registo. O estado de verificação das { "412" } capacidades: { "176" } validadas, { "232" } modeladas, { "4" } pertencentes a parceiros
+
+# attr:alt
+seg-297f274cff37 = Um motor aberto ao centro, kshana { $version }, com um despacho tipado sobre { "75" } tipos; à sua volta, a linha de comandos, a biblioteca Rust, o Python, o WebAssembly e o Kshana Studio, o servidor MCP, a imagem Docker e o plugin JetBrains
+
+# text
+seg-2a0c0ee20fdb = Todo o motor é gratuito ao abrigo da AGPL-3.0. Quando um programa precisa de mais do que o motor aberto, há dois caminhos, e cada um começa com uma mensagem para a Ashforde® OÜ (<a1>contact@ashforde.org</a1>): um estudo à medida, um estudo MODELLED da resiliência PNT do seu sistema feito por nós com o motor aberto, ou uma parceria, trabalho conjunto sobre dados, hardware ou investigação que o motor aberto pode verificar. Não há preços; consulte <a2>Trabalhe connosco</a2>.

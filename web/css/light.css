@@ -9,7 +9,7 @@
 :root{
   --band-bg:linear-gradient(180deg,#D8DFEB 0,#DCE3EE 40%,#E1E6EF 100%);     /* alternate section band (v2: one notch deeper) */
   --band-edge:inset 0 1px 0 rgba(28,44,84,.13),inset 0 -1px 0 rgba(28,44,84,.07);
-  --dark-edge:22px;   /* soft shade where a light section meets a dark band (editions Pro) */
+  --dark-edge:22px;   /* soft shade where a light section meets a dark band (a dark band) */
   --band-pad:clamp(56px,6vw,88px);                                          /* bottom room for bands that had none */
   --wash:7%;        /* domain-colour wash at the top of a card */
   --stripe:3px;     /* domain-colour rule along the top edge of a card */

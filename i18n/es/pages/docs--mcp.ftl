@@ -141,9 +141,6 @@ seg-ef90bf1e0b51 = <c1/> es un servidor de <a1>Model Context Protocol</a1> (MCP)
 # text
 seg-1fddef4e9a49 = Las matemáticas para las que Kshana está validado son justo donde un modelo de lenguaje adivina peor: la propagación orbital SGP4 (Simplified General Perturbations { "4" }), los marcos de referencia de la IAU (Unión Astronómica Internacional), las desviaciones de Allan, la disponibilidad de GNSS (sistema global de navegación por satélite) y el DOP (dilución de la precisión), los niveles de protección de ARAIM (monitorización avanzada de integridad autónoma del receptor), la fusión de GNSS e INS (sistema de navegación inercial) y los modelos de sensores cuánticos. Haga una pregunta; el asistente ejecuta un escenario real y obtiene cifras de mérito con su procedencia y su etiqueta VALIDATED o MODELLED.
 
-# attr:alt
-seg-d51681f30e8f = Un motor abierto en el centro, con el servidor MCP como una de sus superficies junto a la línea de comandos, la biblioteca de Rust, Python, WebAssembly y Kshana Studio, la imagen de Docker y el complemento de JetBrains; todas las superficies ejecutan el mismo motor, y Kshana Pro depende de él sin bifurcarlo
-
 # text
 seg-2a56e1f52830 = Herramientas
 
@@ -644,3 +641,6 @@ seg-a4a0e399a31e = <c1/> coloca <c2/> en su <c3/> (normalmente <c4/>). El servid
 seg-0757e15070d4 = El servidor es un <b>crate independiente, excluido del workspace</b>, con su propio <c1/>, de modo que el SDK (kit de desarrollo de software) oficial de MCP para Rust, <c2/>, y su entorno de ejecución asíncrono nunca entran en el grafo de dependencias del crate <c3/> publicado: un usuario de la biblioteca o de Python no compila un servidor que no ejecuta. (Se separó por primera vez porque <c4/> es <b>edición { "2024" }</b> y necesita rustc ≥ { "1.85" }, mientras que el crate principal prometía entonces { "1.75" }. La biblioteca y este servidor declaran ahora ambos { "1.88" }, el mínimo de <c5/> { "2" }.x con parches de seguridad y de los crates de RustCrypto actualizados.) La integración continua (CI) controla este crate por separado: pruebas y <c6/> frente a su archivo de bloqueo. El árbol de licencias de rmcp está limpio (Apache-2.0/MIT/BSD), así que, a diferencia del crate de validación cruzada <c7/>, que por lo demás imita, la separación no obedece a la licencia.
 
 seg-b873b39a4921 = Los { "93" } tipos de escenario integrados con descripciones y campos obligatorios/opcionales, para que el agente pueda construir un escenario válido.
+
+# attr:alt
+seg-b41be8bf8792 = Un motor abierto en el centro, con el servidor MCP como una de sus superficies junto a la línea de comandos, la biblioteca de Rust, Python, WebAssembly y Kshana Studio, la imagen de Docker y el plugin de JetBrains; todas las superficies ejecutan el mismo motor

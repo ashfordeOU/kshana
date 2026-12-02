@@ -3812,9 +3812,6 @@ seg-1688bf9f0fec = <b>Kaheksa ujukomakonstanti ümber rühmitatud</b> failides <
 seg-81fd160937db = Kaksteist uut stsenaariumi liiki ja kolm uut viisi jooksutust lugeda. Mootor katab nüüd raadiospektri, kogu päikesesüsteemi, mis tahes keha ümber olevad konstellatsioonid, kampaaniad, mis seovad stsenaariumid üheks missiooniks, ning positsioneerimise, navigatsiooni ja aja (PNT) madalalt Maa orbiidilt (LEO) signaalist asendilahenduseni. Iga jooksutuse saab kirjutada ka animatsiooniks, täielikuks aruandeks ja teiste tööriistade jaoks mõeldud koostalitlusfailide komplektiks.
 
 # text
-seg-118be64d7cb2 = Mootori ümber: ümber kujundatud kshana.dev (mitmeleheline sait ja uus Kshana Studio töölaud, mis käitab brauseris kõiki võimekusi), ümber kirjutatud README, neliteist tööriista Model Context Protocoli (MCP) serveris, brauseriehitus, mis annab samad arvud kui natiivne, ja avalik leht Kshana Pro jaoks.
-
-# text
 seg-ea31356bc17d = Stsenaariumifailid (pluss üks komplekti manifest)
 
 # text
@@ -4900,13 +4897,6 @@ seg-9fa1c542332b = <b>Kshana Studio, töölaud iga võimekuse jaoks.</b> Studio 
 seg-dcf2788bb430 = <b>Uurimistöö ja tsiteerimine.</b> Lehel Evidence on loetletud viis Kshana artiklit arXivis ({ "2606.22054" }, { "2606.24210" }, { "2607.02566" }, { "2607.05415" } ja { "2607.06212" }), igaüks koos kokkuvõtte, selle mootoriga arvutatud joonise, seda reprodutseeriva käsu, Studio lingi ja BibTeXiga, tarkvara tsiteerimise juhendi kõrval. README saab sama jaotise Research.
 
 # text
-seg-fab395bab130 = Avalik leht Kshana Pro jaoks.
-
-# text
-# c1: docs/PRO.md
-seg-167a59e94101 = <c1/> ja saidi leht Editions ütlevad, mida suletud lähtekoodiga Pro kiht samale mootorile lisab (kavandioptimeerija, määramatus ja tundlikkus, missioonidosjee, kampaania jälgimine, spektri kooseksisteerimine, kohapealne tööteenus, nõuete jälgitavus), mida iga neist toodab ja mida see ei tee. Iga Pro arv, mida sait näitab, on öeldud selles avalikus lehes. Pro ei lisa ühtki füüsikalist mudelit ja avatud mootor jääb tervikuks ja vabaks.
-
-# text
 # c1: tools/gen_readme_assets.py
 # c2: tools/capture_studio_shots.mjs
 # c3: docs/
@@ -4920,11 +4910,6 @@ seg-f57f0a610943 = <b>Ümber kirjutatud README.</b> Lühikesed jaotised, üks pi
 # c5: OracleKind::modelled_reason()
 # c6: docs/MODELLED-RATIONALE.md
 seg-e06522ca762e = <b>Fail <c1/> on nüüd täpsem jooksutuse aruanne</b>, mida kirjeldatakse jaotises Lisatud, ja käsurealiidese rida <c2/> nimetab ka faili <c3/>. Ühelehekülgne tulemuskaart, mille see asendas, on muutumatu kujul <c4/>, mida Pythoni ja WebAssembly sidumised endiselt tagastavad. <c5/> avab lause, mille <c6/> trükib iga MODELLED rea kohta; see dokument on muutumatu.
-
-# text
-# c1: result.json
-# c2: report.json
-seg-77a6f35c5c9a = <b>README ütleb, mille peale Kshana Pro ehitab.</b> Jaotis Editions ja Kshana Pro rida jaotises „Support & professional services“ ütlevad nüüd, mida Pro mudelipõhise süsteemitehnika (MBSE) ja programmi tööriistad teevad ning milliseid avatud mootori avaldatud väljundeid see loeb (iga jooksutuse <c1/> ja <c2/>, stsenaariumifail, väljaühikute skeem ja kontrollimaatriksi sildid) ning millel kella digitaalsed kaksikud, kompromissiuuringud ja tõendipaketid avatud mootoris põhinevad. Ainult sõnastus: mootori väljund ega ükski avaldatud arv ei muutu.
 
 # text
 # c1: navsignal::Modulation
@@ -8657,3 +8642,6 @@ seg-39ea22780266 = <b>Mis see maksis.</b> Commit'i nimi on räsi selle puust, va
 seg-946f34f3aeca = <c1/> { "0.26.0" } crates.io-s — <c2/> kirjendab <c3/>
 
 seg-dd0c2acd6a93 = Pole parandust, mis paneks <c1/> nimetama ümberkirjutatud commit'i: see string <em>on</em> vana esivanemate ahel ja ainus viis, kuidas see lahendub, on hoida ümberkirjutuse-eelne ajalugu avaldatuna, mis taastaks autorluse, mille ümberkirjutus eemaldas. Versiooni { "0.26.0" } päritolu kulgeb seetõttu sildi, mitte kirjendatud sha1 kaudu — ja silt annab identsed baidid, millest crate ehitati. Järgmine väljalase kirjendab kehtiva commit'i ilma täiendava tegevuseta.
+
+# text
+seg-34ecd1c99c52 = Mootori ümber: ümberkujundatud kshana.dev (mitmeleheline sait ja uus Kshana Studio juhtpaneel, mis käitab brauseris iga võimekust), ümber kirjutatud README, neliteist tööriista Model Context Protocol (MCP) serveris ning brauseriversioon, mis annab samad arvud kui natiivne.

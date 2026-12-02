@@ -85,6 +85,9 @@ seg-0fc90fa85d7f = A result file from <c1/>. The curve is drawn from the record 
 # c2: receiver-trust
 seg-0ff133070d02 = The runs are <b>synthetic text</b> made by the engine (<c1/> and the Maritime trust demo log). The score and band are the engine's <c2/> output for each stream, <b>MODELLED</b>: the thresholds are stated in the engine's score model, and no external oracle has checked them against a real receiver.
 
+# index.html
+seg-10ad6ea2c729 = <a1>Work with us</a1>: a MODELLED study of your own system, done with the open engine, or a partnership on data, hardware or research. <a2>Request a study</a2> · <a3>Propose a partnership</a3> · <a4>Talk to us about a commercial licence</a4>
+
 # trust/index.html
 seg-136566d2e34c = IMU format
 
@@ -121,6 +124,9 @@ seg-1ddd90e01e41 = Street width, metres
 # tools/index.html
 seg-1ee9fc235717 = <b>Advisory.</b> This is analysis and monitoring output and not type-approved navigation equipment. The authentication status reported here is not a navigation integrity service and must not be the sole basis for any navigation or safety decision. <b>Time:</b> checks are relative to the time stamps in the pages. Authentication says the data came from the system; it says nothing about the signal it arrived on or the quality of the fix.
 
+# advanced/index.html
+seg-21f26f375b43 = Need a MODELLED study of your own system, or a partnership on data, hardware or research? <a1>Work with us</a1>. <a2>Request a study</a2> · <a3>Propose a partnership</a3> · <a4>Talk to us about a commercial licence</a4>
+
 # trust/index.html
 seg-22dc260f0f19 = <b>Geometry</b> (runs from engine { "0.36" }): a deduction classed as geometry is a statement about the sky the log reports, not a finding that no attack occurred. A spoofer can fake a poor sky; a stated HDOP the reported sky does not explain is therefore classed as inconsistency, never as geometry. "Geometry unknown" means the log has no GSV or GSA; it is not a good sky.
 
@@ -141,9 +147,6 @@ seg-26c2c51a2409 = Two-line element sets, pasted here: read in this page, never 
 
 # geometry/index.html
 seg-277e0df0547c = Settings
-
-# advanced/index.html
-seg-280926ba03ec = Need a clock digital twin calibrated to your device, a trade study with an audit-grade evidence pack, or closed-source integration? That is Kshana Pro, available under contract. <a1>Request an evaluation</a1> · <a2>Talk to us about a commercial licence</a2> · <a3>Request a study</a3>
 
 # index.html
 seg-2a56e1f52830 = Tools
@@ -746,6 +749,9 @@ seg-b21dccf8bbaa = Replace an existing token
 # index.html
 seg-b2f5c73a80ac = Space-user GNSS
 
+# index.html
+seg-b3ff5760ecfb = Need a MODELLED study of your own system, or a partnership on data, hardware or research? <a1>Work with us</a1>.
+
 # trust/index.html
 seg-b4bf08d8b815 = Only degraded and untrusted
 
@@ -794,9 +800,6 @@ seg-bbdd5511b2d4 = Choose a route…
 seg-bd17501804af = Synthetic example
 
 # advanced/index.html
-seg-bdb4733dec65 = Editions
-
-# advanced/index.html
 seg-bdf48a0aa8ee = Filter health <s1>Kalman self-consistency</s1>
 
 # training/index.html
@@ -823,9 +826,6 @@ seg-c7d4820fefdf = not observed
 
 # trust/index.html
 seg-c822f981cfcf = Gate
-
-# index.html
-seg-ca95c1e1237a = Need a calibrated digital twin of your own device, an audit-grade evidence pack or closed-source integration? That is <a1>Kshana Pro</a1>, under contract.
 
 # training/index.html
 seg-cae10fb9bff8 = Scenario
@@ -993,6 +993,9 @@ seg-f2be7442bdf2 = Events
 seg-f2ce7fc60cdf = Format
 
 # advanced/index.html
+seg-f3a2a8f80c51 = Work with us
+
+# advanced/index.html
 seg-f4b7cada2310 = Sweep
 
 # interference/index.html
@@ -1044,9 +1047,6 @@ seg-fd4e582c272e = Choose one or more <c1/> or <c2/> files. ADS-B and AIS files 
 
 # geometry/index.html
 seg-fd600e95e731 = <b>The skyplot</b> is the sky seen from the place: each mark is a satellite at its azimuth (compass bearing) and elevation (angle above the horizon). Colour and shape both say which constellation it belongs to.
-
-# index.html
-seg-fda27ae5d5f2 = <a1>Kshana Pro</a1>: a clock digital twin calibrated to your device, a trade study with an audit-grade evidence pack, or closed-source integration, available under contract. <a2>Request an evaluation</a2> · <a3>Talk to us about a commercial licence</a3> · <a4>Request a study</a4>
 
 # advanced/index.html
 seg-fdb067cc01c0 = Open the validation ledger

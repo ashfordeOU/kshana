@@ -96,8 +96,6 @@ seg-ea7fba14ee58 = Volné jádro
 
 seg-b3f3fc0fd6ff = Vše, co je na této stránce ukázáno: každý druh scénáře, soubor scénáře, pásmo, hodiny i těleso běží v otevřeném enginu pod licencí AGPL-3.0 (GNU Affero General Public License, verze { "3" }), bez omezení funkcí.
 
-seg-311e7a7d55dc = Označeno tam, kde to staví na určité schopnosti: optimalizátor návrhu, nejistota a citlivost, dossier mise, kalibrovaná dvojčata hodin a seřazené srovnávací studie. <a1>Co přidává Pro</a1>
-
 seg-a613a7447e3f = Studie na zakázku
 
 seg-3e6b00d51b99 = Když to musí být uděláno za vás: modely senzorů kalibrované na váš hardware nebo modelová studie odolnosti. <a1>Požádat o studii</a1>
@@ -468,8 +466,6 @@ seg-982938fe53bc = Třída ultra stabilního/optického palubního oscilátoru, 
 
 seg-2adc3374e996 = Každé id modelu a jeho původ se čtou ze souborů scénářů.
 
-seg-0aa1e4562dac = Kshana Pro kalibruje <b>digitální dvojče hodin</b> podle zveřejněného rozpočtu Allanovy odchylky vašeho zařízení, postavené na druhu <c1/> a výše uvedených třídách. <a1>Co přidává Pro</a1>
-
 seg-0d9353d25bc6 = GNSS ztraceno. Kde jsou jednotlivé hodiny po <s1>{ "10" } min</s1>?
 
 seg-55768eaf7218 = Čas od ztráty GNSS
@@ -556,8 +552,6 @@ seg-91e8a9dca129 = Vylepšené hodiny zařízení synchronního Ethernetu (eEEC)
 
 seg-f6f1b242019f = Obě tabulky se čtou z <c1/>; druh <c2/> kontroluje hodiny proti kterékoli masce.
 
-seg-b291c1ae1f5c = Kshana Pro kalibruje digitální dvojče hodin podle zveřejněného rozpočtu Allanovy odchylky zařízení a kontroluje jej odhadovačem Allanovy odchylky otevřeného enginu; dvojče vašeho vlastního zařízení se staví na zakázku. <a1>Co přidává Pro</a1>
-
 seg-f65bf4f57e2f = Telekomunikační holdover: MTIE a TDEV zařízení Microchip 8040C, standardní výkon <c1/>
 
 seg-a13eab564243 = MTIE
@@ -631,8 +625,6 @@ seg-1e21e701259e = Návrhy konstelací
 seg-aa924d59476b = Metrika mapy
 
 seg-59a109b36eea = T+{ "00" }:{ "00" }
-
-seg-e5f00e27b617 = <b>S Pro:</b> optimalizátor návrhu vrací <b>Paretovu frontu</b> celého prostoru návrhů konstelace kolem Země, Měsíce nebo Marsu, každý návrh z fronty je zapsán jako prostý soubor scénáře a <b>seřazená srovnávací studie</b> porovnává architektury podle ukazatele kvality. <a1>Zobrazit skutečnou frontu</a1>
 
 seg-2d6cfb3452e3 = Sluneční soustava · druh solar-system
 
@@ -827,8 +819,6 @@ seg-19706b999108 = jedna příčina, mnoho členů
 seg-ff2823b929b3 = Události zřetězeného běhu
 
 seg-17c200a01fea = Kshana Studio přehrává každou kampaň ve vašem prohlížeči; příkaz a soubor scénáře reprodukují každý běh a je zveřejněna i vlastní zpráva zřetězeného běhu.
-
-seg-dd2809ea9a6a = <b>S Pro:</b> uvedené nejistoty vstupů dávají <b>pásma spolehlivosti</b>, pravděpodobnost dodržení limitu a pořadí vstupů, které výsledek řídí, přes tisíce běhů, které lze zastavit a obnovit. <a1>Zobrazit skutečné pásmo</a1>
 
 seg-2b2aa3298f26 = Přizpůsobte si to · Kshana Studio
 
@@ -2052,21 +2042,7 @@ seg-16cf26093bf0 = <c1/><a1>quantum-pnt-demonstrator.suite</a1>
 
 seg-6cb4a75cb2f0 = Tomuto filtru nic neodpovídá.
 
-seg-ec1a22002e13 = <b>Pro: kalibrované dvojče hodin</b> navazuje na <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>, <c7/>. <a1>Zjistěte, co přidává</a1>
-
-seg-cc88295c3e2e = <b>Pro: srovnávací studie s pořadím</b> navazuje na <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>. <a1>Zjistěte, co přidává</a1>
-
 seg-62942b0a2127 = <b>Vlastní studie</b> navazuje na <c1/>. <a1>Zjistěte, co přidává</a1>
-
-seg-8cec53de04c5 = <b>Pro: optimalizátor návrhu</b> navazuje na <c1/>. <a1>Zjistěte, co přidává</a1>
-
-seg-4bdca619acb5 = <b>Pro: nejistota a citlivost</b> navazuje na <c1/>, <c2/>. <a1>Zjistěte, co přidává</a1>
-
-seg-35d8381e7605 = <b>Pro: dokumentace mise</b> navazuje na <c1/>, <c2/>, <c3/>, <c4/>, <c5/>. <a1>Zjistěte, co přidává</a1>
-
-seg-08d3c155a74d = <b>Pro: sledování kampaně</b> navazuje na <c1/>. <a1>Zjistěte, co přidává</a1>
-
-seg-ff9c1f190eb6 = <b>Pro: koexistence ve spektru</b> navazuje na <c1/>, <c2/>. <a1>Zjistěte, co přidává</a1>
 
 seg-219302489147 = Druh má ověřené řádky registru
 

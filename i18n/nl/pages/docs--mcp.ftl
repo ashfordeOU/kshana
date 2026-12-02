@@ -88,8 +88,6 @@ seg-ef90bf1e0b51 = <c1/> is een <a1>Model Context Protocol</a1>-server (MCP) voo
 
 seg-1fddef4e9a49 = De wiskunde waarvoor Kshana aan een onafhankelijke externe referentie is getoetst, is precies waar een taalmodel slecht raadt: SGP4 (Simplified General Perturbations { "4" }) baanpropagatie, referentiestelsels van de IAU (International Astronomical Union), Allan-deviaties, beschikbaarheid van GNSS (Global Navigation Satellite System) en DOP (dilution of precision), beschermingsniveaus van ARAIM (advanced receiver autonomous integrity monitoring), fusie van GNSS en INS (inertial navigation system) en modellen van kwantumsensoren. Stel een vraag; de assistent draait een echt scenario en krijgt kwaliteitsmaten met hun herkomst en hun label VALIDATED of MODELLED.
 
-seg-d51681f30e8f = Eén open engine in het midden, met de MCP-server als een van zijn oppervlakken naast de opdrachtregel, de Rust-bibliotheek, Python, WebAssembly en Kshana Studio, het Docker-image en de JetBrains-plug-in; elk oppervlak draait dezelfde engine en Kshana Pro is ervan afhankelijk zonder hem te forken
-
 seg-2a56e1f52830 = Hulpmiddelen
 
 seg-b847694d91b5 = Een scenario draaien vanuit een TOML-definitie (Tom's Obvious, Minimal Language); geeft de samenvatting plus de volledige resultaat-JSON (JavaScript Object Notation: kwaliteitsmaten, curven) terug. Met de optionele <c1/> komt de grafiek terug als SVG (Scalable Vector Graphics).
@@ -295,3 +293,6 @@ seg-a4a0e399a31e = <c1/> zet <c2/> op uw <c3/> (meestal <c4/>). De server praat 
 seg-0757e15070d4 = De server is een <b>zelfstandige crate buiten de workspace</b> met een eigen <c1/>, zodat de officiële Rust MCP-SDK (software development kit) <c2/> en zijn asynchrone runtime nooit in de afhankelijkheidsgraaf van de gepubliceerde crate <c3/> terechtkomen: een gebruiker van de bibliotheek of van Python compileert geen server die hij niet draait. (Hij werd eerst afgesplitst omdat <c4/> <b>edition { "2024" }</b> is en rustc ≥ { "1.85" } vereist, terwijl de hoofdcrate toen { "1.75" } beloofde. De bibliotheek en deze server verklaren nu allebei { "1.88" }, de ondergrens van de beveiligingsgepatchte <c5/> { "2" }.x en van de geüpgradede RustCrypto-crates.) Continue integratie (CI) toetst deze crate afzonderlijk — tests en <c6/> tegen zijn lockfile. De licentieboom van rmcp is schoon (Apache-2.0/MIT/BSD), dus anders dan de kruisvalidatiecrate <c7/>, die hij verder nabootst, gaat de afsplitsing niet om licenties.
 
 seg-b873b39a4921 = De { "93" } ingebouwde scenariosoorten met beschrijvingen + vereiste/optionele velden — zodat de agent een geldig scenario kan opstellen.
+
+# attr:alt
+seg-b41be8bf8792 = Eén open engine in het midden, met de MCP-server als een van zijn oppervlakken naast de opdrachtregel, de Rust-bibliotheek, Python, WebAssembly en Kshana Studio, de Docker-image en de JetBrains-plug-in; elk oppervlak draait dezelfde engine

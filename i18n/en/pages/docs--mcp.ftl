@@ -19,7 +19,7 @@ seg-ef90bf1e0b51 = <c1/> is a <a1>Model Context Protocol</a1> (MCP) server for <
 seg-1fddef4e9a49 = The maths Kshana is validated for is exactly where a language model guesses badly: SGP4 (Simplified General Perturbations { "4" }) orbit propagation, reference frames of the IAU (International Astronomical Union), Allan deviations, GNSS (Global Navigation Satellite System) availability and DOP (dilution of precision), ARAIM (advanced receiver autonomous integrity monitoring) protection levels, GNSS and INS (inertial navigation system) fusion, and quantum-sensor models. Ask a question; the assistant runs a real scenario and gets figures of merit with their provenance and their VALIDATED or MODELLED label.
 
 # attr:alt
-seg-d51681f30e8f = One open engine at the centre, with the MCP server as one of its surfaces beside the command line, the Rust library, Python, WebAssembly and Kshana Studio, the Docker image and the JetBrains plugin; every surface runs the same engine, and Kshana Pro depends on it without forking it
+seg-b41be8bf8792 = One open engine at the centre, with the MCP server as one of its surfaces beside the command line, the Rust library, Python, WebAssembly and Kshana Studio, the Docker image and the JetBrains plugin; every surface runs the same engine
 
 # text
 seg-2a56e1f52830 = Tools

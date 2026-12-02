@@ -400,7 +400,7 @@ seg-bbb48f202e5a = The fleet report is plain HTTP; across a network put a TLS tu
 seg-76893b7381f3 = A source blocked on a device read stops only with the process.
 
 # text
-seg-d7ae0ccebe92 = One Station is open. Managing several from one place (fleet management) is part of Kshana Pro.
+seg-dd13bccbe721 = One Station is open. Managing several from one place (fleet management) is not part of this repository.
 
 # text
 seg-874f46a80c8b = <s1>Previous</s1>Receiver protocols read

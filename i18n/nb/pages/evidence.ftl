@@ -2240,10 +2240,6 @@ seg-1d45f4717196 = Fra arkivet
 
 seg-b366150de755 = Be om en studie
 
-seg-ac7e1a5e344a = Pro
-
-seg-6d3d0f8c9b7c = Be om en Pro-evaluering
-
 seg-8f101c803442 = Hver funksjon bærer <s1>sin evidens.</s1>
 
 seg-4f6445e5dd61 = Verifikasjonsmatrise <b>v{ $version }</b>
@@ -2259,8 +2255,6 @@ seg-8a1cef0b9561 = Validert: en uavhengig ekstern referanse er enig
 seg-d5c32303297d = Les registeret
 
 seg-f6112ab2dfdf = Registeret, resultatene, reproduserbarhetsstempelet og testene bak dem finnes alle i den åpne motoren.
-
-seg-69df15091cab = Pakker evidensen i en revisjonsklar, reproduserbar bevispakke for et gjennomgangsorgan. <a1>Se nedenfor</a1>
 
 seg-9906d9824f3e = Svarer på ditt eget spørsmål med de samme etikettene, ikke en sertifisering. <a1>Se nedenfor</a1>
 
@@ -3174,8 +3168,6 @@ seg-7091847e1c77 = En publisert modell eller et dokumentert modelleringsvalg, in
 
 seg-1d17589ad647 = Konstruksjon av romfartøyplattform, navigasjonsnyttelast og antennemaskinvare, maskinvare for kvantenyttelast og produktsikring av flygemaskinvare. Kshana hevder ingen av dem; en partner eier dem.
 
-seg-5af3d58e83fa = <b>Med Pro:</b> et <b>oppdragsdossier</b> kontrollerer hvert krav mot virkelige kjøringer og beholder disse etikettene i sin verifikasjonsmatrise: et krav som er oppfylt på et MODELLED- eller PARTNER-grunnlag, blir flagget. <a1>Se et virkelig dossier</a1>
-
 seg-400016e22379 = Valideringsregister
 
 seg-20ec758fe328 = Hver rad navngir sitt krav, sin status og modulen som implementerer det. Åpne en rad for å se dens referanse og tester, eller velg et domene for å snevre inn.
@@ -3670,8 +3662,6 @@ seg-457a0bba7c77 = <s1>tests/receiver_trust_machines.rs (rtklib_pos_runs_as_a_re
 
 seg-17ab1aee875b = Generert fra motorens verifikasjonsmatrise og festet av en test. Bla i listen, eller åpne en rad for å se funksjonen, den uavhengige referansen og testene. Hele tabellen, med alle kolonner samtidig, finnes i dokumentasjonen: <a1>Funksjonsreferanse</a1>.
 
-seg-41da0459d87a = Trenger du dette registeret som en reproduserbar bevispakke på revisjonsnivå for et gjennomgangsorgan? <a1>Kshana Pro pakker det</a1>.
-
 seg-72a49f4a8a52 = Reproduserbar som standard
 
 seg-fa37e615f55e = Kjør den på nytt. Få de samme tallene.
@@ -3717,16 +3707,6 @@ seg-48fb720acd5b = Snakker formatene du allerede leverer.
 seg-4f2bf101ab05 = { "18" } standarder og formater som motoren implementerer. Et grønt merke betyr at den er kontrollert mot virkelige data, et publisert eksempel eller en uavhengig referanseimplementering.
 
 seg-4dbf9694677e = Når en gjennomgang trenger mer
-
-seg-481e625b04be = Samme evidens, pakket eller gjort for deg.
-
-seg-d2c76b1353a9 = Motoren og alt ovenfor forblir gratis. To betalte veier bygger på dem, under kontrakt.
-
-seg-1e1e6d431868 = Kshana Pro: et oppdragsdossier og en bevispakke
-
-seg-20582558a93f = Kshana Pro pakker evidensen et gjennomgangs- eller innkjøpsorgan ber om, reproduserbart. Det bygger på dette registeret, der hver funksjon navngir sin uavhengige referanse og sin test, og på stempelet hvert resultat bærer. Med én kommando kontrollerer et oppdragsdossier hvert krav mot virkelige kjøringer og skriver en verifikasjonsmatrise med åpne punkter og en PDF (Portable Document Format).
-
-seg-1c8effb9400a = Se et virkelig dossier
 
 seg-c24f4ecd4d42 = En skreddersydd studie: spørsmålet ditt, besvart
 
@@ -4125,3 +4105,21 @@ seg-c321a2dafd3e = Alle { "412" }
 seg-bc4726a0baf1 = Modellert { "232" }
 
 seg-40e80b22723c = Valideringsregister, { "412" } rader, kan rulles
+
+# text
+seg-4915d6a4e775 = Partnerskap
+
+# text
+seg-44895841a3fe = Foreslå et partnerskap
+
+# text
+seg-d1397785f2cd = Samme evidens, gjort for deg eller ført videre sammen.
+
+# text
+seg-d054810dd301 = Motoren og alt ovenfor forblir gratis. To veier bygger på dem, og hver begynner med en melding.
+
+# text
+seg-8f03d481b909 = Et partnerskap: en uavhengig referanse registeret ikke har
+
+# text
+seg-fb7eb4fc290a = Forskningspartnere bringer en uavhengig referanse som kan flytte en MODELLED rad mot VALIDATED, eller et scenario motoren bør dekke. Maskinvarepartnere eier radene merket PARTNER; Kshana har ingen uavhengig referanse for dem.

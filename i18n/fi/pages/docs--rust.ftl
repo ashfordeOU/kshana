@@ -51,18 +51,12 @@ seg-e21e9bb02d00 = <b>Kampanjat</b>: ketjutettu tehtävä, pyyhkäisy tai Monte 
 # text
 seg-ba5057da54e4 = <b>Raportit, animaatio ja viennit</b>: jokainen luku yksikköineen ja tunnisteineen; ajon animoitu piirros; SP3- (Standard Product { "3" }), CCSDS:n (Consultative Committee for Space Data Systems) rataviestit sekä CZML- (Cesium Language), KML- (Keyhole Markup Language), GeoJSON-, STK- (Systems Tool Kit) ja SigMF-tiedostot (Signal Metadata Format).
 
-# attr:alt
-seg-6b43a8c3031e = Yksi avoin moottori keskellä, kshana { $version }, tyypitetyllä lähetyksellä { "75" } lajiin; sen ympärillä komentorivi, Rust-kirjasto, Python, WebAssembly ja Kshana Studio, MCP-palvelin, Docker-image ja JetBrains-liitännäinen; sen alla Kshana Pro, suljettu kerros, joka riippuu avoimesta moottorista eikä koskaan haarauta sitä
-
 # text
 # c1: kshana-mcp
 seg-ea6f46d62e7b = Sama skenaariotiedosto antaa samat tavut jokaisella pinnalla. MCP on Model Context Protocol: <a1><c1/></a1> antaa tekoälyavustajan (AI) ajaa moottoria.
 
 # text
 seg-f51b0a8cd30e = Kuusi arXiv-artikkelia perustuu avoimeen moottoriin, kukin komentoineen: <a1>arXiv:{ "2606.22054" }</a1> (häiriöilmaisimien optimismikuilu), <a2>arXiv:{ "2606.24210" }</a2> (ehdollinen ajoituksen suojaustaso), <a3>arXiv:{ "2607.05415" }</a3> (kuinka vakaa PNT-kestävyyspistemäärä on), <a4>arXiv:{ "2607.02566" }</a4> (Kuun pinta-aseman havaittavuus pitkän kantaman interferometrialla), <a5>arXiv:{ "2607.06212" }</a5> (Kuun etelänapaisen alueen geometria ja pintamajakat) ja <a6>arXiv:{ "2610.23871" }</a6> (kuunläheinen navigointi havaittavuusongelmana: kaaren pituus, Gramin matriisin ehtoluku ja Dopplerin vipuvarsi). Ks. <a7>Tutkimus</a7>.
-
-# text
-seg-dad7832bf2d2 = Koko moottori on vapaa AGPL-3.0-lisenssillä. Kshana Pro, suljettu kerros, joka riippuu avoimesta moottorista eikä koskaan haarauta sitä, sekä räätälöidyt tutkimukset ovat saatavilla sopimuksella Ashforde® OÜ:ltä: <a1>contact@ashforde.org</a1>. Hintoja ei ole; ks. <a2>docs/PRO.md</a2>.
 
 # text
 seg-d217f23af0c2 = Lue lisää
@@ -197,3 +191,9 @@ seg-fd6daa52df11 = { "176" } / { "412" } kyvykkyydestä validoitu riippumattomia
 seg-4a3ebec6d011 = <b>{ "176" } / { "412" }</b> kyvykkyydestä validoitu riippumattomia ulkoisia oraakkeleita vasten; { "232" } rehellisesti merkitty mallinnetuksi, { "4" } kumppanin omistamaa. Jokaisella kyvykkyydellä on yksi nimike koneellisesti tarkistetussa kirjanpidossa: VALIDATED (riippumaton ulkoinen oraakkeli on samaa mieltä: todellinen data, riippumaton toteutus tai julkaistut viitevektorit), MODELLED (sisäisesti johdonmukainen, ja se sanotaan ääneen) tai PARTNER (laitteistokumppani omistaa sen). Tarkistuksiin kuuluvat muun muassa kaikki { "666" } SGP4-vektoria (Simplified General Perturbations { "4" }) julkaisusta AIAA (American Institute of Aeronautics and Astronautics) 2006-6753 tarkkuudella { "4.12" } mm sekä Cowell-voimamalli tarkkuudella { "0.08" } m Orekit { "12.2" }:aa vasten.
 
 seg-d69651a71fbe = Miten kyvykkyys ansaitsee nimikkeensä: kyvykkyys, oraakkeli, testi, kirjanpidon nimike. Varmennustila kaikissa { "412" } kyvykkyydessä: { "176" } validoitua, { "232" } mallinnettua, { "4" } kumppanin omistamaa
+
+# attr:alt
+seg-297f274cff37 = Yksi avoin moottori keskellä, kshana { $version }, tyypitetyllä jakelulla { "75" } lajin yli; sen ympärillä komentorivi, Rust-kirjasto, Python, WebAssembly ja Kshana Studio, MCP-palvelin, Docker-kuva ja JetBrains-liitännäinen
+
+# text
+seg-2a0c0ee20fdb = Koko moottori on ilmainen AGPL-3.0-lisenssillä. Kun ohjelma tarvitsee enemmän kuin avoimen moottorin, on kaksi reittiä, ja kumpikin alkaa viestillä Ashforde® OÜ:lle (<a1>contact@ashforde.org</a1>): räätälöity tutkimus, eli järjestelmäsi MODELLED PNT-kestävyystutkimus, joka tehdään puolestasi avoimella moottorilla, tai kumppanuus, eli yhteistyö datan, laitteiston tai tutkimuksen parissa, jonka avoin moottori voi tarkistaa. Hintoja ei ole; katso <a2>Työskentele kanssamme</a2>.

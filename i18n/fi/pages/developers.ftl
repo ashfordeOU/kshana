@@ -788,8 +788,6 @@ seg-65bab13d3eb4 = Avaa JetBrains Marketplacessa
 
 seg-8b49f6477e8f = Avoin ydin
 
-seg-3a199156b86e = Jokainen tämän sivun pinta on ilmaista avointa ydintä, lisenssinä AGPL-3.0 tai kaupallinen lisenssi suljettua integraatiota varten. Tarvitsetko sen integroituna työkaluketjuusi tai tutkimuksen tehtynä puolestasi? <a1>Räätälöity tutkimus</a1>. Todistepaketit ja kalibroidut mallit: <a2>Kshana Pro</a2>.
-
 seg-c9844e6afd41 = Aja benchmark
 
 seg-bd7b70852d88 = Aja benchmark.
@@ -803,3 +801,6 @@ seg-56bf1281e330 = Tallennettu istunto kshana-mcp-palvelimen kanssa (Model Conte
 seg-19751efb1461 = <b>{ "53" } työkalua</b> julkisen Kshana-rajapinnan (application programming interface) päällä, virallisessa MCP-rekisterissä nimellä <c1/>. Kiertoratavientit: SP3 (Standard Product { "3" }) sekä CCSDS (Consultative Committee for Space Data Systems) OMM ja OEM (kiertoradan keskielementti- ja efemeridiviestit, TEME: True Equator, Mean Equinox -koordinaatisto). Rekisteröi se kohdassa <b>Tekoälyavustaja (MCP-palvelin)</b> tai <b>Docker-image</b>. <a1>MCP-palvelimen dokumentaatio</a1>
 
 seg-1b9e5d8ce426 = { "53" } työkalua, joita tekoälyavustaja voi kutsua, kukin ohut kääre julkisen API:n päällä
+
+# text
+seg-df11763708b5 = Kaikki tämän sivun pinnat kuuluvat ilmaiseen avoimeen ytimeen, AGPL-3.0-lisenssillä tai kaupallisella lisenssillä suljettuun integrointiin. Tarvitsetko sen integroituna työkaluketjuusi tai tutkimuksen tehtynä puolestasi? <a1>Räätälöity tutkimus</a1>. Onko dataa, laitteistoa tai tutkimusta, jonka voimme tarkistaa yhdessä? <a2>Kumppanuus</a2>.

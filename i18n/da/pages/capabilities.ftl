@@ -96,8 +96,6 @@ seg-ea7fba14ee58 = Gratis kerne
 
 seg-b3f3fc0fd6ff = Alt, hvad denne side viser: hver scenarietype, scenariefil, hvert bånd, ur og legeme kører i den åbne motor under AGPL-3.0 (GNU Affero General Public License, version { "3" }), uden funktionsspærring.
 
-seg-311e7a7d55dc = Markeret, hvor den bygger på en funktion: designoptimeringen, usikkerhed og følsomhed, missionsdossieret, kalibrerede urtvillinger og rangerede trade studies. <a1>Hvad Pro tilføjer</a1>
-
 seg-a613a7447e3f = Skræddersyet undersøgelse
 
 seg-3e6b00d51b99 = Når det skal gøres for dig: sensormodeller kalibreret til din hardware eller en modelleret robusthedsundersøgelse. <a1>Anmod om en undersøgelse</a1>
@@ -468,8 +466,6 @@ seg-982938fe53bc = Ultrastabil/optisk oscillatorklasse om bord, hvid FM sigma_y(
 
 seg-2adc3374e996 = Hvert model-id og dets proveniens læses fra scenariefilerne.
 
-seg-0aa1e4562dac = Kshana Pro kalibrerer en <b>digital urtvilling</b> efter din enheds offentliggjorte Allan-budget, bygget på typen <c1/> og klasserne ovenfor. <a1>Hvad Pro tilføjer</a1>
-
 seg-0d9353d25bc6 = GNSS tabt. Hvor er hvert ur efter <s1>{ "10" } min</s1>?
 
 seg-55768eaf7218 = Tid siden GNSS gik tabt
@@ -556,8 +552,6 @@ seg-91e8a9dca129 = Forbedret Synchronous Ethernet-udstyrsur (eEEC), låst tilsta
 
 seg-f6f1b242019f = Begge tabeller læses fra <c1/>; typen <c2/> kontrollerer et ur mod en hvilken som helst maske.
 
-seg-b291c1ae1f5c = Kshana Pro kalibrerer en digital urtvilling efter en enheds offentliggjorte Allan-budget og kontrollerer den med den åbne motors estimator for Allan-deviation; en tvilling af din egen enhed bygges under kontrakt. <a1>Hvad Pro tilføjer</a1>
-
 seg-f65bf4f57e2f = Holdover til telekommunikation: MTIE og TDEV for en Microchip 8040C, standardydelse <c1/>
 
 seg-a13eab564243 = MTIE
@@ -631,8 +625,6 @@ seg-1e21e701259e = Konstellationsdesigns
 seg-aa924d59476b = Kortmål
 
 seg-59a109b36eea = T+{ "00" }:{ "00" }
-
-seg-e5f00e27b617 = <b>Med Pro:</b> designoptimeringen returnerer <b>Pareto-fronten</b> for et helt konstellationsdesignrum omkring Jorden, Månen eller Mars, hvert frontdesign skrevet ud som en almindelig scenariefil, og en <b>rangeret trade study</b> sammenligner arkitekturer på et kvalitetsmål. <a1>Se en rigtig front</a1>
 
 seg-2d6cfb3452e3 = Solsystemet · solar-system-typen
 
@@ -827,8 +819,6 @@ seg-19706b999108 = én årsag, mange medlemmer
 seg-ff2823b929b3 = Hændelser i den kædede kørsel
 
 seg-17c200a01fea = Kshana Studio afspiller hver kampagne i din browser; kommandoen og scenariefilen gengiver hver kørsel, og den kædede kørsels egen rapport er offentliggjort.
-
-seg-dd2809ea9a6a = <b>Med Pro:</b> angivne usikkerheder på inputtene giver <b>konfidensbånd</b>, sandsynligheden for at overholde en grænse og en rangering af de input, der driver resultatet, over tusindvis af kørsler, der kan stoppes og genoptages. <a1>Se et rigtigt bånd</a1>
 
 seg-2b2aa3298f26 = Gør det til dit eget · Kshana Studio
 
@@ -1536,21 +1526,7 @@ seg-16cf26093bf0 = <c1/><a1>quantum-pnt-demonstrator.suite</a1>
 
 seg-6cb4a75cb2f0 = Intet matcher det filter.
 
-seg-ec1a22002e13 = <b>Pro: kalibreret urtvilling</b> bygger på <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>, <c7/>. <a1>Se, hvad den tilføjer</a1>
-
-seg-cc88295c3e2e = <b>Pro: rangeret trade-studie</b> bygger på <c1/>, <c2/>, <c3/>, <c4/>, <c5/>, <c6/>. <a1>Se, hvad den tilføjer</a1>
-
 seg-62942b0a2127 = <b>Brugerdefineret studie</b> bygger på <c1/>. <a1>Se, hvad den tilføjer</a1>
-
-seg-8cec53de04c5 = <b>Pro: udformningsoptimering</b> bygger på <c1/>. <a1>Se, hvad den tilføjer</a1>
-
-seg-4bdca619acb5 = <b>Pro: usikkerhed og følsomhed</b> bygger på <c1/>, <c2/>. <a1>Se, hvad den tilføjer</a1>
-
-seg-35d8381e7605 = <b>Pro: missionsdossier</b> bygger på <c1/>, <c2/>, <c3/>, <c4/>, <c5/>. <a1>Se, hvad den tilføjer</a1>
-
-seg-08d3c155a74d = <b>Pro: kampagneovervågning</b> bygger på <c1/>. <a1>Se, hvad den tilføjer</a1>
-
-seg-ff9c1f190eb6 = <b>Pro: sameksistens i spektret</b> bygger på <c1/>, <c2/>. <a1>Se, hvad den tilføjer</a1>
 
 seg-219302489147 = Typen har validerede registerrækker
 

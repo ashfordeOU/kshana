@@ -274,24 +274,6 @@ seg-b366150de755 = Zamów badanie
 
 seg-12f050093898 = Dlaczego potrzebuje go każdy
 
-seg-d997b6a5a416 = Dlaczego Pro, jeszcze więcej
-
-seg-4ff013b472ff = Który projekt wybrać do lotu?
-
-seg-f4eb65b9b27a = Księżycowa konstelacja nawigacyjna: najmniej satelitów wobec dostępności, cały Księżyc: uruchomiono { "608" } projektów, front Pareto z { "12" } projektów
-
-seg-c8ce2e4a6687 = Jak bardzo jesteśmy pewni i co napędza wynik?
-
-seg-049c503c23db = Holdover zegara przy niepewnym poziomie szumu: od 5. do 95. percentyla z { "2,000" } przebiegów wobec limitu { "20" } ns
-
-seg-3dd37275b448 = Czy misja spełnia swoje wymagania i czy możemy to przekazać?
-
-seg-7fbde256debf = niespełnione
-
-seg-f6ccb7a322b3 = otwarte pozycje
-
-seg-6d3d0f8c9b7c = Poproś o ocenę Pro
-
 seg-813d6d41b891 = Skopiuj polecenie, które to odtwarza
 
 seg-a0ef302e2458 = Skopiuj polecenie
@@ -329,8 +311,6 @@ seg-8b095f7254ed = Kopiuj polecenie instalacji: cargo install kshana
 seg-f0e9de10d9ef = cargo install kshana<s1>Kopiuj</s1>
 
 seg-ec3957c0f5f1 = Naciśnij <c1/>, aby przeszukać strony, scenariusze i dokumentację
-
-seg-a92f77bd42cb = <s1>Kshana Pro</s1><c1/><s2>Ten sam silnik, wzmocniony: { "608" } projektów, jeden front Pareto</s2>
 
 seg-b807a8887172 = Telemetria odtworzona z łańcuchowego przebiegu kampanii
 
@@ -642,12 +622,6 @@ seg-548449af47a8 = margines ochronny { "50" } ns
 
 seg-21e942dadf02 = Legenda konstelacji
 
-seg-09d18cf767a7 = Otwarty rdzeń, Kshana Pro, badanie na zamówienie
-
-seg-302606971c35 = Za darmo dla wszystkich. Pro, gdy odpowiedź musi wytrzymać przegląd.
-
-seg-27c12083529b = Kshana Pro to zastrzeżona nakładka, która zależy od otwartego rdzenia i nigdy go nie rozwidla, dostępna na podstawie umowy. Żadnych cen na stronie internetowej: każda płatna ścieżka zaczyna się od wiadomości na adres <a1>contact@ashforde.org</a1>.
-
 seg-43ceda17e71c = Otwarty rdzeń · za darmo · AGPL-3.0
 
 seg-0230217b1110 = Każdy, kto bierze położenie lub czas z GNSS, jest narażony: zagłuszanie, spoofing i utrata sygnału dotykają jednakowo pojazdów, sieci, systemów energetycznych i statków kosmicznych.
@@ -656,43 +630,9 @@ seg-0af87a1caff4 = Ten sam rdzeń na licencji komercyjnej, do integracji zamkni�
 
 seg-f6406933eb77 = Zainstaluj silnik
 
-seg-6a74a165bfd0 = Kshana Pro · na podstawie umowy
-
-seg-298532756f74 = Front Pareto przestrzeni projektowej, z każdym projektem z frontu jako scenariuszem, który darmowy silnik uruchamia ponownie.
-
-seg-a699256db841 = Niepewność i czułość na tysiącach przebiegów.
-
-seg-665005551d84 = Dossier misji jednym poleceniem z macierzą weryfikacji i plikiem PDF (Portable Document Format).
-
-seg-455cb5040f80 = Pakiety dowodowe klasy audytowej i odtwarzalne; cyfrowe bliźniaki zegarów skalibrowane do opublikowanego budżetu Allana urządzenia; studia kompromisów architektur uszeregowane według wskaźnika jakości; narzędzia inżynierii systemów opartej na modelach (MBSE) i programowe.
-
-seg-3e30593288a1 = Co obejmuje Pro
-
 seg-be42106ce1bc = Badanie na zamówienie · wykonane za zamawiającego
 
 seg-254836cd23af = Badanie na zamówienie: odpowiedź, a nie narzędzie
-
-seg-fb87be7dc462 = Badanie odporności PNT danego systemu, obliczone na podstawie modelu, na przykład audyt luki optymizmu. Nie jest to certyfikacja.
-
-seg-b9d62e7772a7 = Modele czujników i odporności skalibrowane do sprzętu zamawiającego.
-
-seg-57320238c0f4 = Prace objęte kontrolą eksportu, prowadzone w ramach odpowiedniego poświadczenia bezpieczeństwa i NDA (umowa o zachowaniu poufności).
-
-seg-e36049d768ce = Integracja, szkolenia i doradztwo.
-
-seg-3303866fbf99 = Ten sam silnik, wzmocniony: rzeczywiste wyniki Kshana Pro
-
-seg-f5513a1750f1 = <a1><s1><c1/>Optymalizator projektu</s1></a1>
-
-seg-2bbc6243b4b1 = <b>{ "608" } projektów</b>, wszystkie uruchomione: front Pareto i jego punkt przegięcia
-
-seg-56e344605a3d = <a1><s1><c1/>Niepewność i czułość</s1></a1>
-
-seg-a0b3c138f981 = <b>{ "2,000" } przebiegów</b>: pasmo ufności wobec limitu
-
-seg-6de95aaa8ba4 = <a1><s1><c1/>Dossier misji</s1></a1>
-
-seg-905e5eef45e5 = <b>{ "12" } wymagań</b> sprawdzonych na rzeczywistych przebiegach, 21-stronicowy PDF (Portable Document Format)
 
 seg-7d9ee2bfbb90 = Sprawdź, gdzie załamuje się synchronizacja czasu, zanim to nastąpi.
 
@@ -725,3 +665,40 @@ seg-98ebce268546 = <b>Orbity:</b> silnik v{ $version }, kompilacja <c1/> · <c2/
 seg-bb2975f5a7dd = Silnik v{ $version }, kompilacja <c1/> · <c2/> · ziarno (seed) { "20260928" }
 
 seg-ee04b167d80a = { "176" } z { "412" } możliwości zgadza się z niezależnymi wyroczniami zewnętrznymi; pozostałe są jawnie oznaczone jako obliczone na podstawie modelu.
+
+# text
+seg-44895841a3fe = Zaproponuj partnerstwo
+
+# text
+seg-e1095e1f9918 = Studium odporności PNT Twojego systemu, zagrożenia i misji klasy MODELLED, wykonane otwartym silnikiem. To nie jest certyfikacja.
+
+# text
+seg-f8a37c41d75f = Za darmo, studium na zamówienie, partnerstwo
+
+# text
+seg-7a7e3df52706 = Za darmo dla wszystkich. Wystarczy wiadomość, gdy potrzebujesz więcej.
+
+# text
+seg-a3411a9e70ca = Cały silnik jest darmowy. Gdy program potrzebuje czegoś więcej niż otwarty silnik, są dwie drogi i każda zaczyna się od wiadomości na <a1>contact@ashforde.org</a1>. Nie ma tu cen.
+
+# text
+seg-3af50393650c = Pliki scenariuszy, wyniki i pisemny raport.
+
+# text
+seg-47adcc97837f = Każdą wartość można ponownie uruchomić z otrzymanych plików.
+
+# text
+seg-50f3ab917561 = Partnerstwo · porozumienie
+
+# text
+seg-5fe89852f384 = Partnerstwo: praca, którą otwarty silnik może sprawdzić
+
+# text
+# c1: kshana partner check
+seg-f49cc9fd3345 = Partnerzy danych udostępniają nagrania lub pomiary; <c1/> sprawdza format i niczego nie ocenia.
+
+# text
+seg-de4600015bea = Partnerzy sprzętowi są właścicielami możliwości oznaczonych PARTNER w macierzy weryfikacji.
+
+# text
+seg-2ab85829a00f = Partnerzy badawczy wnoszą niezależną wyrocznię, która może przesunąć wiersz MODELLED w stronę VALIDATED, albo scenariusz, który silnik powinien obejmować.

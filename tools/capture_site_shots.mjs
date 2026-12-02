@@ -5,7 +5,7 @@
 //
 // Three views of the site as it ships in web/: the Home hero (the mission console and the
 // name line), Evidence "Published research" (the arXiv papers built on the engine) and
-// Editions "Same engine, amplified" (what Kshana Pro adds). Each shot is the top of that page
+// Work with us (free, custom study, partnership). Each shot is the top of that page
 // section at a 1440 px wide window, at twice the CSS pixel size, with motion reduced so the
 // picture is the resting state. Nothing is drawn or edited here. tools/readme_shots.py turns
 // the PNG files into the README's strip (docs/assets/readme/site/).
@@ -34,7 +34,7 @@ mkdirSync(out, { recursive: true });
 const SHOTS = [
   { name: "home", page: "index.html", section: "#top", maxHeight: 820 },
   { name: "research", page: "evidence.html", section: "#cite", maxHeight: 820 },
-  { name: "editions", page: "editions.html", section: "#pro", maxHeight: 820 },
+  { name: "editions", page: "editions.html", section: "#editions", maxHeight: 820 },
 ];
 const VIEWPORT = { width: 1440, height: 1000 };
 const SCALE = 2;

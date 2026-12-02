@@ -332,8 +332,6 @@ seg-6499faeb5966 = Stav brány kvality SonarQube Cloud
 
 seg-ca94ec23de8d = <a1><s1>Licence: AGPL-3.0-only</s1></a1> <br/> <a2><s2>DOI 10.5281/zenodo.20528627, koncepční záznam Zenodo každého vydání</s2></a2>
 
-seg-51c45cd1350f = Komerční licence je k dispozici od Ashforde® OÜ, viz Edice
-
 seg-a3d12dac7f28 = kshana na crates.io, aktuální publikovaná verze
 
 seg-d17b70e21038 = kshana na PyPI, aktuální publikovaná verze
@@ -355,8 +353,6 @@ seg-a8a63025f686 = <a1>Jak běh funguje</a1>, <a2>Mise</a2>
 seg-c2064e375612 = <a1>Důkazy</a1>: registr, <a2>domény schopností</a2>
 
 seg-23e2c8d83f87 = <a1>Instalace</a1>, <a2>Architektura</a2> (a <a3>diagramy</a3>), <a4>asistent AI</a4>
-
-seg-aef054bb3ad9 = <a1>Edice</a1>, <a2>Výzkum</a2>, <a3>Citovat</a3>, <a4>Licence</a4>
 
 seg-371775dc255d = <a1>Reference</a1>: použití, formát scénáře, výstup, struktura repozitáře, FAQ, řešení potíží, verzování, plán vývoje, přispívání, dokumentace
 
@@ -543,8 +539,6 @@ seg-48e01a0f5cb8 = Úvodní obrazovka Jednoduchého pohledu a Pokročilý pohled
 seg-6d955a8881fd = Zdroj Studia a poznámky k jeho sestavení jsou v <a1><c1/></a1>.
 
 seg-655d43f8ee92 = Web
-
-seg-8a4b804467d2 = Zbytek <a1>kshana.dev</a1> je sestaven z vlastních souborů tohoto repozitáře a běhů enginu: mise, schopnosti, registr důkazů, publikovaný výzkum a edice.
 
 seg-921d30a36374 = jak rušička obsadí pásmo L GNSS, pásmo po pásmu, sekundu po sekundě
 
@@ -1170,8 +1164,6 @@ seg-58ea673e61fc = Kromě <c1/> modul zpřístupňuje <c2/> (JSON, SVG a jednoř
 
 seg-f589eb87e902 = Balíček npm je celý engine zkompilovaný do WebAssembly. V Node.js předejte binární soubor funkci <c1/>; v prohlížeči jej stáhne <c2/> (viz <a1><c3/></a1>).
 
-seg-7488a0b0a215 = Uprostřed stojí jeden otevřený engine a každá plocha jej spouští: příkazová řádka, knihovna v Rustu, Python, WebAssembly a { -brand } Studio, server MCP, obraz Dockeru a plugin pro JetBrains. Tentýž soubor scénáře dává na každé z nich tytéž bajty. { -brand } Pro stojí nad tím jako samostatná nadstavba, která na enginu závisí a nikdy jej nevětví.
-
 seg-9ac1f9e2d1b1 = Uvnitř enginu: doménové vrstvy a verifikační registr (ledger)
 
 seg-4e894b853889 = <b>Jeden engine, mnoho vstupních bodů.</b> Jediné jádro v Rustu (<c1/>) spouští každý scénář a je dostupné přes CLI, rozšíření pro Python, modul WebAssembly v prohlížeči, <b>server MCP</b> pro agenty AI a <b>plugin pro IDE JetBrains</b> — vše směřuje do jednoho rozdělovače <c2/>. Uvnitř se balíčky senzorů připojují ke společnému rozhraní chybových modelů; vedle nich stojí <b>vrstva referenčních soustav</b> (precese–nutace IAU 2006/2000A a redukce GCRS↔ITRS založená na CIO), <b>astrodynamická/numerická vrstva</b> (analytický SGP4/SDP4 <b>i</b> numerický propagátor Cowell s modelem sil EGM2008/poruch, návrhem manévrů a určováním oběžné dráhy), <b>vrstva integrity/GNSS</b> (RAIM/ARAIM, SBAS, měřicí doména, rušení, cislunární), <b>vrstva fúze / alt-PNT</b> (odhadovače GNSS/INS a mapové korelátory gravitace/terénu/magnetismu), <b>vrstva hlubokého vesmíru a Měsíce</b> (radiometrické PNT pro Mars a lunární sada PNT, s úrovní důkazů každé části v matici — čas LTC, VLBI, společné OD + hodiny, realizace soustavy, objem služby, diferenciální PNT, interoperabilita), <b>vrstva analýzy misí</b> (rozpočty startu / návratu / pokrytí / zaměřování / přeletu / spojů a prostředí kosmického počasí) a otevřená <b>vrstva studií odolnosti a strojového učení</b> (hodnocení odolnosti RPCF, optimistická mezera RF poruch a kvantově podporovaný demonstrátor PNT), jejíž reprodukovatelné artefakty stojí na ověřených jádrech.
@@ -1320,17 +1312,7 @@ seg-d95bbb38e253 = LunaNet Augmented Forward Signal ověřený proti LNIS V5 AD1
 
 seg-d958c43ba8c1 = Podepsaný laboratorní okružní balíček: scénář, dokument <c1/>, záznam přijímače a skóre spojené hashi
 
-seg-22377c58ecb2 = Celý engine je zdarma. { -brand } Pro a studie na míru jsou pro programy, které potřebují víc, a každá placená cesta začíná zprávou: nejsou zde žádné ceny.
-
 seg-a91762c0aabe = Zdarma
-
-seg-af56c940e13a = proprietární nadstavba nad stejným enginem, na základě smlouvy
-
-seg-cd381d248ffb = studie odolnosti PNT vašeho systému typu MODELLED, zpracovaná za vás
-
-seg-c25a3f546887 = AGPL-3.0 (GNU Affero General Public License, verze { "3" }) nebo komerční licence
-
-seg-985c916fc71f = proprietární
 
 seg-3efb1ab7f428 = smlouva
 
@@ -1338,55 +1320,7 @@ seg-dddd771482a1 = Jak začít
 
 seg-27546f4004b9 = <a1>nainstalujte</a1> nebo otevřete <a2>kshana.dev</a2>
 
-seg-ed09a7073af5 = požádejte o evaluaci Pro
-
 seg-68340a1233ff = požádejte o studii
-
-seg-fedf4c64c70b = Co je Pro, slovy <a1><c1/></a1>:
-
-seg-8e45f6fbb075 = <b>Striktní nadmnožina otevřeného { -brand }.</b> Pro závisí na otevřeném enginu jako na knihovně a nikdy jej nevětví. Každý otevřený druh scénáře běží v Pro beze změny a otevřený scénář běží v Pro bez jakékoli licence.
-
-seg-feece95f1d76 = <b>Žádná nová fyzika.</b> Pro nepřidává žádný fyzikální model a žádný nemění. Každé číslo z Pro pochází z běhů otevřeného enginu, takže údaj z Pro je tak důvěryhodný, jako druh otevřeného scénáře, z něhož pochází, a nikdy důvěryhodnější.
-
-seg-0aca4bbd4ed5 = Pro odpovídá na další otázky programu: který návrh létat (optimalizátor návrhu a jeho Paretova fronta), jak jistá je odpověď (nejistota a citlivost) a zda mise splňuje své požadavky (dossier mise, trasovatelnost požadavků, obchodní studie, kontrola regrese scénářů, digitální dvojčata hodin, dossier studie a služba v místní infrastruktuře). Také sleduje kampaň ukazatelů a shodí pipeline, když se některý zhorší, testuje kandidátní plány signálů proti otevřeným družicovým navigačním signálům v obou směrech (koexistence spektra) a řadí studie do fronty ve službě úloh v místní infrastruktuře s hashově řetězeným registrem (ledger) dodávek. Každá z těchto funkcí je popsána, včetně toho, co vytváří a co nedělá, v <a1><c1/></a1>. Nic, co Pro vytvoří, není certifikace, a ani studie na míru není certifikace.
-
-seg-bc8a7901a490 = Co { -brand } Pro čte z otevřeného enginu a podpora od Ashforde® OÜ
-
-seg-9a0afa43f0ea = <b>Na čem { -brand } Pro stojí.</b> Každá část Pro pracuje z otevřeného enginu a nechává jej beze změny:
-
-seg-d128e5855929 = <b>Optimalizátor návrhu, studie nejistoty a dossier mise</b> spouštějí scénáře otevřeného enginu přes veřejné rozhraní enginu a každé číslo počítají z výsledků běhů. Každý výstup si ponechává úroveň VALIDATED, MODELLED nebo PARTNER, kterou otevřený engine dal každému údaji, nikdy vyšší.
-
-seg-8f709ba56eba = <b>Digitální dvojčata hodin</b> používají model hodin otevřeného enginu a jeho odhadovač Allanovy odchylky: dvojče se kalibruje podle publikovaného Allanova rozpočtu zařízení a poté se zkontroluje odhadem Allanovy odchylky dvojčete otevřeným odhadovačem.
-
-seg-8e962b95a07a = <b>Obchodní studie</b> spouštějí každou architektonickou variantu jako scénář otevřeného enginu, beze změny, a řadí varianty podle ukazatele kvality načteného z výsledku každého běhu.
-
-seg-26cb2b80149d = <b>Sledování kampaně</b> čte své ukazatele z výsledků běhů scénářů v balíčku na otevřeném enginu a porovnává je s předchozím úspěšným během.
-
-seg-0d3fceebd2fa = <b>Koexistence spektra</b> čte každé fyzikální číslo z běhů otevřeného enginu druhů <c1/> a <c2/> a přidává jen součet přes družice v dohledu a řazení plánů.
-
-seg-3f5774536077 = <b>Služba úloh v místní infrastruktuře</b> spouští otevřené scénáře i scénáře Pro týmž enginem a každý výsledek ukládá tak, jak jej běh vrátil.
-
-seg-2ffc21f8dbf3 = <b>Balíčky důkazů</b> zaznamenávají pro každý běh hash scénáře, který otevřený engine vtiskne do výsledku, takže údaj v balíčku lze reprodukovat opětovným během jeho scénáře.
-
-seg-8c7245384d50 = <b>Nástroje systémového inženýrství a programů.</b> Nástroje { -brand } Pro pro systémové inženýrství založené na modelech (MBSE) a programy kontrolují požadavky programu proti během otevřeného enginu: importují požadavky jako hodnoty oddělené čárkami (CSV) nebo jako zdokumentovanou podmnožinu Requirements Interchange Format (ReqIF) či textu Systems Modeling Language verze { "2" } (SysML v2), vyhodnocují každé přejímací kritérium s jeho jednotkou proti hodnotám, které běh zapsal, a vytvářejí matici křížových odkazů verifikace (VCRM), model SysML v2, zprávu o dopadu změn a offline balíček důkazů. Nic znovu nespouštějí ani nepřepočítávají a čtou jen to, co otevřený engine zveřejňuje: <c1/> každého běhu (pole, která kritérium uvádí, jejich jednotky, otisk reprodukovatelnosti ve složení hash scénáře, seed, verze enginu a verze schématu a označení běhu a úrovně údajů), jeho <c2/> (druh, záznam reprodukovatelnosti a označení schopností), soubor scénáře (jeho hash, druh, seed a parametry), schéma jednotek polí (jednotka, původ a úroveň důkazů každého pole) a verifikační matici (označení VALIDATED, MODELLED nebo PARTNER každé schopnosti).
-
-seg-93911f432aa2 = Podpora a profesionální služby
-
-seg-5a793f457442 = { -brand } je zdarma a open source pod AGPL-3.0 a <b>profesionálně vyvíjen a udržován společností Ashforde® OÜ</b> (Estonsko). Otevřený engine je úplný a použitelný sám o sobě. Organizacím, které potřebují víc, Ashforde® OÜ nabízí:
-
-seg-6e169de76fc6 = <b>Komerční podpora a integrace</b> — zabudování { -brand } do vašeho řetězce nástrojů, scénáře na míru a prioritní opravy.
-
-seg-e41af701def5 = <b>Modely senzorů na míru</b> — kalibrované pro váš hardware, včetně modelů odolnosti citlivých na export, udržovaných v soukromé nadstavbě.
-
-seg-c90aa9512c01 = <b>{ -brand } Pro</b> — proprietární nástroje pro systémové inženýrství založené na modelech (MBSE) a programy, které kontrolují požadavky programu proti během otevřeného enginu a vytvářejí matici křížových odkazů verifikace (VCRM), model Systems Modeling Language verze { "2" } (SysML v2), zprávu o dopadu změn a offline balíček důkazů. Nic znovu nespouštějí a čtou jen zveřejněné výstupy enginu: <c1/> a <c2/> každého běhu, soubor scénáře, schéma jednotek polí a označení verifikační matice (úplný seznam je v části <a1>Edice</a1>).
-
-seg-3ad44fe86fcf = <b>Nástroje { -brand } Pro pro návrh, nejistotu a mise</b> — Paretova fronta návrhového prostoru, nejistota a citlivost přes tisíce běhů a dossier mise jedním příkazem s verifikační maticí a PDF; viz <a1><c1/></a1>.
-
-seg-956b1bda368c = <b>Sledování kampaně, koexistence spektra a služba úloh v { -brand } Pro</b> — pipeline, která selže, když se sledovaný ukazatel zhorší, plány signálů testované proti otevřeným družicovým navigačním signálům v obou směrech a fronta úloh v místní infrastruktuře s hashově řetězeným registrem (ledger) dodávek; viz <a1><c1/></a1>.
-
-seg-5745e72ae8f2 = <b>Školení a poradenství</b> k analýze výkonu kvantového/klasického PNT.
-
-seg-821dee6c4114 = Toto je model open-core: engine je a zůstane pod otevřenou licencí; udržitelný byznys tvoří odbornost, podpora a proprietární rozšíření — nikoli licenční poplatky. Kontakt <b><a1>contact@ashforde.org</a1></b> · <a2>ashforde.org</a2>.
 
 seg-7b708eaa9ed7 = Studie postavené na otevřeném enginu jsou publikovány na arXiv. Každá uvádí příkaz enginu, který za ní stojí, takže její čísla lze znovu vygenerovat z potvrzeného příkladu scénáře nebo studie.
 
@@ -1568,8 +1502,6 @@ seg-b9cd5c5d1f4b = <b>Mohu to používat z Pythonu nebo v prohlížeči?</b> Ano
 
 seg-ed251e142b29 = <b>Jak namodeluji vlastní senzor?</b> Napište scénář <c1/> s publikovanými údaji svého senzoru v polích <c2/>. Viz <a1>Formát scénáře</a1> a příklady v <c3/>.
 
-seg-f40679da402e = <b>Je to zdarma pro komerční použití?</b> Ano — pod AGPL-3.0, včetně komerčního prostředí, pokud dodržujete copyleft licence AGPL (zejména: pokud { -brand } upravíte a nabízíte jej přes síť, musíte těmto uživatelům nabídnout svůj upravený zdroj). Pokud vám to nevyhovuje — např. potřebujete { -brand } zabudovat do proprietárního produktu nebo provozovat uzavřenou síťovou službu — je u Ashforde® OÜ k dispozici komerční licence; viz <a1><c1/></a1> a <a2>Podpora</a2>.
-
 seg-47e61b61094b = Řešení problémů
 
 seg-0cb99cc9fa83 = <b>Sestavení rozšíření pro Python se na macOS nepodaří slinkovat</b> (<c1/>). Rozšíření pro Python řeší své symboly při načtení. <c2/> nastaví správný příznak linkeru automaticky — použijte <c3/> místo holého <c4/>.
@@ -1687,10 +1619,6 @@ seg-33ce7950c097 = Umístění
 seg-90a7258f4d22 = hodnotitelé
 
 seg-b34c84423464 = kde { -brand } stojí vůči RTKLIB/gLAB (doplňuje je) a úroveň bez instalace v prohlížeči
-
-seg-b2296ef28d12 = hodnotitelé / vedoucí programů
-
-seg-5a701a5ccf6a = co proprietární nadstavba Pro přidává nad týž engine: optimalizátor návrhu, nejistota a citlivost, dossier mise, sledování kampaně, koexistence spektra, služba úloh v místní infrastruktuře, trasovatelnost požadavků; co každá vytváří a co nedělá
 
 seg-13b35332debb = <a1>Technická zpráva</a1> · <a2>Článek JOSS</a2>
 
@@ -1917,8 +1845,6 @@ seg-69022d84094d = Kshana Studio, jednoduchý pohled, úvodní obrazovka s názv
 
 seg-5d3bb72c6490 = Kshana Studio, pokročilý pohled, po běhu přibaleného scénáře constellation-multi-gnss-coverage (Čtyři konstelace GNSS, jedna mapa), engine v{ $version } běžící lokálně. Vlevo knihovna scénářů, { "139" } scénářů v { "16" } oblastech. Pět kroků Vybrat, Nastavit, Spustit, Číst výsledky a Sdílet nebo exportovat, přičemž aktuální je krok { "4" }. Klíčová čísla: { "102" } družic, dostupnost { "100" } % (PASS), medián faktoru zhoršení přesnosti polohy (PDOP) { "0.95" } (PASS), 95. percentil PDOP { "1.105" } (PASS), v průměru { "31.03" } družic ve výhledu a { "22" } nejméně. Níže řada panelů s vybraným Pokrytím, lišta přehrávání, světová mapa středního PDOP od { "0.831" } do { "1.0853" } s vykreslenou každou družicí a globální údaje o pokrytí.
 
-seg-b8f6321e9e0d = Tři stránky kshana.dev vedle sebe. Hlavní část Domů: řádek s názvem Kshana · क्षण · přesný okamžik nad titulkem Nacvičte minutu, kdy GNSS zhasne, s konzolí mise ze skutečného běhu enginu v{ $version } (zeměkoule a tři živé grafy: časová chyba hodin, poměr nosné k hustotě šumu a ochranná úroveň). Evidence, Publikovaný výzkum: šest článků na arXiv postavených na otevřeném enginu, nejnovější s obrázkem z enginu. Edice, Kshana Pro, týž engine, zesílený: Free spouští jeden scénář, Pro odpovídá na otázku programu.
-
 seg-d3d6b030b588 = Oblast vysílače
 
 seg-56eee3458645 = kde, při uvedených předpokladech, může být zdroj zhoršených hlášení polohy: oblasti s uvedenou spolehlivostí, těžiště s elipsou, nikdy bod (MODELLED; <c1/>)
@@ -1949,8 +1875,6 @@ seg-43bd621a1f5b = Jak běh probíhá. Soubor scénáře TOML (druh, seed a jeho
 
 seg-fb8bcc54a31d = { "93" } vestavěných druhů scénářů s popisy a povinnými/volitelnými poli — aby agent mohl sestavit platný scénář
 
-seg-2f38fc515db6 = celý otevřený engine, všech { "93" } druhů scénářů, bez omezení funkcí
-
 seg-5374f780c396 = V <c1/> najdete alespoň jeden vzorový příklad každého druhu ({ "93" } druhů, { "195" } souborů scénářů <c2/> + { "1" } manifest sady — některé druhy mají více než jeden příklad). Ne každý druh má soubor pojmenovaný podle sebe: <c3/> → <c4/> a <c5/> → <c6/> jsou dva z několika takových případů. Dispečovatelné druhy lze kdykoli vypsat pomocí chyb <c7/>, Pythonu <c8/> nebo nástroje MCP <c9/>.
 
 seg-d106dd5461ed = <a1><c1/></a1> je server MCP: váš asistent spouští skutečný engine a čte zpět jeho JSON, místo aby matematiku hádal. Každý z jeho { "53" } nástrojů je tenký obal veřejné funkce knihovny <c2/>, takže v serveru žádná simulační logika neleží.
@@ -1975,6 +1899,61 @@ seg-903f40bceba8 = Stav verifikace všech { "412" } schopností: { "176" } ově�
 
 seg-9bfd6ba56a18 = { "176" } ověřeno · { "232" } modelováno · { "4" } partnerské — <a1>SVG</a1>
 
-seg-74c21b004d86 = Architektura Kshana: jeden otevřený engine uprostřed, kshana { $version } pod licencí AGPL-3.0, s api::run_toml, typovaným rozdělováním přes každý druh, a verifikační registr { "412" } schopností ({ "176" } VALIDATED, { "232" } MODELLED, { "4" } PARTNER). Kolem něj každé rozhraní spouští týž engine: příkazový řádek (cargo install kshana); knihovna Rust (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); server MCP (cargo install kshana-mcp); image Dockeru (ghcr.io/ashfordeou/kshana-mcp); zásuvný modul JetBrains (Marketplace: "Kshana"). Pod ním Kshana Pro, proprietární nadstavba, která na otevřeném enginu závisí jako na knihovně, nikdy jej neforkuje a nepřidává žádný fyzikální model.
-
 seg-e6c6926110e6 = Architektura Kshana po vrstvách. Pět vstupních bran (příkazový řádek, Python, JavaScript a WebAssembly, server MCP a zásuvný modul JetBrains) vede k jedinému api::run_toml, typovanému rozdělování přes { "93" } druhů. Pod ním je osm doménových vrstev: čas a soustavy, hodiny a časování, inerciální navigace a fúze, GNSS a integrita, astrodynamika, LEO PNT, Měsíc, Mars a hluboký vesmír a mise a studie, nad společným jádrem, vše křížově odkazované verifikačním modulem, strojově kontrolovanou maticí { "412" } schopností, která je jediným zdrojem pravdy pro každý štítek.
+
+# text
+seg-c9f6ad7893ab = Komerční licence je k dispozici od Ashforde® OÜ, viz Spolupráce s námi
+
+# text
+seg-07d354d49399 = <a1>Spolupráce s námi</a1>, <a2>Výzkum</a2>, <a3>Citace</a3>, <a4>Licence</a4>
+
+# text
+seg-478a2748c9fc = Zbytek <a1>kshana.dev</a1> se sestavuje z vlastních souborů tohoto repozitáře a z běhů enginu: mise, schopnosti, registr důkazů, zveřejněný výzkum a jak s námi spolupracovat.
+
+# text
+seg-8ea5b070d2dc = Uprostřed stojí jeden otevřený engine a každé rozhraní jej spouští: příkazový řádek, knihovna Rust, Python, WebAssembly a Kshana Studio, server MCP, obraz Docker a plugin pro JetBrains. Stejný soubor scénáře dává na každém z nich stejné bajty.
+
+# attr:alt
+seg-df61f795a36a = Architektura Kshana: uprostřed jeden otevřený engine, kshana { $version } pod AGPL-3.0, s api::run_toml, typovaným rozcestníkem nad každým druhem, a verifikačním registrem { "413" } schopností ({ "176" } VALIDATED, { "233" } MODELLED, { "4" } PARTNER). Kolem něj každé rozhraní spouští stejný engine: Příkazový řádek (cargo install kshana); Knihovna Rust (cargo add kshana); Python (pip install kshana); WebAssembly + Kshana Studio (npm install kshana); Server MCP (cargo install kshana-mcp); Obraz Docker (ghcr.io/ashfordeou/kshana-mcp); Plugin pro JetBrains (Marketplace: "Kshana").
+
+# text
+seg-a737b83f958c = Celý engine je zdarma: všech { "93" } druhů scénářů, bez omezení funkcí, pod licencí AGPL-3.0. Když program potřebuje víc, než nabízí otevřený engine, jsou dvě cesty a každá začíná zprávou. Ceny zde nejsou uvedeny.
+
+# text
+seg-4915d6a4e775 = Partnerství
+
+# text
+seg-8b8054c08f6a = celý otevřený engine
+
+# text
+seg-a05d2ffc4a85 = MODELLED studie odolnosti PNT vašeho systému, kterou za vás uděláme s otevřeným enginem
+
+# text
+seg-9c53e754810a = společná práce na datech, hardwaru nebo výzkumu, které otevřený engine dokáže ověřit
+
+# text
+seg-1cff11aa6e61 = AGPL-3.0 nebo komerční licence
+
+# text
+seg-372221e32df3 = dohoda
+
+# text
+seg-70febf54e532 = navrhnout partnerství
+
+# text
+seg-317a027b18e6 = <b>Studie na zakázku.</b> S otevřeným enginem modelujeme váš systém, hrozbu a misi a dodáme soubory scénářů, výsledky a písemnou zprávu. Každou hodnotu lze znovu spočítat ze souborů, které obdržíte. Studie je MODELLED analýza; není to certifikace.
+
+# text
+# c1: kshana partner check
+# c2: docs/PARTNER-DATA.md
+seg-e26a0b92fa20 = <b>Datoví partneři</b> sdílejí záznamy nebo měření; <c1/> kontroluje formát příspěvku a nic nehodnotí (<a1><c2/></a1>).
+
+# text
+seg-7a45cbe96fd7 = <b>Hardwaroví partneři</b> vlastní schopnosti označené ve verifikační matici jako PARTNER; Kshana pro tyto řádky nemá žádné orákulum.
+
+# text
+seg-c43e7c27ee78 = <b>Výzkumní partneři</b> přinášejí nezávislé orákulum, které může posunout řádek MODELLED směrem k VALIDATED, nebo scénář, který by engine měl pokrýt.
+
+# text
+# c1: LICENSING.md
+seg-1041f2e9220b = <b>Je zdarma i pro komerční použití?</b> Ano — pod AGPL-3.0, a to i v komerčním prostředí, pokud dodržíte copyleft AGPL (zejména: pokud Kshana upravíte a nabízíte ji přes síť, musíte těmto uživatelům nabídnout svůj upravený zdrojový kód). Pokud vám to nevyhovuje — např. potřebujete začlenit Kshana do proprietárního produktu nebo provozovat uzavřenou síťovou službu — je k dispozici komerční licence od Ashforde® OÜ; viz <a1><c1/></a1> a <a2>Spolupráce s námi</a2>.
