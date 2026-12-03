@@ -137,7 +137,7 @@ jobs:
       - name: Toolchain pin guard
         run: ./scripts/check-toolchain.sh
       - name: Install wasm-pack (pinned)
-        uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2
+        uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2
         with:
           tool: wasm-pack@0.13.1
       - name: Build module

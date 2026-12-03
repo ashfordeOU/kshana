@@ -790,7 +790,7 @@ jobs:
         with:
           ref: ${{ inputs.tag || github.ref }}
       # Same install and command as ci.yml's `mcp-deny`: the crate has its own Cargo.lock.
-      - uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2
         with:
           tool: cargo-deny
       - run: cargo deny check advisories licenses bans sources
