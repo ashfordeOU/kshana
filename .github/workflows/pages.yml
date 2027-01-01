@@ -117,7 +117,7 @@ jobs:
       - name: Toolchain pin guard
         run: ./scripts/check-toolchain.sh
       - name: Install wasm-pack (pinned)
-        uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2
+        uses: taiki-e/install-action@fe39cc19c8f6b1bc171c48a13a5da942d7cdecbd # v2
         with:
           tool: wasm-pack@0.13.1
       - name: Build the WebAssembly engine and stage it for the Studio
